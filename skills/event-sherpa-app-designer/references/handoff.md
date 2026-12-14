@@ -16,10 +16,21 @@ approval as the section "Rules every role keeps" in SKILL.md says.
 - Names and order of features the event already has in the app go through
   the app navigation tool when the connection offers it; its preview says
   what can change and with which effects.
-- `blocked_operations[]` list what the MCP cannot write yet (tiles, features
-  the event does not have yet, feature content, engagement settings,
-  visibility, and names and order where that tool is not offered),
-  each with the `manual_step` that does it by hand.
+- To enable Networking, Questions, Polls, Survey, QR ticket or Notifications,
+  check the connected tools. If `get_event_app_navigation` offers
+  `view="features"` and `preview_event_app_navigation` accepts
+  `changes.enable_features`, read that view for this event. Check
+  `state.features` for availability and whether the feature is already enabled.
+  Use its `source_hash` to preview only the requested available changes.
+  Explain the returned audience restriction and that published content may
+  become visible. Name groups or content only if the preview identifies them.
+  Confirmation requires `event-app:publish` and approval of the exact preview.
+  After renewed access, read and preview again. Verify the original operation.
+  Enabling a feature does not send a notification or open a poll or survey.
+- Put unsupported steps in `blocked_operations[]`, each with its
+  `manual_step`: for example, changing tiles or group visibility. If this
+  connection offers only names and order, leave feature activation manual.
+  Use separate content or engagement tools only for operations they offer.
 - Only for a new event, the structure of Venue, Contact, Agenda and Speakers
   may go to `preview_event_creation` as `handoffs[]` with
   `arguments.module_types` from `locality`, `contact`, `sessions`,

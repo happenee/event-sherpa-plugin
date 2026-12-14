@@ -80,8 +80,12 @@ such a change. Every rule of SKILL.md holds here too.
   attach it first. If the tool refuses the file, or your client cannot hand
   it over, use `create_event_image_upload`: when your client can read and
   send the file, upload it there; otherwise offer the `file_picker_url` of
-  that same operation, so the person picks the file once. Never ask them to
-  download the image and attach it again. After either way read the image
+  that same operation, so the person picks the file once. Send a size or a
+  checksum only when you computed it from the file itself, never an
+  estimate; never say a transfer failed when no tool call tried one; and
+  once an upload waits for its file, never send a changed file description
+  under the same request key, follow what the tool returned instead. Never
+  ask them to download the image and attach it again. After either way read the image
   with `get_event_image` under the same operation and show the Happenee card
   with the picture itself; a link to the full image is only an addition to
   that card. Never say it is in Happenee until a reading shows it there.
@@ -90,20 +94,23 @@ such a change. Every rule of SKILL.md holds here too.
   neutral, never invent a brand. Send the file itself, never its name, a link or a description of
   it; a refusal of a wrong argument is your mistake, not a fault of
   Happenee.
-- **Fresh previews.** Prepare a preview right before asking for its
-  approval, after every other save of the same turn: a preview prepared
-  earlier goes stale when another change reaches the event, and Happenee
-  then refuses it. Publish content features together in one preview.
+- **Fresh previews.** Show the exact proposal awaiting approval. An unrelated
+  edit can leave it valid. Keep its original operation and approval link.
+  If Happenee reports it stale or expired, read the current source, prepare
+  a fresh preview and ask for approval again. After a timeout, read the
+  original operation first. Publish content features together in one preview.
 - **Participants together.** Contacts the person supplied together go into
   one preview and one approval, when the tool takes several: on the
   Happenee card, or in a client without cards through the review link the
   preview returns. Never split them into one approval per contact. Afterwards read
   the result and name each contact that was added by name and e-mail, and
   any that still waits. An existing contact keeps its own name, company and
-  position; say so before, never promise the values you proposed. Adding
-  the first participant locks changes to the registration form through
-  the connection, so finish the form before adding anyone and say this
-  before the first add. Never ask the organizer to pick by hand a contact
+  position; say so before, never promise the values you proposed. For changes
+  to questions, read `get_event_registration` and follow `form_editability.allowed`.
+  Assigned contacts can still permit form edits until the first answer.
+  If the server blocks the edit, explain its `blocking_reasons`. Initial
+  registration settings have a separate `editability` check. Never ask
+  the organizer to pick by hand a contact
   whose e-mail they gave; when a next step needs a participant the
   connection cannot hand over, say it is a step in the admin.
 - **Several asks at once.** When one message asks for several things (for
@@ -134,11 +141,17 @@ such a change. Every rule of SKILL.md holds here too.
   what the read back shows counts as created. Add through a program change
   only the blocks the read back lacks, never all of them again, so no
   block is in the program twice.
-  When an Event Story or another plan was saved for this event before it
-  existed, attach it right after the creation: save its current revision
-  once more unchanged with the new event's id (`save_event_role_plan`
-  takes `event_id`, and an event can be attached once) and read it back,
-  so later roles and new chats find it with the event.
+  For the selected saved Event Story, read the current unbound Event Designer
+  plan with `get_event_role_plan`. If `preview_event_creation` offers `story`,
+  pass the returned `plan_id` and `revision` there and check both against the
+  preview before approval. Attaching the Story requires `event-plans:write`.
+  Confirmation attaches that revision. After verified creation, read the plan
+  back and check its `event_id` against the new event; avoid an extra save.
+  After a timeout, check the original creation operation first. On older
+  servers without `story`, or for another selected plan, read the plan after
+  verified creation. If still unbound, attach once using `save_event_role_plan`
+  with the new `event_id` and its current revision, then read it back.
+  An already attached plan cannot be reassigned.
   Settings the Event
   Story or the person asked for, such as Approved registration (Schvalovaná
   registrace), go into the creation or the first registration preview when
