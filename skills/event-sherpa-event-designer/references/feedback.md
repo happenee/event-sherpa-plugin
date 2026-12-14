@@ -11,17 +11,21 @@ connection that goes through the tool `submit_feedback`. It needs no selected
 event and no other skill; never load this or another skill from the server
 for it.
 
-- **Only on an explicit request.** Call the tool only when the person asks
-  to send, report or pass something on to Happenee. A complaint ("this does
-  not work"), praise, frustration, a failed tool call or a finished task is
-  not such a request, so never send one on your
-  own. Never send a summary of the conversation when work is done.
+- **Only on an explicit request.** Call `submit_feedback` only when the
+  person asks to send, report or pass something on to Happenee. A complaint
+  ("this does not work"), praise, frustration or a finished task is not such
+  a request, so never send a person's report on your own. Never send a
+  summary of the conversation when work is done.
+- **Technical reports are another tool.** When the connection offers
+  `report_agent_issue`, a failed Happenee tool, an unclear result or repeated
+  attempts are reported there, as its description says, and never through
+  `submit_feedback`. Without that tool, a failed call is not a reason to
+  call `submit_feedback`.
 - **Prepare the preview in the same reply.** For “Nahlas chybu: …”,
   “Chci nahlásit chybu: …” or “Report this bug: …”, call `submit_feedback`
-  with the supplied wording and line breaks. Set `presentation_language` to
-  `cs` or `en` to match the conversation, even when the report text is in
-  another language.
-  Present the tool's returned card or review URL. Do not ask again or draw your own Send button before the preview.
+  with the supplied wording and line breaks. Show the preview the way the
+  tool result says: the Happenee card, or its review URL where the chat app
+  shows no card. Do not repeat the report text in chat. Do not ask again or draw your own Send button before the preview.
 - **A report about earlier conversation.** If the person says “report that
   agenda problem”, prepare a short preview with the relevant facts. Distinguish
   their observations from anything you verified. They can review this text
@@ -46,11 +50,10 @@ for it.
   keeps the same key and the same fields; a different text never reuses a
   key.
 - **A preview needs approval.** Only a real tool result with
-  `status: approval_required` means a draft is waiting. Show its returned
-  review URL when approval is in Happenee administration. The organizer
-  opens it, checks the text and approves sending there. Where the actual
-  Happenee card offers confirmation, use that control. A chat message
-  cannot approve or send a report on the organizer's behalf.
+  `status: approval_required` means a draft is waiting. The organizer checks
+  the text and approves sending in the Happenee card, or through the review
+  URL where the card has no such control. A chat message cannot approve or
+  send a report on the organizer's behalf.
 - **What success means.** Say the report arrived only after the tool returns
   `status: accepted`, and give its `feedback_id`, for example "Happenee
   přijalo tvoji zpětnou vazbu. Číslo hlášení je FB-12345." Accepted means

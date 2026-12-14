@@ -29,17 +29,25 @@ tool result wins and the plan follows it.
 
 When the direct path is not enabled, `prepare_event_registration_change` takes
 the same input and returns a link where the person approves the change in the
-admin. A preview expires after 30 minutes; a changed event needs a new read
-and a new preview. A changed consequential preview needs new approval.
+admin. A preview expires after 30 minutes. Use the original proposal while
+Happenee still accepts it. If its dependencies have changed or it has expired,
+read again and prepare a fresh preview. A changed consequential preview needs
+new approval.
 
 ## When the write is possible
 
 Only for an event in its initial closed state: registration deadline still
 `2000-01-01 00:00:00`, hidden from the event list, timezone `Europe/Prague`,
-no attendees or other non-admin members, no paid tickets, no PIN login, no
-open web attendee app, a form without answers, groups or automatic assignments.
-Once the deadline leaves its initial value, this write cannot change it again;
-later edits go through the regular admin.
+no paid tickets, no PIN login and no open web attendee app. For initial
+settings, follow `editability.allowed`; non-admin memberships block these
+changes. To edit only the questions, send only `form` and follow
+`form_editability.allowed`. Contacts alone can be present on a supported
+form; stored answers, group restrictions or automatic assignments can block it.
+Show the blocking reasons returned by the connected server, including on an
+older version that restricts form edits after contacts have been assigned.
+For later deadline or capacity changes, read `get_event_registration_lifecycle`
+and use `preview_event_registration_lifecycle` when the connected server
+supports the requested change. Otherwise use the native administration.
 
 **Setting the deadline, to a future time or to no deadline, opens the
 registration links at once, even when the event is hidden from the event
@@ -93,7 +101,7 @@ on server checks of required answers and limits at submit.
 
 | Wanted | Where a person does it |
 |---|---|
-| contact fields (required, optional, hidden) | Registration form, Contact details tab |
+| contact fields (required, optional, hidden) | Use the separate registration lifecycle tools when offered, or Registration form, Contact details tab. |
 | information text, text after submit, button position | Registration form |
 | other question types (date, number, file, country, limited capacity choice, accommodation) | Registration form, Additional questions |
 | group assignment by answer, visibility of questions or options for groups | Registration form and Contacts and groups |
@@ -103,6 +111,11 @@ on server checks of required answers and limits at submit.
 | invitations, reminders, campaigns | the communication skill |
 | microsite buttons and texts, Attendee app | the microsite and app skill |
 | tickets, payments, PIN | Tickets and Event settings |
+
+In `get_event_registration_lifecycle`, `contact_fields.custom` reports the
+current `state` and `default_state`. A `source` of `company` means the workspace
+default applies; `event` means this event overrides it. The original creator
+of a historical field requires separate evidence.
 
 Wording of a consent is a text, not a consent record. The write never records,
 changes or collects a consent, an answer or a personal link.
