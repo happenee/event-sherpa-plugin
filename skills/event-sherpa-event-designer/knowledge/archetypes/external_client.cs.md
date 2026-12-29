@@ -115,15 +115,15 @@ Předem si ukažte, které údaje potřebujete a kdo je převezme. Naskenovaný 
 
 ## Související články
 
-- [Must-have, optional a advanced funkce a moduly podle typu události](../01_zaciname/06_must-have-optional-a-advanced-moduly-podle-typu-akce.md)
-- [Minimální doporučený setup pro malý, střední a větší event](../01_zaciname/07_minimalni-doporuceny-setup-pro-maly-stredni-a-vetsi-event.md)
-- [Doporučené pořadí setupu eventu krok za krokem](../01_zaciname/08_doporucene-poradi-setupu-eventu-krok-za-krokem.md)
-- [Sestavení programu události — architektura](../03_obsah-a-zkusenost-ucastnika/06_sestaveni-programu-udalosti-architektura.md)
-- [Jak funguje účastnická aplikace a její hlavní stránka](../03_obsah-a-zkusenost-ucastnika/14_jak-funguje-ucastnicka-aplikace-a-jeji-hlavni-stranka.md)
-- [Jak funguje zvací e-mail](../04_komunikace-a-pozvanky/01_jak-funguje-zvaci-e-mail.md)
-- [Jak funguje Networking](../03_obsah-a-zkusenost-ucastnika/16_jak-funguje-networking.md)
-- [Jak funguje check-in a skenování QR kódů](../05_den-akce-a-provoz/01_jak-funguje-check-in-a-skenovani-qr-kodu.md)
-- [Tisk jmenovek](../05_den-akce-a-provoz/02_tisk-jmenovek.md)
-- [Doporučený setup pro interní firemní event](01_doporuceny-setup-pro-interni-firemni-event.md)
-- [Doporučený setup pro konferenci](03_doporuceny-setup-pro-konferenci.md)
-- [Plánování události a kde pomůže Happenee](10_planovani-udalosti-a-kde-pomuze-happenee.md)
+- Must-have, optional a advanced funkce a moduly podle typu události
+- Minimální doporučený setup pro malý, střední a větší event
+- Doporučené pořadí setupu eventu krok za krokem
+- Sestavení programu události — architektura
+- Jak funguje účastnická aplikace a její hlavní stránka
+- Jak funguje zvací e-mail
+- Jak funguje Networking
+- Jak funguje check-in a skenování QR kódů
+- Tisk jmenovek
+- Doporučený setup pro interní firemní event
+- Doporučený setup pro konferenci
+- Plánování události a kde pomůže Happenee

@@ -20,8 +20,9 @@ selected, propose it in `story_changes[]` and continue with what holds:
   approved change into the next story version.
 - `selected` means the story recommends the capability or makes it
   conditional; `unverified` means the story's capabilities were not in the
-  input; `not_tracked` is only for My agenda and Session rating, the two
-  features Describe has no capability key for. Every other feature is a
+  input; `not_tracked` is only for Session rating, which Describe has no
+  capability key for (My agenda has no entry of its own, it is a setting
+  of the Agenda instance). Every other feature is a
   story capability: when this story does not list it, or lists it as not
   selected, the entry rests on a proposed story change (`pending_change`).
 - A proposed change is never presented as done, in the JSON or in the reply.

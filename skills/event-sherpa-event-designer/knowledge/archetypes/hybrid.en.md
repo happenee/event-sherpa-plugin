@@ -117,8 +117,8 @@ Prepare a short message, its sender, and the verified alternative you can offer.
 They represent different steps. State separately what was measured, and do not infer actual attendance only from registration.
 
 ## Related articles
-- [Recommended setup for a conference](03_recommended-setup-for-a-conference.md)
-- [Using the Online module](../03_content-and-attendee-experience/18_using-the-online-module.md)
-- [Must-have, optional, and advanced features and modules by event type](../01_getting-started/06_must-have-optional-and-advanced-features-and-modules-by-event-type.md)
-- [Reporting and content management in the Online module](../06_reporting-and-after/05_reporting-and-content-management-in-the-online-module.md)
-- [Recommended setup for a webinar or online event](07_recommended-setup-for-a-webinar-or-online-event.md)
+- Recommended setup for a conference
+- Using the Online module
+- Must-have, optional, and advanced features and modules by event type
+- Reporting and content management in the Online module
+- Recommended setup for a webinar or online event

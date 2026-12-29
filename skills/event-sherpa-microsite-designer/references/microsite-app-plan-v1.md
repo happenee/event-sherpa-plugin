@@ -15,11 +15,11 @@ before you emit a plan.
 | `output` | id and revision of this plan, the same shape in every Event Sherpa skill: `output_id` (assigned by whoever stores the plan, copied, `null` when not stored), `revision` (`1` for a new plan, else the previous plus 1), `supersedes_revision`, `change_id`, `bindings[]` (written only by the MCP, copied unchanged); see [plan revisions](output-revision.md) |
 | `story_ref` | the approved Event Story: `story_id` and `story_version` from its `presentation`, always set; `blueprint_id` and `revision` (string or integer) when the story is stored, both `null` for a story made in the conversation |
 | `story_basis` | what the plan took from the story, the same shape in every skill: `source`, `archetypes[]`, the eight `modules[]` with `selection`; see [reading the Event Story](story-basis.md) |
-| `content_ref` | the Compose output this plan reads: `schema_version` (`event_content-v1`), `story_id`, `story_version` (its story must be the plan's story) and `mode` and the `output_id` and `revision` of its `output` header (revision `1` for an output without one); `null` without a Compose output, and then nothing refers to Compose blocks or texts |
-| `registration_ref` | the Register output this plan reads, in the same shape: `schema_version` (`registration_plan-v1`), `story_id`, `story_version`, `mode`; `null` without a Register output |
+| `content_ref` | the Compose output this plan reads: `schema_version` (`event_content-v1`), `story_id`, `story_version` (its story must be the plan's story) and `mode`, and its `output_id` and `revision`: the storage receipt's `plan_id` and `revision` when it was read from plan storage, otherwise those of its `output` header (revision `1` for an output without one); `null` without a Compose output, and then nothing refers to Compose blocks or texts |
+| `registration_ref` | the Register output this plan reads, in the same shape: `schema_version` (`registration_plan-v1`), `story_id`, `story_version`, `mode`, `output_id`, `revision`; `null` without a Register output |
 | `language` | `cs` or `en`, same as the story |
 | `mode` | `compose` (proposes) or `adopt` (takes over an approved order, writes no copy) |
-| `organization_context` | `status` (`used`, `unavailable`, `not_requested`) and `records[]`: `knowledge_id`, `revision`, `content_hash`, `category` (`preference`, `rule`, `lesson`), `applied_to` |
+| `organization_context` | `status` (`used`, `unavailable`, `not_requested`) and `records[]`: `knowledge_id` (the record's `id` in the tool's `records[]`), `revision`, `content_hash`, `category` (`preference`, `rule`, `lesson`), `applied_to` |
 | `feature_content[]` | one instance per content or engagement feature this plan uses, see below; a microsite plan holds content features only |
 | `microsite` | `null` in an app plan; else `use` (`full`, `registration_only`, `not_used`), `sections[]` from top to bottom, `thank_you_ref` (a `content_id` or `null`) |
 | `app` | `null` in a microsite plan; else `use` (`used`, `not_used`), `entry_points[]` (`route`: `magic_link`, `pin`, `event_qr`, `web_app_link`, `store_download`; `where`), `features[]` |
@@ -28,7 +28,7 @@ before you emit a plan.
 | `decisions[]` | `id`, `scope` (one string, never a list; a decision about several keys is one entry per key), `reason`, `as_of_and_source`, `revisit_trigger`, `supersedes[]` (ids of earlier decisions, or the brief approval a correction replaces, such as `brief: Microsite: schválené pořadí`) |
 | `deferred[]` | `item`, `decided_in`, `reason`; postponed by a person, never raised again |
 | `open_items[]` | `item`, `kind` (`copy`, `fact`, `asset`, `config`, `ops`, `verify`), `refs` (section, instance, app entry, content item, manual step or story change ids of this plan it holds up, or the Compose `block_id`, `content_id`, `person_id` or `partner_id` it waits on; `null` or `[]` when none) |
-| `blocked_operations[]` | `operation` the MCP cannot write, `area` (`microsite`, `app`, `feature_content`, `engagement`, `visibility`, `other`), `blocked_by`, `manual_step` (a `step_id` or `null`) |
+| `blocked_operations[]` | `operation` no connected tool writes for this event, `area` (`microsite`, `app`, `feature_content`, `engagement`, `visibility`, `other`), `blocked_by`, `manual_step` (a `step_id` or `null`) |
 | `manual_steps[]` | `step_id`, `screen` (the admin screen as the knowledge base names it), `action`, `refs[]`, `kb_ref` (a knowledge id the skill carries, or `null`) |
 | `handoffs[]` | `target` (`preview_event_creation`), `arguments` (only `module_types`), `covers[]` (instance ids), `note` |
 
@@ -44,7 +44,7 @@ the other plan already holds.
 | Key | Meaning |
 |---|---|
 | `instance_id` | stable across revisions, for example `fc.venue` or `fc.custom.practical` |
-| `feature_key` | from [the feature vocabulary](features.md) |
+| `feature_key` | from [the feature vocabulary](features.md); never `my-agenda`, which is a setting of the Agenda instance (Moje agenda tab) |
 | `kind` | `content` or `engagement`, as the vocabulary says |
 | `name_ref` | `content_id` of the name the instance is renamed to, or `null` for the default name; that content item has `slot: name` |
 | `fields[]` | `field` (for example `venue.address`) and `content_ref` (a `content_id`, whose text is `null` while the value is missing); only the fields [the feature vocabulary](features.md) lists, so Venue, Contact, Custom content and Registration information have fields and every other feature has none (its admin options go to `settings`) |
@@ -82,7 +82,7 @@ used by at most one section.
 | Key | Meaning |
 |---|---|
 | `entry_id` | stable across revisions, for example `app03` |
-| `feature_key` | from the vocabulary, including the session level keys |
+| `feature_key` | from the vocabulary, including the session level keys; never `my-agenda` (a setting of the Agenda instance) |
 | `placement` | `home` (a tile, in array order) or `session` (on the detail of `blocks`) |
 | `instance_ref` | the instance for `home`, `null` for `session` |
 | `tile` | `text` or `image` for `home`, `null` for `session` |

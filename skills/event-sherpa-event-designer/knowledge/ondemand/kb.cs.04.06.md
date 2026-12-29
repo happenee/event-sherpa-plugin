@@ -54,7 +54,7 @@ Kdy použít:
 
 ### Všechny odkazy stojí na adrese microsite
 
-Osobní odkaz, veřejný odkaz i individuální vstup zdarma vedou na adresu microsite `https://www.happenee.com/events/<slug>` a liší se jen tím, co za ni Happenee připojí. Když slug v **Microsite události → Nastavení** změníte, přestanou platit **všechny tři typy odkazů** v už odeslaných e-mailech, ne jen veřejný odkaz sdílený na webu. Přesměrování ze staré adresy neexistuje. Adresu proto měňte před prvním rozesláním; detail je v článku [Jak funguje microsite události](../03_obsah-a-zkusenost-ucastnika/01_jak-funguje-microsite-udalosti.md).
+Osobní odkaz, veřejný odkaz i individuální vstup zdarma vedou na adresu microsite `https://www.happenee.com/events/<slug>` a liší se jen tím, co za ni Happenee připojí. Když slug v **Microsite události → Nastavení** změníte, přestanou platit **všechny tři typy odkazů** v už odeslaných e-mailech, ne jen veřejný odkaz sdílený na webu. Přesměrování ze staré adresy neexistuje. Adresu proto měňte před prvním rozesláním; detail je v článku Jak funguje microsite události.
 
 ### Individuální vstup zdarma (jen placená událost)
 

@@ -17,7 +17,7 @@ version: 9
 - Decide **how many check-in points** you will run (one entrance, several entrances, coat check, workshop room, shuttle bus) and what **behavior** each point needs — see *Place types for check-in* below.
 - Decide **which groups** you want shown during scanning (VIP, Speaker, ticket type) and whether each one shows everywhere or only at selected places — configure them in advance in the check-in setup in the admin.
 - Order **event staff accounts** through customer success if on-site staff need their own sign-in beyond the admin — this is not self-service, so arrange it with lead time.
-- Download the **Service app (Happenee Service App)** — for iOS from the [App Store](https://apps.apple.com/app/id6499516161), for Android from [Google Play](https://play.google.com/store/apps/details?id=com.happenee.serviceapp2). Sign in and test it: pick the event, choose **Staff mode** or **Kiosk mode**, select the **Check-in place**, and pair a printer (see [Printing badges](02_printing-badges.md)).
+- Download the **Service app (Happenee Service App)** — for iOS from the [App Store](https://apps.apple.com/app/id6499516161), for Android from [Google Play](https://play.google.com/store/apps/details?id=com.happenee.serviceapp2). Sign in and test it: pick the event, choose **Staff mode** or **Kiosk mode**, select the **Check-in place**, and pair a printer (see Printing badges).
 - For attendees without a QR code who need the ticket resent or the QR shown, keep the web **Check-in** tool ready at the entrance — see below.
 
 ## Details
@@ -35,7 +35,7 @@ After signing in, pick the event from the list. For the event you choose a **mod
 - **Staff mode** (*"Scan QR codes"*) — operated by event staff. Scans QR codes and checks attendees in from the list.
 - **Kiosk mode** (*"Self check-in"*) — an unattended station where the attendee checks themselves in.
 - **Check-in place** — pick one of the places configured in the admin (each has its own behavior type, see below). The app shows place names, not their types.
-- **Printer** — optionally pair a badge printer (see [Printing badges](02_printing-badges.md)). Check-in works without one; it just does not print.
+- **Printer** — optionally pair a badge printer (see Printing badges). Check-in works without one; it just does not print.
 
 Confirm with **Continue**. You can switch the mode or place at any time (through *Switch event* in *Settings*, or back on the selection screen).
 
@@ -79,7 +79,7 @@ During scanning, you can limit a group's display to selected **places** (the *Sh
 
 Place restrictions help where staff should not see everything after a scan. At the main entrance, *VIP* and *Speaker* make sense; at a hall door, only the group that is allowed in.
 
-Groups are populated manually (in Contacts and groups, on import) or automatically (by ticket assignment, a Registration form answer, workshop registration, or a discount code). Details in [Working with groups and visibility](../02_event-setup-and-registration/07_working-with-groups-and-visibility.md).
+Groups are populated manually (in Contacts and groups, on import) or automatically (by ticket assignment, a Registration form answer, workshop registration, or a discount code). Details in Working with groups and visibility.
 
 ### Kiosk mode — self check-in
 
@@ -95,7 +95,7 @@ A standalone check-in **for a specific workshop** or **time slot** is not yet po
 
 Some people will not have the QR code at hand (deleted the e-mail, did not install the app, registered just now). You now check in most of them **directly in the Service app** — find them by name on the **Attendees** tab and check them in, or register a walk-in with **Add attendee**.
 
-Keep the web **Check-in** tool at the entrance for what the app cannot do: **resend the ticket by e-mail** and **show the QR code on screen** (the attendee or a neighboring station then scans it). For the full procedure, see [What to do when an attendee without a QR is stuck in the queue](../08_troubleshooting/06_what-to-do-when-an-attendee-without-a-qr-is-stuck-in-the-queue.md).
+Keep the web **Check-in** tool at the entrance for what the app cannot do: **resend the ticket by e-mail** and **show the QR code on screen** (the attendee or a neighboring station then scans it). For the full procedure, see What to do when an attendee without a QR is stuck in the queue.
 
 ### Exporting scans
 
@@ -125,4 +125,4 @@ The Service app can **find, add, and check in** an attendee, but it **cannot** r
 
 ### The badge printer jams while attendees are waiting
 
-Keep a backup printer and a backup roll of badges. The most common cause is the wrong badge size — see [Printing badges](02_printing-badges.md).
+Keep a backup printer and a backup roll of badges. The most common cause is the wrong badge size — see Printing badges.

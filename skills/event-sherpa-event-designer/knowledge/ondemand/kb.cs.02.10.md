@@ -239,7 +239,7 @@ Přiřazení do skupiny u vstupenky se **nepropisuje zpětně**. Zapnete-li volb
 
 Pozor na to, že u přiřazování skupin na sessions to funguje opačně: tam se zapnutí i vypnutí promítne i na účastníky, kteří už jsou registrovaní. Zkušenost z jednoho místa produktu se sem tedy přenést nedá.
 
-Když se to stane, doplňte členství ručně: buď po jednom v **bočním panelu Upravit kontakt** na záložce *Skupiny*, nebo u větších počtů znovu naimportujte tytéž kontakty s volbou **Doplnit skupiny u všech**, která existujícím kontaktům skupiny přidá a nic nepřepíše. Obojí popisuje článek [Správa kontaktů a skupin ve workspace](03_sprava-kontaktu-a-skupin-ve-workspace.md). Spolehlivější je ale skupinu i její přiřazení nastavit **před spuštěním prodeje**.
+Když se to stane, doplňte členství ručně: buď po jednom v **bočním panelu Upravit kontakt** na záložce *Skupiny*, nebo u větších počtů znovu naimportujte tytéž kontakty s volbou **Doplnit skupiny u všech**, která existujícím kontaktům skupiny přidá a nic nepřepíše. Obojí popisuje článek Správa kontaktů a skupin ve workspace. Spolehlivější je ale skupinu i její přiřazení nastavit **před spuštěním prodeje**.
 
 ### Hromadný import skončí chybou, protože skupina ve workspace ještě neexistuje
 

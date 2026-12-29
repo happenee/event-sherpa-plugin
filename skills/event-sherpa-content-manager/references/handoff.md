@@ -15,10 +15,11 @@ give the times, `admin_type` names the session type, a ready person becomes
 a new speaker profile `new:<person_id>` with the texts of their profile, and
 a block's speakers become its ordered assignments. A person picks an existing
 profile in the admin instead when one exists; Compose does not know record
-ids. Sponsors and exhibitors are not part of program-v1. What cannot be
-written yet goes to `blocked_operations` with the `blocks` and `refs` it
-concerns (for example "assign speakers: roles without names", "session
-times: date not confirmed", "create sponsors and link them to sessions").
+ids. Sponsors and exhibitors are not part of program-v1; they go through
+their own preview ([speakers and partners](speakers-and-partners.md#sponsors-and-exhibitors)).
+What cannot be written yet goes to `blocked_operations` with the `blocks` and
+`refs` it concerns (for example "assign speakers: roles without names",
+"session times: date not confirmed", "upload the sponsor's logo").
 
 ## Session type of every block
 

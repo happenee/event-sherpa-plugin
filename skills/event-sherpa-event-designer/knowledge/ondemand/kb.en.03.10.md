@@ -75,7 +75,7 @@ If an activity has **a specific instructor or expert**, add them under **Speaker
 
 ### List view in the app
 
-In the attendee app, the Agenda is shown as a list of sessions in chronological order; sessions with the same start time are ordered by the order of their types (see [How session types work](07_how-session-types-work.md)). Filters (**Type**, **Stage**, **Tags**) help the attendee find what they care about. Sessions of type Time slot are visually distinct — the attendee sees that this is a reservation.
+In the attendee app, the Agenda is shown as a list of sessions in chronological order; sessions with the same start time are ordered by the order of their types (see How session types work). Filters (**Type**, **Stage**, **Tags**) help the attendee find what they care about. Sessions of type Time slot are visually distinct — the attendee sees that this is a reservation.
 
 ### Combining with engagement features
 

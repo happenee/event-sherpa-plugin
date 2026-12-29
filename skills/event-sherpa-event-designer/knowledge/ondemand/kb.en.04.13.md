@@ -27,7 +27,7 @@ Shift the timings to match the event: an internal company meeting needs a shorte
 
 ### The save the date
 
-The first wave has one job — to block the date in people's calendars. Neither the agenda nor the registration has to be finished. In Happenee you send it as a variant of the Invitation e-mail with the **registration button hidden** and an ICS file attached so the attendee can save the date straight away. The full procedure is in [Using the Invitation e-mail as a save-the-date](09_using-the-invitation-e-mail-as-a-save-the-date.md).
+The first wave has one job — to block the date in people's calendars. Neither the agenda nor the registration has to be finished. In Happenee you send it as a variant of the Invitation e-mail with the **registration button hidden** and an ICS file attached so the attendee can save the date straight away. The full procedure is in Using the Invitation e-mail as a save-the-date.
 
 ### The full invitation
 
@@ -36,7 +36,7 @@ The second wave asks people to register. This is where you decide between the In
 - **The Invitation e-mail** is enough when you send one message to every assigned contact and do not need targeting.
 - **A campaign** is the choice when you want to address different groups with different text (management invited one way, staff another) or when you want to schedule the send for a specific time.
 
-The difference between the two tools is described in [When to use the Invitation e-mail vs. an E-mail campaign](04_when-to-use-the-invitation-e-mail-vs-an-e-mail-campaign.md).
+The difference between the two tools is described in When to use the Invitation e-mail vs. an E-mail campaign.
 
 ### Reminders for people who have not responded
 
@@ -52,7 +52,7 @@ Detailed logistics do not belong in the invitation — at invitation time most p
 
 ### How this differs from event-day communication
 
-This article stops the day before the event. The morning e-mail with the QR ticket, in-app notifications during the day, and the final campaign for people who have not registered are a separate sequence — see [Communication flow on the event day](10_communication-flow-on-the-event-day.md).
+This article stops the day before the event. The morning e-mail with the QR ticket, in-app notifications during the day, and the final campaign for people who have not registered are a separate sequence — see Communication flow on the event day.
 
 ### Writing the texts up front
 

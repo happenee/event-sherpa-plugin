@@ -43,7 +43,7 @@ Pro pozvané kontakty sledujete čtyři hodnoty:
 - **Reagováno** — klikl na tlačítko nebo otevřel microsite
 - **Registrováno** — dokončil formulář (už se překlápí do stavu *Zúčastním se*)
 
-Tyhle hodnoty jsou zároveň **filtry pro e-mailovou kampaň** — například *„pošli druhou vlnu všem, kdo ještě nereagoval“*. Viz [Cílení komunikace podle skupin a stavů](../04_komunikace-a-pozvanky/05_cileni-komunikace-podle-skupin-a-stavu.md).
+Tyhle hodnoty jsou zároveň **filtry pro e-mailovou kampaň** — například *„pošli druhou vlnu všem, kdo ještě nereagoval“*. Viz Cílení komunikace podle skupin a stavů.
 
 ### Aktivita v účastnické aplikaci
 
@@ -72,7 +72,7 @@ Tyto operace jsou logovány a promítají se do statistik okamžitě.
 
 ### Sdílení s managementem
 
-Statistiky s účastníky jsou vidět jen z administrace. Konkrétní pohled — *Zúčastním se* včetně doprovodu nebo *Odbaven* — odkazem sdílet nejde, stejně jako statistiky eventu. Kdo čísla potřebuje a do administrace nechodí, dostane je exportem ze sekce **Statistiky → Exporty**, nebo v podobě shrnutí, které mu připravíte. Viz [Interpretace statistik eventu](01_interpretace-statistik-eventu.md).
+Statistiky s účastníky jsou vidět jen z administrace. Konkrétní pohled — *Zúčastním se* včetně doprovodu nebo *Odbaven* — odkazem sdílet nejde, stejně jako statistiky eventu. Kdo čísla potřebuje a do administrace nechodí, dostane je exportem ze sekce **Statistiky → Exporty**, nebo v podobě shrnutí, které mu připravíte. Viz Interpretace statistik eventu.
 
 ## Na co si dát pozor
 

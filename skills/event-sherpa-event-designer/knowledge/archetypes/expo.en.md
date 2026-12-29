@@ -108,16 +108,16 @@ Verify the collection method, output fields, and authorized recipient beforehand
 
 ## Related articles
 
-- [Must-have, optional, and advanced features and modules by event type](../01_getting-started/06_must-have-optional-and-advanced-features-and-modules-by-event-type.md)
-- [Minimum recommended setup for small, medium, and larger events](../01_getting-started/07_minimum-recommended-setup-for-small-medium-and-larger-events.md)
-- [Recommended order for setting up an event step by step](../01_getting-started/08_recommended-order-for-setting-up-an-event-step-by-step.md)
-- [Managing Exhibitors](../03_content-and-attendee-experience/13_managing-exhibitors.md)
-- [Managing Sponsors](../03_content-and-attendee-experience/12_managing-sponsors.md)
-- [Building the event Agenda — architecture](../03_content-and-attendee-experience/06_building-the-event-agenda-architecture.md)
-- [How Networking works](../03_content-and-attendee-experience/16_how-networking-works.md)
-- [How the attendee app and its home screen work](../03_content-and-attendee-experience/14_how-the-attendee-app-and-its-home-screen-work.md)
-- [How check-in and QR-code scanning work](../05_event-day-and-on-site/01_how-check-in-and-qr-code-scanning-work.md)
-- [Printing badges](../05_event-day-and-on-site/02_printing-badges.md)
-- [Setting up Tickets](../02_event-setup-and-registration/10_setting-up-tickets.md)
-- [Recommended setup for a conference](03_recommended-setup-for-a-conference.md)
-- [Setting up Seating](../02_event-setup-and-registration/12_setting-up-seating.md)
+- Must-have, optional, and advanced features and modules by event type
+- Minimum recommended setup for small, medium, and larger events
+- Recommended order for setting up an event step by step
+- Managing Exhibitors
+- Managing Sponsors
+- Building the event Agenda — architecture
+- How Networking works
+- How the attendee app and its home screen work
+- How check-in and QR-code scanning work
+- Printing badges
+- Setting up Tickets
+- Recommended setup for a conference
+- Setting up Seating

@@ -70,7 +70,7 @@ Examples:
 7. On the **Engagement** tab, set defaults: **Session rating**, **Questions**, **Anonymous questions**, **Polls**.
 8. Save with **Save changes** or **Save and publish**.
 
-The order of steps 4 and 5 is not arbitrary. If you set **Visibility** to *Selected groups only*, **Registration only for selected groups** offers only those same groups — you can admit only someone who can see sessions of that type in the first place. So set visibility before registration; for the detail, see [Setting up workshops and session registration](08_setting-up-workshops-and-session-registration.md).
+The order of steps 4 and 5 is not arbitrary. If you set **Visibility** to *Selected groups only*, **Registration only for selected groups** offers only those same groups — you can admit only someone who can see sessions of that type in the first place. So set visibility before registration; for the detail, see Setting up workshops and session registration.
 
 ### Inheritance and overrides
 
@@ -91,7 +91,7 @@ You can reorder the rows in the **Types** tab manually by **dragging** them (by 
 - **The Type filter.** In the agenda on the microsite, in the mobile app, and in the web attendee app, the values of the **Type** filter appear in the order you arrange the types in the table. This lets you put the key types (for example, *Keynote*) at the top of the filter.
 - **Sessions at the same time.** When two sessions start at the same time, the agenda orders them by the order of their types — a type higher in the table appears first in the agenda.
 
-The same "drag to set the order" principle applies to **Stages** and **Tags** and their filters — see [How registration blocks, stages, and tags work](11_how-registration-blocks-stages-and-tags-work.md).
+The same "drag to set the order" principle applies to **Stages** and **Tags** and their filters — see How registration blocks, stages, and tags work.
 
 ### Changing a session's type
 
@@ -101,7 +101,7 @@ You can **change** a session's type in the session edit panel on the **Informati
 
 Hiding a type **hides every session** assigned to it. The sessions stop appearing to attendees in the app and on the microsite until the type is shown again.
 
-If sessions of the type have registered attendees, hiding the type shows a confirmation dialog with their number, including when you change the status of several types in bulk. **Remove attendees and save** cancels the registrations and hides the type; if you close the dialog, the change is not saved and the registrations stay. Canceled registrations do not come back when you publish the type again. [Managing sessions](21_managing-sessions.md) explains why it works this way and when attendees get an e-mail.
+If sessions of the type have registered attendees, hiding the type shows a confirmation dialog with their number, including when you change the status of several types in bulk. **Remove attendees and save** cancels the registrations and hides the type; if you close the dialog, the change is not saved and the registrations stay. Canceled registrations do not come back when you publish the type again. Managing sessions explains why it works this way and when attendees get an e-mail.
 
 ### Deleting a type
 
@@ -111,7 +111,7 @@ You cannot delete a type if sessions are still assigned to it. Move the sessions
 
 ### A type-setting change does not reach sessions switched to *Custom* — the organizer expects those to reconcile too
 
-A change at the type level flows through to every session that still inherits the setting — the ones with the toggle on **Default**, existing sessions included. Sessions where you switched the setting to **Custom** are decoupled from the type and will not receive the change; reconcile those on each session individually — by switching it back to **Default**, or by editing its custom values (see [Managing sessions](21_managing-sessions.md)).
+A change at the type level flows through to every session that still inherits the setting — the ones with the toggle on **Default**, existing sessions included. Sessions where you switched the setting to **Custom** are decoupled from the type and will not receive the change; reconcile those on each session individually — by switching it back to **Default**, or by editing its custom values (see Managing sessions).
 
 ### A custom type is created without deciding on the base behavior, and the organizer later finds out a Workshop cannot be switched to Time slots
 

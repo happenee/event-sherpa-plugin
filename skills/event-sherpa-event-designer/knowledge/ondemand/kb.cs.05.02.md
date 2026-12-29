@@ -82,11 +82,11 @@ Data se čerpají z **kontaktních údajů ve správě kontaktů**. Pokud účas
 
 ### Kdy na jmenovku tisknout QR kód
 
-**Jen tehdy, když plánujete v účastnické aplikaci zapnout engagement funkci Účastníci** (Networking s QR skenováním). Účastníci si tam navzájem skenují QR ze jmenovek, aby si uložili kontakt. Pokud tuto funkci nepoužíváte, QR kód na jmenovce je zbytečný. QR **lze tisknout pouze na velkou jmenovku 80 × 50 mm s normální velikostí písma**. Detail v článku [Jak funguje Networking](../03_obsah-a-zkusenost-ucastnika/16_jak-funguje-networking.md).
+**Jen tehdy, když plánujete v účastnické aplikaci zapnout engagement funkci Účastníci** (Networking s QR skenováním). Účastníci si tam navzájem skenují QR ze jmenovek, aby si uložili kontakt. Pokud tuto funkci nepoužíváte, QR kód na jmenovce je zbytečný. QR **lze tisknout pouze na velkou jmenovku 80 × 50 mm s normální velikostí písma**. Detail v článku Jak funguje Networking.
 
 ### Tisk bez skenu — rychlé přidání účastníka
 
-Když někdo dorazí bez registrace, založíte ho přímo v servisní aplikaci přes **Přidat účastníka** (v seznamu *Účastníci*) a pak mu vytisknete jmenovku tlačítkem **Tisk badge**. Totéž jde i ve webovém **Check-inu (Prezenci)**. Detail v článku [Jak funguje check-in a skenování QR kódů](01_jak-funguje-check-in-a-skenovani-qr-kodu.md).
+Když někdo dorazí bez registrace, založíte ho přímo v servisní aplikaci přes **Přidat účastníka** (v seznamu *Účastníci*) a pak mu vytisknete jmenovku tlačítkem **Tisk badge**. Totéž jde i ve webovém **Check-inu (Prezenci)**. Detail v článku Jak funguje check-in a skenování QR kódů.
 
 ## Na co si dát pozor
 

@@ -35,11 +35,11 @@ Pozor na to, že přiřazení je jednorázová akce, ne živá vazba. Když do s
 
 ### Hromadný import z Excelu
 
-U desítek a stovek lidí použijte import ve **Správě kontaktů a skupin**. V šabloně můžete rovnou uvést skupinu (s prefixem `#`) a preferovaný jazyk. Po importu přiřadíte skupinu k události a máte hotovo. Detailní postup je v článku [Správa kontaktů a skupin ve workspace](03_sprava-kontaktu-a-skupin-ve-workspace.md).
+U desítek a stovek lidí použijte import ve **Správě kontaktů a skupin**. V šabloně můžete rovnou uvést skupinu (s prefixem `#`) a preferovaný jazyk. Po importu přiřadíte skupinu k události a máte hotovo. Detailní postup je v článku Správa kontaktů a skupin ve workspace.
 
 ### Host bez registrace na místě
 
-Když někdo dorazí bez registrace, nemusíte ho zakládat v administraci. V servisní aplikaci v **Režimu obsluhy** je v záložce **Účastníci** tlačítko **Přidat účastníka** — zadáte e-mail, jméno, příjmení, firmu a pozici, uložíte, odbavíte a případně vytisknete jmenovku. Detail v článku [Jak funguje check-in a skenování QR kódů](../05_den-akce-a-provoz/01_jak-funguje-check-in-a-skenovani-qr-kodu.md).
+Když někdo dorazí bez registrace, nemusíte ho zakládat v administraci. V servisní aplikaci v **Režimu obsluhy** je v záložce **Účastníci** tlačítko **Přidat účastníka** — zadáte e-mail, jméno, příjmení, firmu a pozici, uložíte, odbavíte a případně vytisknete jmenovku. Detail v článku Jak funguje check-in a skenování QR kódů.
 
 ### Ruční přidání na session nebo do časového slotu
 

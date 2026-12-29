@@ -21,7 +21,12 @@ You take the brief's form over and write nothing of your own.
    some questions optional, the others are required; record that reading once
    in `decisions` as an assumption to confirm.
 5. Information blocks (an intro, a photo and video notice) are texts, not
-   questions. They go into `content_items` and, because the MCP write has no
-   information text, into `blocked_operations` with their manual step.
+   answers. Each goes into `content_items` and becomes a question of type
+   `infoText`, state `optional`, without options, Other, limits or
+   `used_for`: its heading or a text of at most 150 characters is the label,
+   a longer body the description (at most 2000, no line breaks). A block the
+   brief gives without its wording, or one that does not fit, goes into
+   `blocked_operations` with its manual step. An `infoText` block records no
+   consent.
 6. Things the organizer postponed on purpose go to `deferred`. Ask no
    question; what truly blocks the write goes to `blocked_operations`.

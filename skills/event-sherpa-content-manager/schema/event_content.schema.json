@@ -486,7 +486,7 @@
     },
     "partners": {
       "type": "array",
-      "description": "Sponsors and exhibitors of the event. No MCP tool writes them yet, so each one is a manual step in blocked_operations.",
+      "description": "Sponsors and exhibitors of the event. They are written through their own preview (preview_event_partners), not program-v1: a partner is ready when it is confirmed and named, and a sponsor also needs its category; one that is not ready is in open_items or blocked_operations, and what waits (a story change, a block not yet a session, the logo) is in blocked_operations with the manual step.",
       "items": {
         "type": "object",
         "additionalProperties": false,

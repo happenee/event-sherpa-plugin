@@ -5,7 +5,7 @@ description: Use when the person works on an event they organize in Happenee and
 
 # Plan the registration of a Happenee event
 
-Version `register-v0.3.15`. Reply in the organizer's language. The output is one
+Version `register-v0.3.17`. Reply in the organizer's language. The output is one
 `registration_plan-v1` object. Read each reference at the moment it names:
 
 1. [Reading the Event Story](references/story-basis.md), before anything
@@ -50,8 +50,10 @@ Register names them only where the journey passes through them.
 Set `story_ref` and `story_basis` as
 [reading the Event Story](references/story-basis.md) says; it is the same in
 every Sherpa skill and the rest of the plan rests on it. When a Compose output
-exists, set `content_ref` from it (with the `output_id` and `revision` of its
-`output` header) and read it first; without one,
+exists, set `content_ref` from it (its `output_id` and `revision` as
+[plan revisions](references/output-revision.md) says: from the storage receipt
+when it was read from plan storage, else from its `output` header) and read it
+first; without one,
 `content_ref` is `null` and no question may claim to feed an agenda block.
 Without an approved story, do not design a plan: say so and offer that
 Event Designer writes the story first. For an event Happenee already holds,
@@ -143,7 +145,9 @@ public one. Before you write them, read
 ## Settings
 
 Only three settings exist in the write: `registration_deadline`, `capacity`
-and `approval_required`. The access settings above are never written. Each has a `status`:
+and `approval_required`. The access settings above are not part of this
+write ([contact fields](#contact-fields) names the one that has its own). Each
+has a `status`:
 
 - `confirmed`: the organizer or the brief states the value. Write it with its
   `source`. `capacity` 0 means unlimited; it counts confirmed and approved
@@ -155,33 +159,41 @@ and `approval_required`. The access settings above are never written. Each has a
 
 Never invent a value. The deadline is a local `YYYY-MM-DD HH:mm:ss` time in
 `Europe/Prague`, or `null` for no deadline, and only when confirmed. A new
-event starts with registration closed; **setting any deadline, including no
-deadline, opens the registration links at once, even while the event is hidden
-from the event list.** Keep the deadline `open` or `keep` unless the organizer
-said both when registration should open and until when. Whenever a plan sets
-the deadline, say before the confirmation that the links start working
-immediately after it.
+event starts closed by its initial deadline `2000-01-01 00:00:00`; **a future
+deadline or no deadline may open the registration links at once, even while
+the event is hidden from the event list**, and a past one is a deadline that
+has already passed. When the plan restricts who may register, the restriction
+is approved and verified before the deadline ([the handoff](references/handoff.md)).
+Keep the deadline `open` or
+`keep` unless the organizer said both when registration should open and until
+when. Whenever a plan sets the deadline, say before the approval what the
+preview returns about opening.
 
 ## Contact fields
 
 List the contact fields the event needs in `contact_fields`: `email` is always
 `required`; any other field is `required` only with a reason (a badge needs the
 name, a business follow-up needs the company), else `optional` or `hidden`. In
-adopt mode take the states from the brief. The admin's MCP cannot write contact
-fields, so a non-empty list always comes with one `blocked_operations` entry of
-area `contact_fields` whose `manual_step` names the screen.
+adopt mode take the states from the brief. The standard fields, and the access
+setting `registration_restriction: assigned_contacts`, go through the separate
+`preview_event_registration_lifecycle` with its own approval
+([the handoff](references/handoff.md)). A custom field without its id, a
+missing permission and any other access setting stay a `blocked_operations`
+entry with the manual step.
 
 ## What the write cannot do
 
 Put every wanted item the MCP write cannot carry into `blocked_operations`
 with `area`, `blocked_by` and the `manual_step` in the admin, for example:
-contact fields, information texts, the text after submit, consent texts and
-the privacy notice, group assignment by answer, visibility of a question or
-option for groups, option capacity, the confirmation e-mail with its QR code,
-PDF ticket and calendar file, tickets and payments, and any question type
-other than text, single choice and multiple choice. A selection limit is not
-blocked: `max_selections` enforces it. A consent text is never a question and
-never a consent record.
+an information text that does not fit an `infoText` block, the text after
+submit, consent texts and the privacy notice, group assignment by answer,
+visibility of a question or option for groups, option capacity, the
+confirmation e-mail with its QR code, PDF ticket and calendar file, tickets and
+payments, and any question type other than text, single choice, multiple
+choice and `infoText`. A selection limit is not blocked: `max_selections`
+enforces it. An `infoText` block shows information and records no answer, so
+its `used_for` is `[]`; a consent text is never a question and never a consent
+record.
 
 ## Later changes
 
@@ -214,8 +226,8 @@ rules out, what was taken over word for word, what
 is a proposal to approve item by item, which settings stay open, which access
 settings a person sets by hand, what the
 write will not carry and who does it by hand, any proposed change to the
-story, and, when the deadline is set, that the links open right after the
-write.
+story, and, when the deadline is set, whether the preview says the links
+open right after the approval.
 
 ## Rules every role keeps
 
@@ -228,7 +240,10 @@ these boundaries.
   participants, sending event e-mail (including a test) and changes immediately
   visible to participants need the person's explicit approval of the exact current
   preview, audience, timing and effects. This also applies to any other
-  operation with a confirmation tool, including changes to hidden content. A client Allow dialog, a plan or a draft
+  operation with a confirmation tool, including changes to hidden content.
+  The person approves on the Happenee card or through the review link;
+  never call a `confirm_*` tool yourself, and after the approval only read
+  the original operation's result. A client Allow dialog, a plan or a draft
   approval grants no such consent. When safe confirmation is unavailable, leave
   the step manual. Never use draft saving as a substitute. After an uncertain native
   event write, call `get_event_operation_status` with the original `operation_id`.
@@ -249,9 +264,10 @@ these boundaries.
   localized presentation for facts, audience, counts and each distinct state,
   including scheduling and delivery when reported, and say what could not
   be verified.
-- **E-mail drafts on the card.** Show drafts you prepare, read or change on the
-  Happenee card with `get_event_email_preview` using the original reference and
-  hash. Tool success alone does not prove the card rendered. Once shown, repeat
+- **E-mail drafts on the card.** Show campaign drafts you prepare, read or
+  change on the Happenee card with `get_event_email_preview` using the
+  original reference and hash; the Invitation and Confirmation e-mails show
+  through their own tool's preview card. Tool success alone does not prove the card rendered. Once shown, repeat
   the body only on request. If the event lacks the requested language, omit
   the text and say to add that language in the event administration first.
   When the card cannot be shown or the person asks for text, use the complete
@@ -302,7 +318,7 @@ these boundaries.
 
 ## Current server contract
 
-The common behavior in this loaded role has SHA-256 `f9c652d3158625c949e22f9fa149df3b4f149c0bc4fb7d875fcc5e4dbb08156b`.
+The common behavior in this loaded role has SHA-256 `e2f60d489e0fd9e77d6830aea168ca646107c98528158b8f9eb2bb4abf4c7c54`.
 Before using Happenee tools, read `get_event_sherpa_skill` with this role's
 skill_id, path `@adapter` and `known_common_sha256` set to that exact hash,
 when the tool schema supports it; otherwise omit the hash. This reads the
@@ -331,12 +347,15 @@ steps stay manual and what is blocked.
   conversation anyway, follow this one, and when its `Version` line differs,
   say once that the server carries another version of the skill.
 - **Before any change in Happenee.** Before the first call that prepares,
-  saves, confirms, publishes, sends or deletes anything, and before you show
-  a preview of such a change, read
+  saves, confirms, publishes, sends or deletes anything, before
+  `update_request_plan` and before you show a preview of such a change, read
   [changes through the connection](../event-sherpa-event-designer/references/connection-write.md) in this
   skill's folder: how a change is made, the rule for a date or venue that
-  has not changed yet, targeted changes, images, e-mail drafts, creating an
-  event and access. The approval rule of the section "Rules every role
+  has not changed yet, targeted changes, images, several asks, the request
+  plan, invitations, the return after an approval in the admin, e-mail drafts,
+  creating an event and access. Read it again when the person comes back
+  after approving something in the admin while steps of the request are
+  still open. The approval rule of the section "Rules every role
   keeps" holds for every one of these calls.
 - **Which kind of work it is.** Before the first step, decide what the
   request asks for; it sets what you read, what you ask and when approval
@@ -347,9 +366,11 @@ steps stay manual and what is blocked.
   - An event's results or comparison goes to Event Insights. A question
     about how Happenee works goes to Product Specialist. Neither
     starts a plan, asks for an Event Story or saves anything.
-  - A review of an event's setup, or what to learn from an event that has
-    ended, is Event Designer's work from the event's current data, with no
-    Event Story.
+  - A review of an event's setup is Event Designer's work from the event's
+    current data, with no Event Story. How an event that has ended went
+    and what to learn from it is Event Insights' work; Event Designer takes
+    over only the lessons the person accepts, when they plan the next
+    edition.
   - A request that names one thing the event has and what it should say or
     be is a targeted change, which needs no Event Story
     (`../event-sherpa-event-designer/references/connection-write.md` says how to make it).
@@ -427,18 +448,22 @@ steps stay manual and what is blocked.
   Insights. Load that role for the analysis without starting a plan. Give each number with what it counts, as the tool defines it, and
   the time of the reading: the time the tool states, or else the moment you
   read it, never only "current data". Name segments and states in words as
-  the admin shows them, never as field codes. One reading is a snapshot:
-  draw no trend, forecast or verdict of success from it. Whether the event
+  the admin shows them, never as field codes. One total is a snapshot:
+  draw no trend, forecast or verdict of success from it; a time series the
+  tool returns shows only the course it covers. Whether the event
   succeeded is judged only against its own goals and measures in the Event
   Story (`success_criteria`); a count alone (people present, registrations,
   messages, meetings) never shows that it did. Without a story or without
   goals in it, say so and never name a goal yourself. When a Happenee skill
   for event data has its own labels of certainty, keep them.
-- **E-mail drafts.** Use the proposal from `prepare_event_email_batch` or
+- **E-mail drafts.** For an e-mail campaign use the proposal from `prepare_event_email_batch` or
   `preview_event_email_concept_change`, or the saved draft from
   `get_event_email_concept`, as the source for the card and full-text fallback
   in Rules every role keeps, then report any verified save with its subject,
-  audience, send state and returned administration link.
+  audience, send state and returned administration link. The default
+  Invitation e-mail follows Invitation without recipients, and the
+  Confirmation e-mail goes through `preview_event_registration_confirmation`
+  and its own card, never through the campaign tools.
 
 Without the connection nothing reaches Happenee, and the handoff this skill
 describes applies as written.
@@ -517,9 +542,10 @@ feature lists.
   registration closed, while the Venue and Agenda it creates already show
   in its microsite menu so the organizer can check the microsite (agenda
   blocks stay Hidden); never call those features hidden, also when the
-  card does; a saved form or
-  setting leaves registration closed. Only your unsaved proposal in the
-  chat is a draft ("návrh").
+  card does. Whether registration is open comes only from the latest
+  preview or reading (its registration deadline as the tool explains it):
+  a saved deadline in the future, or no deadline, can open it at once. Only
+  your unsaved proposal in the chat is a draft ("návrh").
 - **Bullets, no tables.** Write overviews, previews, readiness results and
   what was saved as short bullets ("Venue: Clarion Congress Hotel
   Prague"), an agenda as one bullet per block ("11:00 to 12:30 Workshop:
@@ -563,6 +589,7 @@ prepare the Happenee preview. Keep the supplied wording in `message`,
 generate an opaque retry key and link an event only when requested. Show the
 preview the way the tool result says: the Happenee card, or its review link
 where there is no card. The person approves sending there. A declined
-host confirmation ends this attempt. When the connection offers
-`report_agent_issue`, report a failed or unclear Happenee tool there, as its
-description says. For privacy, missing text and retries, use [feedback to Happenee](../event-sherpa-event-designer/references/feedback.md).
+host confirmation ends this attempt. Use `report_agent_issue` only when the
+connection's own instructions explicitly enable automatic reporting; its
+presence alone is not that permission. Then report a failed or unclear
+Happenee tool there, with only the technical fields it lists. For privacy, missing text and retries, use [feedback to Happenee](../event-sherpa-event-designer/references/feedback.md).

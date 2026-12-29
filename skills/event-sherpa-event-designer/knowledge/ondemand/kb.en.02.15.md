@@ -35,11 +35,11 @@ Note that the assignment is a one-off action, not a live link. If you add a pers
 
 ### Bulk import from Excel
 
-For tens or hundreds of people, use the import in **Contacts and groups**. In the template you can set the group directly (with the `#` prefix) and the preferred language. After the import, assign the group to the event and you are done. The full procedure is in [Managing contacts and groups in your workspace](03_managing-contacts-and-groups-in-your-workspace.md).
+For tens or hundreds of people, use the import in **Contacts and groups**. In the template you can set the group directly (with the `#` prefix) and the preferred language. After the import, assign the group to the event and you are done. The full procedure is in Managing contacts and groups in your workspace.
 
 ### Walk-ins on site
 
-When somebody arrives without a registration, you do not have to create them in the admin. In the Service app in **Staff mode**, the **Attendees** tab has an **Add attendee** button — you enter the e-mail, first name, last name, company, and job title, save, check them in, and print a badge if you need to. See [How check-in and QR-code scanning work](../05_event-day-and-on-site/01_how-check-in-and-qr-code-scanning-work.md) for details.
+When somebody arrives without a registration, you do not have to create them in the admin. In the Service app in **Staff mode**, the **Attendees** tab has an **Add attendee** button — you enter the e-mail, first name, last name, company, and job title, save, check them in, and print a badge if you need to. See How check-in and QR-code scanning work for details.
 
 ### Adding someone to a session or a time slot manually
 

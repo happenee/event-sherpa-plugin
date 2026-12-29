@@ -71,7 +71,7 @@ Decide by **how many speakers you have and how much of your draw they are**. At 
 
 Watch the word **rows**: how many speakers fit on a row depends on the screen width and on the display level, so "rows" and "speakers" are not the same thing. To see how many the preview actually shows, open the **Microsite** button in the top right after you save.
 
-So the shape of the speaker listing is **not governed by an individual speaker's settings** but by this choice on the tab. Profile details are in [Managing Speakers](03_managing-speakers.md).
+So the shape of the speaker listing is **not governed by an individual speaker's settings** but by this choice on the tab. Profile details are in Managing Speakers.
 
 ### How the agenda is shown on the home page
 
@@ -97,7 +97,7 @@ Confirm your choice with **Save**.
 
 This is where page length is worth thinking about. An agenda of thirty sessions, each with a full description, its speakers, and links to their profiles, turns the home page into a column several metres long that attendees give up scrolling. The combination that almost always works: **a preview of the first 6 sessions** plus **Link to session detail** and **Display speakers** — the home page shows what the event is about, and anyone who wants more clicks through.
 
-Keep those **400 characters** in mind while you are writing the agenda: if your session descriptions run longer and the checkbox stays off, attendees see only the beginning of them on the home page. See [Managing sessions](21_managing-sessions.md) for writing descriptions.
+Keep those **400 characters** in mind while you are writing the agenda: if your session descriptions run longer and the checkbox stays off, attendees see only the beginning of them on the home page. See Managing sessions for writing descriptions.
 
 ### Quick filters next to the agenda
 
@@ -112,7 +112,7 @@ How the buttons behave:
 - **The setting belongs to each Sessions tab separately.** A microsite with two agendas can have quick filters on for one and off for the other.
 - With tags, the buttons take the **tag color**, so the row matches the tags on the session cards.
 
-**The agenda settings govern both the list and the saved choice.** Whether a filter reaches the dropdown at all is decided by the **Show filter** toggle for that filter under *Content → (agenda) → Settings*. Turn it off for the filter currently chosen as the quick filter and Happenee resets the choice to *Do not show* in the same step — no saved state survives in which the chosen filter cannot render on the home page. Removing a single value (one stage, one tag) is a different matter: the choice stays and the row of buttons simply loses that value. For how the filters fit together, see [How registration blocks, stages, and tags work](11_how-registration-blocks-stages-and-tags-work.md).
+**The agenda settings govern both the list and the saved choice.** Whether a filter reaches the dropdown at all is decided by the **Show filter** toggle for that filter under *Content → (agenda) → Settings*. Turn it off for the filter currently chosen as the quick filter and Happenee resets the choice to *Do not show* in the same step — no saved state survives in which the chosen filter cannot render on the home page. Removing a single value (one stage, one tag) is a different matter: the choice stays and the row of buttons simply loses that value. For how the filters fit together, see How registration blocks, stages, and tags work.
 
 Quick filters earn their place when the agenda runs in several parallel tracks — several stages, several topic tracks. Attendees see on the home page how many tracks the event has and switch into one with a click. For a single-day agenda in one room, leave it on **Do not show**: a row with a single button helps nobody and only adds an element above the agenda.
 
@@ -157,7 +157,7 @@ So change the slug before you send the link out for the first time: for a freshl
 
 ### White label: the microsite on your own domain
 
-If your workspace has a **white label** setup (your own domain, logo, and attendee app under your own name), the microsite does not run on `www.happenee.com` but on your domain. The address keeps the same shape with a different domain, `https://<your domain>/events/<slug>`, and the same slug rules apply, including uniqueness across all of Happenee. You cannot set the domain in the administration — white label is arranged by **customer support**, and you should plan for several weeks of lead time. How white label affects e-mails and the attendee app is covered in [The attendee's journey from the microsite to the attendee app](../04_communication-and-invitations/07_the-attendees-journey-from-the-microsite-to-the-attendee-app.md).
+If your workspace has a **white label** setup (your own domain, logo, and attendee app under your own name), the microsite does not run on `www.happenee.com` but on your domain. The address keeps the same shape with a different domain, `https://<your domain>/events/<slug>`, and the same slug rules apply, including uniqueness across all of Happenee. You cannot set the domain in the administration — white label is arranged by **customer support**, and you should plan for several weeks of lead time. How white label affects e-mails and the attendee app is covered in The attendee's journey from the microsite to the attendee app.
 
 ### Sharing and visibility
 

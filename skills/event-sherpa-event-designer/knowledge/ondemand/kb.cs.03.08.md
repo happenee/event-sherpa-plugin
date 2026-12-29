@@ -73,7 +73,7 @@ Použití: workshop s objednaným cateringem nebo tištěnými materiály, kde p
 E-mail organizátorovi, když se účastník sám zaregistruje nebo registraci zruší. Po zapnutí vyplníte adresy příjemců (víc adres oddělte čárkou); bez adresy nastavení neuložíte. Vhodné pro workshopy s asistentem, který plánuje kapacitu (catering, materiály).
 
 **Upozornění účastníkovi při změně registrace na session.**
-Potvrzovací e-mail účastníkovi, když se sám zaregistruje nebo registraci zruší. Na ruční přidání a odebrání účastníka organizátorem se nevztahuje. To řídí samostatný přepínač **Upozornění účastníkovi při manuálním přiřazení/odebrání**, který není mezi registračními poli: najdete ho jen u konkrétní session na záložce **Účastníci** a z typu se nedědí (viz [Správa sessions](21_sprava-sessions.md)).
+Potvrzovací e-mail účastníkovi, když se sám zaregistruje nebo registraci zruší. Na ruční přidání a odebrání účastníka organizátorem se nevztahuje. To řídí samostatný přepínač **Upozornění účastníkovi při manuálním přiřazení/odebrání**, který není mezi registračními poli: najdete ho jen u konkrétní session na záložce **Účastníci** a z typu se nedědí (viz Správa sessions).
 
 **Odeslat ICS účastníkovi.**
 Přiloží k potvrzovacímu e-mailu ICS soubor, kterým si účastník session přidá do kalendáře. Samostatný e-mail neposílá: když je *Upozornění účastníkovi při změně registrace na session* vypnuté, účastník po registraci nedostane nic, ani ICS. Přikládá se také k e-mailu o ručním přidání účastníka.

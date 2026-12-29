@@ -25,15 +25,15 @@ version: 2
 
 **+ Add** offers nine engagement features. Four are covered in this article; the other five have their own:
 
-- **QR ticket** — *Check-in attendees and print badges*. Attendees carry their ticket in the app, and the link on the card opens *On-site check-in*. See [How check-in and QR-code scanning work](../05_event-day-and-on-site/01_how-check-in-and-qr-code-scanning-work.md).
-- **Guest QR code** — *QR code for the guest selected in the registration form*. It appears only when the form asks about companions; you set that up in [Setting up the Registration form](../02_event-setup-and-registration/05_setting-up-the-registration-form.md).
-- **Notifications** — *In-app announcements and push notifications*. See [Using Notifications in the attendee app](../04_communication-and-invitations/08_using-notifications-in-the-attendee-app.md).
+- **QR ticket** — *Check-in attendees and print badges*. Attendees carry their ticket in the app, and the link on the card opens *On-site check-in*. See How check-in and QR-code scanning work.
+- **Guest QR code** — *QR code for the guest selected in the registration form*. It appears only when the form asks about companions; you set that up in Setting up the Registration form.
+- **Notifications** — *In-app announcements and push notifications*. See Using Notifications in the attendee app.
 - **Polls** — *Interactive polls and contests*. Below in this article.
 - **Questions** — *Audience questions*. Below in this article.
 - **Survey** — *Feedback, opinions, follow-up questions*. Below in this article.
-- **Attendees** — *Networking and meetings*. See [How Networking works](16_how-networking-works.md).
+- **Attendees** — *Networking and meetings*. See How Networking works.
 - **Registration information** — *Attendee details submitted during registration*. Below in this article.
-- **Online module** — *Livestream, video, 3D, social wall, games*. See [Using the Online module](18_using-the-online-module.md).
+- **Online module** — *Livestream, video, 3D, social wall, games*. See Using the Online module.
 
 ### Three places where the same names appear
 

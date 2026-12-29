@@ -12,13 +12,13 @@ emit a plan.
 | `output` | id and revision of this plan, the same shape in every Event Sherpa skill: `output_id` (assigned by whoever stores the plan, copied, `null` when not stored), `revision` (`1` for a new plan, else the previous plus 1), `supersedes_revision`, `change_id`, `bindings[]` (written only by the MCP, copied unchanged); see [plan revisions](output-revision.md) |
 | `story_ref` | the approved Event Story: `story_id` and `story_version` from its `presentation`, always set; `blueprint_id` and `revision` (string or integer) when the story is stored, both `null` for a story made in the conversation |
 | `story_basis` | what the plan took from the story: `source`, `archetypes[]`, the eight `modules[]` with their `selection`; the same shape in every Event Sherpa skill, see [reading the Event Story](story-basis.md) |
-| `content_ref` | the Compose output the plan reads: `schema_version` (`event_content-v1`), its `story_id`, `story_version` and `mode` and the `output_id` and `revision` of its `output` header (revision `1` for an output without one); `null` when there is no Compose output |
+| `content_ref` | the Compose output the plan reads: `schema_version` (`event_content-v1`), its `story_id`, `story_version` and `mode` and its `output_id` and `revision`: the storage receipt's `plan_id` and `revision` when it was read from plan storage, else those of its `output` header (revision `1` for an output without one); `null` when there is no Compose output |
 | `language` | `cs` or `en`, same as the story |
 | `mode` | `compose` (proposes) or `adopt` (takes over a finished form, writes no text) |
 | `admin_archetype` | `conference`, `internal`, `networking` or `null`, see below |
 | `journey[]` | exactly three entries, see below |
 | `settings` | `registration_deadline`, `capacity`, `approval_required`, see below |
-| `access_settings` | `registration_restriction`, `app_visibility`, `app_access`: who may register and how the event shows in the Attendee app (KB 02.04); never written, see below |
+| `access_settings` | `registration_restriction`, `app_visibility`, `app_access`: who may register and how the event shows in the Attendee app (KB 02.04); not part of the registration write, see below |
 | `contact_fields[]` | `field`, `custom_label`, `state`, `reason`, `source` |
 | `form` | `questions[]`, see below |
 | `content_items[]` | every text, same shape as in `event_content-v1` |
@@ -74,7 +74,7 @@ Each of the three settings is `{status, value, source}`.
 
 | Setting | `value` when confirmed |
 |---|---|
-| `registration_deadline` | local `YYYY-MM-DD HH:mm:ss` in `Europe/Prague`, or `null` for no deadline; either opens registration at once |
+| `registration_deadline` | local `YYYY-MM-DD HH:mm:ss` in `Europe/Prague`, or `null` for no deadline; a new event is closed only by its initial `2000-01-01 00:00:00`, a future deadline or none may open registration at once, and a past one is a deadline that has already passed |
 | `capacity` | integer, `0` for unlimited; counts confirmed and approved attendees, not companions |
 | `approval_required` | `true` or `false` |
 
@@ -88,11 +88,12 @@ story or added by a story change.
 
 ## Access settings
 
-Each of the three is `{status, value, reason, kb_ref, source}`. The MCP write
-sets none of them; a person sets them in Nastavení události → Nastavení
-přístupů a registrace after confirming them, so every `confirmed` or
-`proposal` one comes with a `blocked_operations` entry of area
-`access_settings`.
+Each of the three is `{status, value, reason, kb_ref, source}`. Only
+`registration_restriction: assigned_contacts` has a write, through the
+lifecycle preview ([the lifecycle preview](admin-registration.md#the-lifecycle-preview)).
+A person sets the rest in Nastavení události → Nastavení přístupů a
+registrace after confirming them, so every other `confirmed` or `proposal`
+one comes with a `blocked_operations` entry of area `access_settings`.
 
 | `status` | Meaning |
 |---|---|
@@ -132,13 +133,13 @@ only on tickets.
 |---|---|
 | `ref` | `new:<token>` for a question the event does not have yet (letters, digits, `_` and `-`, first a letter or digit, at most 64), or the exact `q:ID` read from the event; stable across revisions |
 | `code` | the organizer's own label, for example `Q1` or `AI2`, else `null` |
-| `type` | `text`, `singleSelect`, `multiSelect`, or `null` when not confirmed; an existing `q:ID` keeps the type it was read with |
+| `type` | `text`, `singleSelect`, `multiSelect`, `infoText` (an information block: state `optional`, no options, Other, limits or `used_for`; no consent record), or `null` when not confirmed; an existing `q:ID` keeps the type it was read with |
 | `label_ref`, `description_ref` | `content_id`s of the question's texts; `description_ref` may be `null` |
 | `state` | `required`, `optional`, or `null` when not confirmed |
 | `allow_other` | `true` adds the admin's Other choice |
 | `min_selections`, `max_selections` | `multiSelect` only, integer or `null` (no limit); for an existing question, the limits it should have after the write, so copy the read ones unless they change |
 | `options[]` | `ref` (`new:<token>` or `o:ID`), `label_ref`, `shows[]` (question refs this option reveals) |
-| `used_for[]` | `use` (`programme`, `segment`, `branch`, `follow_up`, `ops`), `blocks` (Compose block ids, required for `programme`), `note`; never empty |
+| `used_for[]` | `use` (`programme`, `segment`, `branch`, `follow_up`, `ops`), `blocks` (Compose block ids, required for `programme`), `note`; never empty, and always `[]` on `infoText`, which records no answer |
 | `source` | where the question comes from: brief, answer, decision id or `proposal` |
 
 The order of `questions` is the order of the form, and the order of `options`
@@ -158,17 +159,18 @@ output keeps its `content_id`, `text` and `authority`.
 
 | registration_plan-v1 | `preview_event_registration_change` |
 |---|---|
-| `settings.*` with `status: confirmed` | `settings.<name>`; other statuses are left out |
-| non-empty `form.questions` | `form.enable: true` and `form.questions` |
-| `ref`, `type`, `state`, `allow_other` | the same keys |
+| `settings.*` with `status: confirmed` | `settings.<name>`; other statuses are left out. When `registration_restriction` limits who may register and is not `keep`, a deadline that may open registration stays out: the restriction is approved and read back as verified first, then the deadline goes through a fresh lifecycle preview in a later turn |
+| non-empty `form.questions` | `form.enable: true` and `form.questions`, without a question named in `story_changes[].refs` and the follow-ups only it reveals; they wait for the change |
+| `ref`, `type`, `state`, `allow_other` | the same keys; `infoText` without `allow_other` |
 | text of `label_ref`, `description_ref` | `label`, `description` |
 | position in the list | `position`: 0, 10, 20 and so on |
 | `min_selections`, `max_selections` | the same keys; a new question gets them only when not `null`, an existing `multiSelect` question always gets both, so `null` removes a limit the event has |
 | `options[].ref`, text of `label_ref`, position | `options[]` with `ref`, `label`, `position` |
-| `options[].shows` | `form.branches[]` as `{option, shows}` |
+| `options[].shows` | `form.branches[]` as `{option, shows}`, never with a held question; an existing `o:ID` option that names a held question gets no entry, so its saved reveals stay until the change is approved |
 | `admin_archetype` | `archetype`; a plan with `null` does not convert |
-| `access_settings` other than `keep` | not written; shown to the person with their status and article |
-| `contact_fields`, `blocked_operations` | not written; shown to the person as manual steps |
+| standard `contact_fields`, confirmed `registration_restriction: assigned_contacts` | not in this preview; the lifecycle preview ([mapping](admin-registration.md#the-lifecycle-preview)). A plan with only these converts to the lifecycle preview alone |
+| remaining `access_settings` that are not `keep`, custom contact fields | not written; shown to the person with their status and article |
+| `blocked_operations` | not written; shown to the person as manual steps |
 | `story_changes` | not written; shown to the person and, once approved, taken to Describe |
 
 `event_id`, `culture` and `source_hash` come from `get_event_registration`
@@ -198,10 +200,11 @@ line below holds; fix what does not, or move it to `open_items` or
   set only when the organizer said both when registration opens and until
   when.
 - `contact_fields` holds `email` as `required` and a reason for every other
-  `required` field. A non-empty list comes with a `blocked_operations` entry
-  of area `contact_fields`, and any `access_settings` with one of area
-  `access_settings`.
-- Each question says in `used_for` what its answer serves. A choice question
+  `required` field. An access setting other than the restriction to assigned
+  contacts comes with a `blocked_operations` entry of area `access_settings`.
+- Each question except `infoText` says in `used_for` what its answer serves;
+  an `infoText` block records no answer, so its `used_for` is `[]`.
+  A question that waits on a story change is named in that change's `refs`. A choice question
   has its options or an `open_items` entry of kind `copy`. Selection limits
   stand only on `multiSelect`, within its number of options. Branching goes
   two levels deep at most, and no option shows its own question.

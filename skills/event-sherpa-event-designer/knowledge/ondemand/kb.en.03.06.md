@@ -129,7 +129,7 @@ The **Settings** tab has no **Save** button. The system saves every toggle chang
 
 ### Visibility on the microsite and in the app
 
-All content features (the Agenda included) have separate visibility toggles for the microsite and the attendee app. In the app, sessions are listed in chronological order; sessions with the same start time are ordered by the order of their types (see [How session types work](07_how-session-types-work.md)). Registration for sessions of type **Workshop** and **Time slots** is available **only in the attendee app** — an attendee cannot sign up for a workshop through the microsite.
+All content features (the Agenda included) have separate visibility toggles for the microsite and the attendee app. In the app, sessions are listed in chronological order; sessions with the same start time are ordered by the order of their types (see How session types work). Registration for sessions of type **Workshop** and **Time slots** is available **only in the attendee app** — an attendee cannot sign up for a workshop through the microsite.
 
 ## Common pitfalls
 
@@ -139,7 +139,7 @@ Decide the type **before** you create the session. For registration, pick **Work
 
 ### A change to a type's settings (such as capacity) does not reach sessions switched to *Custom*
 
-The change flows through to sessions that inherit the setting (their toggle on **Default**), existing ones included. Sessions where you switched the setting to **Custom** are decoupled from the type and will not receive it; reconcile those on each session individually — see [Managing sessions](21_managing-sessions.md).
+The change flows through to sessions that inherit the setting (their toggle on **Default**), existing ones included. Sessions where you switched the setting to **Custom** are decoupled from the type and will not receive it; reconcile those on each session individually — see Managing sessions.
 
 ### An agenda with parallel sessions but no stages — the attendee cannot tell where each session takes place
 

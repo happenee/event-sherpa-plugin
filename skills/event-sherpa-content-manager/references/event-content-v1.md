@@ -95,7 +95,7 @@ emit a plan.
 | person `confirmed` whose `name_ref` or `surname_ref` has text and whom no `blocked_operations` entry lists | a new profile `{"ref": "new:<person_id>", "fields": {...}}`; `name`, `surname`, `company`, `position`, `description` from the profile texts; a `null` ref leaves the field empty, and a new profile always carries both `name` and `surname`; a person may pick an existing `speaker:ID` instead |
 | person `confirmed` without a name, or listed in `blocked_operations` | nothing until a person picks an existing profile, supplies the name or approves the story change it waits on |
 | person `recommended` or `missing` | nothing |
-| `partners[]` | nothing; no tool writes sponsors or exhibitors, the manual step is in `blocked_operations` |
+| `partners[]` | nothing; partners go through `preview_event_partners` ([speakers and partners](speakers-and-partners.md#sponsors-and-exhibitors)) |
 | `story_changes[]` | nothing; shown to the person and, once approved, taken to Describe |
 
 program-v1 accepts at most 20 speaker changes and 40 sessions per proposal;
@@ -123,7 +123,8 @@ line below holds; fix what does not, or move it to `open_items` or
   once.
 - A person who is `recommended` or has no name is in `open_items`, and the
   assignments of every block they speak in are in `blocked_operations`.
-  Every partner is in `blocked_operations`, because no tool writes partners.
+  A partner that is not ready for its own preview is in `open_items` or
+  `blocked_operations`.
 - Each `story_changes` entry cites at least one article from `knowledge/`,
   and everything in its `refs` waits in `blocked_operations`.
 - Each text reads well for attendees as it stands: no internal label, no

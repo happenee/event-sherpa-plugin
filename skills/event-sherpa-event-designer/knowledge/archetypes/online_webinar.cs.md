@@ -59,7 +59,7 @@ Veřejná microsite může pomoci vysvětlit přínos a získat registrace. U uz
 
 ### Propojte přenos a interakci
 
-Online modul použijte pro přenos a relevantní interaktivní záložky. Připravte zdroj videa podle návodu poskytovatele a článku [Použití Online modulu](../03_obsah-a-zkusenost-ucastnika/18_pouziti-online-modulu.md). Běžná URL videa nemusí být použitelný embed.
+Online modul použijte pro přenos a relevantní interaktivní záložky. Připravte zdroj videa podle návodu poskytovatele a článku Použití Online modulu. Běžná URL videa nemusí být použitelný embed.
 
 - **Otázky z publika:** řekněte, kdy na ně přijde řada, a určete člověka, který je sleduje.
 - **Hlasování:** použijte tam, kde odpověď ovlivní výklad nebo zapojí publikum do konkrétního tématu.
@@ -121,7 +121,7 @@ Určete moderátora a čas pro odpovědi. Pokud se něco nestihne, řekněte, ja
 Ověřte práva, dostupnost i publikum. Pořadatel musí vědět, kdo záznam dodá a kdo ho zpřístupní.
 
 ## Související články
-- [Doporučený setup pro hybridní event](06_doporuceny-setup-pro-hybridni-event.md)
-- [Použití Online modulu](../03_obsah-a-zkusenost-ucastnika/18_pouziti-online-modulu.md)
-- [Microsite vs účastnická aplikace: jak přemýšlet nad flow účastníka](../01_zaciname/05_microsite-vs-ucastnicka-aplikace-jak-premyslet-nad-flow-ucastnika.md)
-- [Reporting a správa obsahu Online modulu](../06_reporting-a-po-akci/05_reporting-a-sprava-obsahu-online-modulu.md)
+- Doporučený setup pro hybridní event
+- Použití Online modulu
+- Microsite vs účastnická aplikace: jak přemýšlet nad flow účastníka
+- Reporting a správa obsahu Online modulu

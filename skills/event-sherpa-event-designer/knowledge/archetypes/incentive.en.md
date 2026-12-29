@@ -129,12 +129,12 @@ Collect dietary, health, or travel information only as needed and make it availa
 
 ## Related articles
 
-- [Must-have, optional, and advanced features and modules by event type](../01_getting-started/06_must-have-optional-and-advanced-features-and-modules-by-event-type.md)
-- [Minimum recommended setup for small, medium, and larger events](../01_getting-started/07_minimum-recommended-setup-for-small-medium-and-larger-events.md)
-- [Recommended order for setting up an event step by step](../01_getting-started/08_recommended-order-for-setting-up-an-event-step-by-step.md)
-- [Microsite vs attendee app: how to think about the attendee flow](../01_getting-started/05_microsite-vs-attendee-app-how-to-think-about-the-attendee-flow.md)
-- [How the attendee app and its home screen work](../03_content-and-attendee-experience/14_how-the-attendee-app-and-its-home-screen-work.md)
-- [Building the event Agenda — architecture](../03_content-and-attendee-experience/06_building-the-event-agenda-architecture.md)
-- [Using Custom content (FAQ, map, info blocks)](../03_content-and-attendee-experience/05_using-custom-content-faq-map-info-blocks.md)
-- [Setting up Venue and the event location](../03_content-and-attendee-experience/02_setting-up-venue-and-the-event-location.md)
-- [Recommended setup for an internal corporate event](01_recommended-setup-for-an-internal-corporate-event.md)
+- Must-have, optional, and advanced features and modules by event type
+- Minimum recommended setup for small, medium, and larger events
+- Recommended order for setting up an event step by step
+- Microsite vs attendee app: how to think about the attendee flow
+- How the attendee app and its home screen work
+- Building the event Agenda — architecture
+- Using Custom content (FAQ, map, info blocks)
+- Setting up Venue and the event location
+- Recommended setup for an internal corporate event

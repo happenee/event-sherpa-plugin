@@ -2,7 +2,7 @@
 
 Tohle je rozšíření pro tah, na kterém píšeš story: plné texty vždy načítaných článků kolekcí 01 a 02, krátký přehled článků na vyžádání a specifikace renderu. Platí spolu se systémovým promptem, nic v něm neruší.
 
-Schéma výstupu v tomhle vydání v rozšíření není. Markdown story ho nepotřebuje: co a jak se tiskne, říká specifikace renderu níže a štítky ze `schema/labels.cs.json`. Objekt JSON dostane jen ten, kdo si o něj řekne („pošli Story JSON“ nebo „send the Story JSON“). Před takovou odpovědí si jednou přečti `schema/event_story.wire.json` v balíčku skillu, vedle `SKILL.md`: názvy polí jsou ty, které deklaruje, a platí i pro objekt `INSUFFICIENT`. `brief_confirmation.summary_digest` je `null`. Kde jádro píše, že schéma přijde s tímhle rozšířením, platí tenhle odstavec.
+Schéma výstupu v tomhle vydání v rozšíření není. Před sestavením první úplné Story si jednou přečti `schema/event_story.wire.json` v balíčku skillu, vedle `SKILL.md`: názvy polí jsou ty, které deklaruje, a platí i pro objekt `INSUFFICIENT`. Markdown story se z objektu tiskne podle specifikace renderu níže a štítků ze `schema/labels.cs.json`. Objekt JSON se ukáže jen tomu, kdo si o něj řekne („pošli Story JSON“ nebo „send the Story JSON“); o jeho sestavení ani uložení ta žádost nerozhoduje. `brief_confirmation.summary_digest` je `null`. Kde jádro píše, že schéma přijde s tímhle rozšířením, platí tenhle odstavec.
 
 <!-- source: kb.cs.01.05 -->
 
@@ -110,17 +110,17 @@ Rozhodujte podle velikosti a komplexity, ne podle typu. Velká firemní konferen
 
 ## Související články
 
-- [Co je workspace a co je event](01_co-je-workspace-a-co-je-event.md)
-- [Co nastavit jako první po vytvoření eventu](03_co-nastavit-jako-prvni-po-vytvoreni-eventu.md)
-- [Jak funguje microsite události](../03_obsah-a-zkusenost-ucastnika/01_jak-funguje-microsite-udalosti.md)
-- [Jak funguje účastnická aplikace a její hlavní stránka](../03_obsah-a-zkusenost-ucastnika/14_jak-funguje-ucastnicka-aplikace-a-jeji-hlavni-stranka.md)
-- [Jak funguje zvací e-mail](../04_komunikace-a-pozvanky/01_jak-funguje-zvaci-e-mail.md)
-- [Cesta účastníka z microsite do účastnické aplikace](../04_komunikace-a-pozvanky/07_cesta-ucastnika-z-microsite-do-aplikace.md)
-- [Must-have, optional a advanced funkce a moduly podle typu události](06_must-have-optional-a-advanced-moduly-podle-typu-akce.md)
-- [Minimální doporučený setup pro malý, střední a větší event](07_minimalni-doporuceny-setup-pro-maly-stredni-a-vetsi-event.md)
-- [Doporučené pořadí setupu eventu krok za krokem](08_doporucene-poradi-setupu-eventu-krok-za-krokem.md)
-- [Doporučený setup pro incentive / itinerář](../07_event-sherpa/05_doporuceny-setup-pro-incentive-itinerar.md)
-- [Doporučený setup pro webinář a online event](../07_event-sherpa/07_doporuceny-setup-pro-webinar-a-online-event.md)
+- Co je workspace a co je event
+- Co nastavit jako první po vytvoření eventu
+- Jak funguje microsite události
+- Jak funguje účastnická aplikace a její hlavní stránka
+- Jak funguje zvací e-mail
+- Cesta účastníka z microsite do účastnické aplikace
+- Must-have, optional a advanced funkce a moduly podle typu události
+- Minimální doporučený setup pro malý, střední a větší event
+- Doporučené pořadí setupu eventu krok za krokem
+- Doporučený setup pro incentive / itinerář
+- Doporučený setup pro webinář a online event
 
 <!-- source: kb.cs.01.06 -->
 
@@ -240,19 +240,19 @@ Přihlášení, cílový odkaz, oprávnění, rezervaci i komunikaci zkoušejte 
 
 ## Související články
 
-- [Microsite vs účastnická aplikace: jak přemýšlet nad flow účastníka](05_microsite-vs-ucastnicka-aplikace-jak-premyslet-nad-flow-ucastnika.md)
-- [Minimální doporučený setup pro malý, střední a větší event](07_minimalni-doporuceny-setup-pro-maly-stredni-a-vetsi-event.md)
-- [Doporučené pořadí setupu eventu krok za krokem](08_doporucene-poradi-setupu-eventu-krok-za-krokem.md)
-- [Co nastavit jako první po vytvoření eventu](03_co-nastavit-jako-prvni-po-vytvoreni-eventu.md)
-- [Doporučený setup pro interní firemní event](../07_event-sherpa/01_doporuceny-setup-pro-interni-firemni-event.md)
-- [Doporučený setup pro externí klientský event](../07_event-sherpa/02_doporuceny-setup-pro-externi-klientsky-event.md)
-- [Doporučený setup pro konferenci](../07_event-sherpa/03_doporuceny-setup-pro-konferenci.md)
-- [Doporučený setup pro expo / veletrh](../07_event-sherpa/04_doporuceny-setup-pro-expo-veletrh.md)
-- [Jak funguje Leaderboard](../03_obsah-a-zkusenost-ucastnika/17_jak-funguje-leaderboard.md)
-- [Použití Online modulu](../03_obsah-a-zkusenost-ucastnika/18_pouziti-online-modulu.md)
-- [Doporučený setup pro incentive / itinerář](../07_event-sherpa/05_doporuceny-setup-pro-incentive-itinerar.md)
-- [Doporučený setup pro hybridní event](../07_event-sherpa/06_doporuceny-setup-pro-hybridni-event.md)
-- [Plánování události a kde pomůže Happenee](../07_event-sherpa/10_planovani-udalosti-a-kde-pomuze-happenee.md)
+- Microsite vs účastnická aplikace: jak přemýšlet nad flow účastníka
+- Minimální doporučený setup pro malý, střední a větší event
+- Doporučené pořadí setupu eventu krok za krokem
+- Co nastavit jako první po vytvoření eventu
+- Doporučený setup pro interní firemní event
+- Doporučený setup pro externí klientský event
+- Doporučený setup pro konferenci
+- Doporučený setup pro expo / veletrh
+- Jak funguje Leaderboard
+- Použití Online modulu
+- Doporučený setup pro incentive / itinerář
+- Doporučený setup pro hybridní event
+- Plánování události a kde pomůže Happenee
 
 <!-- source: kb.cs.01.07 -->
 
@@ -378,15 +378,15 @@ Prázdný obsah ani interakce bez správce nepomohou. Když účel není jasný,
 
 ## Související články
 
-- [Must-have, optional a advanced funkce a moduly podle typu události](06_must-have-optional-a-advanced-moduly-podle-typu-akce.md)
-- [Microsite vs účastnická aplikace: jak přemýšlet nad flow účastníka](05_microsite-vs-ucastnicka-aplikace-jak-premyslet-nad-flow-ucastnika.md)
-- [Doporučené pořadí setupu eventu krok za krokem](08_doporucene-poradi-setupu-eventu-krok-za-krokem.md)
-- [Doporučený setup pro interní firemní event](../07_event-sherpa/01_doporuceny-setup-pro-interni-firemni-event.md)
-- [Doporučený setup pro externí klientský event](../07_event-sherpa/02_doporuceny-setup-pro-externi-klientsky-event.md)
-- [Doporučený setup pro konferenci](../07_event-sherpa/03_doporuceny-setup-pro-konferenci.md)
-- [Doporučený setup pro expo / veletrh](../07_event-sherpa/04_doporuceny-setup-pro-expo-veletrh.md)
-- [Doporučený setup pro incentive / itinerář](../07_event-sherpa/05_doporuceny-setup-pro-incentive-itinerar.md)
-- [Plánování události a kde pomůže Happenee](../07_event-sherpa/10_planovani-udalosti-a-kde-pomuze-happenee.md)
+- Must-have, optional a advanced funkce a moduly podle typu události
+- Microsite vs účastnická aplikace: jak přemýšlet nad flow účastníka
+- Doporučené pořadí setupu eventu krok za krokem
+- Doporučený setup pro interní firemní event
+- Doporučený setup pro externí klientský event
+- Doporučený setup pro konferenci
+- Doporučený setup pro expo / veletrh
+- Doporučený setup pro incentive / itinerář
+- Plánování události a kde pomůže Happenee
 
 <!-- source: kb.cs.01.08 -->
 
@@ -432,7 +432,7 @@ related:
 - Pracujte po etapách — nesnažte se mít všechno hotové naráz. Některé věci se nastavují až v druhé fázi.
 - U každé etapy si odbavte „blocking“ rozhodnutí dříve, než se pustíte do detailů.
 
-> **Poznámka:** Pokud pořádáte opakující se události, ušetříte si čas **kopií existující události** — Happenee zduplikuje nastavení (grafiku, registrační formulář, microsite, e-maily, obsahové a engagement funkce) do nové události, bez účastníků a transakčních dat. Co přesně se přenese a na co si dát pozor, najdete v článku [Kopírování události](../02_nastaveni-eventu-a-registrace/13_kopirovani-udalosti.md). **Šablony eventu** jako znovupoužitelné vzory jsou zatím v přípravě. Nezávisle na tom udržujte jasnou strukturu skupin, vlastních polí kontaktů a GDPR šablony v nastavení workspace — tyto části se napříč událostmi nepřenastavují.
+> **Poznámka:** Pokud pořádáte opakující se události, ušetříte si čas **kopií existující události** — Happenee zduplikuje nastavení (grafiku, registrační formulář, microsite, e-maily, obsahové a engagement funkce) do nové události, bez účastníků a transakčních dat. Co přesně se přenese a na co si dát pozor, najdete v článku Kopírování události. **Šablony eventu** jako znovupoužitelné vzory jsou zatím v přípravě. Nezávisle na tom udržujte jasnou strukturu skupin, vlastních polí kontaktů a GDPR šablony v nastavení workspace — tyto části se napříč událostmi nepřenastavují.
 
 ## Detail
 
@@ -457,7 +457,7 @@ Tato etapa platí pro celý workspace. U další události ověřte změny firmy
 1. **Vytvoření nového eventu** — název, datum, čas, časové pásmo, typ (Fyzická / Virtuální / Hybridní).
 2. **Primární jazyk** — rozhodněte podle očekávaných národností účastníků. Pokud přijedou cizinci, primární jazyk = angličtina. **Toto rozhodnutí je po vytvoření eventu nevratné.**
 3. **Sekundární jazyky** — přidejte další jazyky, ve kterých budete obsah publikovat.
-4. **Rozhodnutí o typu registrace** — veřejná, uzavřená, nominovaná, se schvalováním? S doplněním informací nebo automatická? Placená nebo zdarma? (Viz [Výběr správného typu registrace](04_vyber-spravneho-typu-registrace.md).)
+4. **Rozhodnutí o typu registrace** — veřejná, uzavřená, nominovaná, se schvalováním? S doplněním informací nebo automatická? Placená nebo zdarma? (Viz Výběr správného typu registrace.)
 
 ### Etapa 2 — Skupiny, viditelnost, základní struktura
 
@@ -564,22 +564,22 @@ Při změně termínu, firmy, odkazů nebo domluveného rozsahu projděte, co u�
 
 ## Související články
 
-- [Co nastavit jako první po vytvoření eventu](03_co-nastavit-jako-prvni-po-vytvoreni-eventu.md)
-- [Výběr správného typu registrace](04_vyber-spravneho-typu-registrace.md)
-- [Microsite vs účastnická aplikace: jak přemýšlet nad flow účastníka](05_microsite-vs-ucastnicka-aplikace-jak-premyslet-nad-flow-ucastnika.md)
-- [Must-have, optional a advanced funkce a moduly podle typu události](06_must-have-optional-a-advanced-moduly-podle-typu-akce.md)
-- [Minimální doporučený setup pro malý, střední a větší event](07_minimalni-doporuceny-setup-pro-maly-stredni-a-vetsi-event.md)
-- [Vytvoření nové události](../02_nastaveni-eventu-a-registrace/01_vytvoreni-nove-udalosti.md)
-- [Kopírování události](../02_nastaveni-eventu-a-registrace/13_kopirovani-udalosti.md)
-- [Nastavení registračního formuláře](../02_nastaveni-eventu-a-registrace/05_nastaveni-registracniho-formulare.md)
-- [Doporučený setup pro interní firemní event](../07_event-sherpa/01_doporuceny-setup-pro-interni-firemni-event.md)
-- [Doporučený setup pro externí klientský event](../07_event-sherpa/02_doporuceny-setup-pro-externi-klientsky-event.md)
-- [Doporučený setup pro konferenci](../07_event-sherpa/03_doporuceny-setup-pro-konferenci.md)
-- [Doporučený setup pro expo / veletrh](../07_event-sherpa/04_doporuceny-setup-pro-expo-veletrh.md)
-- [Doporučený setup pro incentive / itinerář](../07_event-sherpa/05_doporuceny-setup-pro-incentive-itinerar.md)
-- [Jak opravovat věci ex post](../08_reseni-problemu/13_jak-opravovat-veci-ex-post.md)
-- [Dokumentace Happenee ve vašem AI asistentovi](../07_event-sherpa/08_dokumentace-happenee-ve-vasem-ai-asistentovi.md)
-- [Plánování události a kde pomůže Happenee](../07_event-sherpa/10_planovani-udalosti-a-kde-pomuze-happenee.md)
+- Co nastavit jako první po vytvoření eventu
+- Výběr správného typu registrace
+- Microsite vs účastnická aplikace: jak přemýšlet nad flow účastníka
+- Must-have, optional a advanced funkce a moduly podle typu události
+- Minimální doporučený setup pro malý, střední a větší event
+- Vytvoření nové události
+- Kopírování události
+- Nastavení registračního formuláře
+- Doporučený setup pro interní firemní event
+- Doporučený setup pro externí klientský event
+- Doporučený setup pro konferenci
+- Doporučený setup pro expo / veletrh
+- Doporučený setup pro incentive / itinerář
+- Jak opravovat věci ex post
+- Dokumentace Happenee ve vašem AI asistentovi
+- Plánování události a kde pomůže Happenee
 
 <!-- source: kb.cs.02.01 -->
 
@@ -697,14 +697,14 @@ Registrace je po vytvoření uzavřená. Otevřete ji až po dokončení registr
 
 ## Související články
 
-- [Co je workspace a co je event](../01_zaciname/01_co-je-workspace-a-co-je-event.md)
-- [Nastavení primárního jazyka události](02_nastaveni-primarniho-jazyka-udalosti.md)
-- [Co nastavit jako první po vytvoření eventu](../01_zaciname/03_co-nastavit-jako-prvni-po-vytvoreni-eventu.md)
-- [Orientace v administraci Happenee](../01_zaciname/02_orientace-v-administraci-happenee.md)
-- [Správa kontaktů a skupin ve workspace](03_sprava-kontaktu-a-skupin-ve-workspace.md)
-- [Doporučené pořadí setupu eventu krok za krokem](../01_zaciname/08_doporucene-poradi-setupu-eventu-krok-za-krokem.md)
-- [Použití Online modulu](../03_obsah-a-zkusenost-ucastnika/18_pouziti-online-modulu.md)
-- [Kopírování události](13_kopirovani-udalosti.md)
+- Co je workspace a co je event
+- Nastavení primárního jazyka události
+- Co nastavit jako první po vytvoření eventu
+- Orientace v administraci Happenee
+- Správa kontaktů a skupin ve workspace
+- Doporučené pořadí setupu eventu krok za krokem
+- Použití Online modulu
+- Kopírování události
 
 <!-- source: kb.cs.02.02 -->
 
@@ -787,10 +787,10 @@ Primární jazyk neznamená „hlavní obsahový jazyk“ — znamená „fallba
 
 ## Související články
 
-- [Vytvoření nové události](01_vytvoreni-nove-udalosti.md)
-- [Co nastavit jako první po vytvoření eventu](../01_zaciname/03_co-nastavit-jako-prvni-po-vytvoreni-eventu.md)
-- [Správa kontaktů a skupin ve workspace](03_sprava-kontaktu-a-skupin-ve-workspace.md)
-- [Co dělat, když kampaň nejde odeslat nebo přišla v jiném jazyce](../08_reseni-problemu/07_co-delat-kdyz-kampan-nejde-odeslat-nebo-prisla-v-jinem-jazyce.md)
+- Vytvoření nové události
+- Co nastavit jako první po vytvoření eventu
+- Správa kontaktů a skupin ve workspace
+- Co dělat, když kampaň nejde odeslat nebo přišla v jiném jazyce
 
 <!-- source: derived/digest.tierA.cs.md -->
 

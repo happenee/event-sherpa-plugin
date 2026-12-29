@@ -41,11 +41,14 @@ and texts.
 - Every instance is used by an app entry or the handoff. A feature the plan
   does not show gets a decision saying why, not an empty instance.
 - Name every feature the app shows for this event, so attendees see what
-  they get there. Take a name the input or the Event Story gives as it is;
-  otherwise propose one from the story (for example „Zeptejte se řečníků“
-  for Questions) as a `content_items` proposal. Point `name_ref` to that
-  item and set its `slot` to `name`. Keep the default name only where it
-  already says this, and record that in `decisions`. Name features in the
+  they get there. Take a name the input or the Event Story gives as it is.
+  In `compose` mode, otherwise propose one from the story (for example
+  „Zeptejte se řečníků“ for Questions) as a `content_items` proposal. Point
+  `name_ref` to that item and set its `slot` to `name`. Keep the default
+  name only where it already says this, and record that in `decisions`. In
+  `adopt` mode write no name of your own: a feature the approved order does
+  not name keeps its default name (`name_ref: null`), and a wish for a new
+  one is an `open_items` entry of kind `copy`. Name features in the
   organizer's language, and in every language the event has when the input
   asks for them. The admin label stays in reasons and manual steps. The
   name shows on the app home page and on the microsite tab.

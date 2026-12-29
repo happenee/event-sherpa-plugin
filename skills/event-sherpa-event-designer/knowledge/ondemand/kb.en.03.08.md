@@ -73,7 +73,7 @@ Use case: a Workshop with catering ordered or materials printed, where you need 
 An e-mail to the organizer when an attendee registers or cancels their registration themselves. Once it is on, you enter the recipient addresses (separate several addresses with commas); without an address the setting does not save. Useful for Workshops with an assistant who plans capacity (catering, materials).
 
 **Notify the attendee when their session registration changes.**
-A confirmation e-mail to the attendee when they register or cancel their registration themselves. It does not cover an organizer adding or removing the attendee manually. That is controlled by a separate toggle, **Notify attendee on manual assign/unassign**, which is not among the registration fields: you find it only on a specific session's **Attendees** tab, and it is not inherited from the type (see [Managing sessions](21_managing-sessions.md)).
+A confirmation e-mail to the attendee when they register or cancel their registration themselves. It does not cover an organizer adding or removing the attendee manually. That is controlled by a separate toggle, **Notify attendee on manual assign/unassign**, which is not among the registration fields: you find it only on a specific session's **Attendees** tab, and it is not inherited from the type (see Managing sessions).
 
 **Send ICS to attendee.**
 Attaches an ICS file to the confirmation e-mail so the attendee can add the session to their calendar. It does not send an e-mail of its own: when *Notify the attendee when their session registration changes* is off, the attendee gets nothing after registering, not even the ICS. The ICS is also attached to the e-mail about being added manually.

@@ -13,11 +13,11 @@ version: 10
 
 ## Jak začít
 
-- Než vytvoříte první session, mějte připravené **typy** — typ určuje výchozí chování (registrace, viditelnost, engagement). Viz [Jak fungují typy sessions](07_jak-funguji-typy-sessions.md). Volitelně si dopředu připravte místa, štítky a registrační bloky.
+- Než vytvoříte první session, mějte připravené **typy** — typ určuje výchozí chování (registrace, viditelnost, engagement). Viz Jak fungují typy sessions. Volitelně si dopředu připravte místa, štítky a registrační bloky.
 - Novou session přidáte na záložce **Sessions** tlačítkem **+ Nová session**. Pokud už podobná session existuje, bývá rychlejší ji **zkopírovat** — viz *Kopírování session* níže.
 - Vyplňte povinná pole: **Název session**, **Datum**, **Začátek**, **Konec** a **Typ**. Ostatní (místo, štítky, popis, řečníci, partneři) je volitelné.
 - Uložte: **Uložit** session založí jako nepublikovanou, **Uložit a publikovat** ji rovnou zveřejní účastníkům.
-- Čas se zadává v časovém pásmu události (viz [Vytvoření nové události](../02_nastaveni-eventu-a-registrace/01_vytvoreni-nove-udalosti.md)).
+- Čas se zadává v časovém pásmu události (viz Vytvoření nové události).
 
 ## Detail
 
@@ -44,7 +44,7 @@ Tady jsou základní údaje session:
 
 - **Datum**, **Začátek**, **Konec** — termín session v časovém pásmu události.
 - **Typ** — zobrazuje se jako *vlastní název (základní chování)*, například *Keynote (Přednáška)* nebo *Workshop (Workshop)*. Typ rozhoduje o výchozím chování session.
-- **Blok** — registrační blok (jen u typů Workshop a Časový slot; viz [Jak fungují registrační bloky, místa a štítky](11_jak-funguji-registracni-bloky-mista-a-stitky.md)).
+- **Blok** — registrační blok (jen u typů Workshop a Časový slot; viz Jak fungují registrační bloky, místa a štítky).
 - **Místo** — sál nebo stage, kde session probíhá (slouží i jako filtr v aplikaci).
 - **Štítky** — tematické značky session.
 - **Poznámka organizátora** — interní poznámka. Účastníkům se **nezobrazuje**, slouží jen organizátorům.
@@ -64,7 +64,7 @@ U každé z nich je přepínač **Výchozí / Vlastní**:
 - Dokud je v poloze **Výchozí**, session sdílí nastavení s typem — vidíte jen souhrn (například *Veřejné* nebo *Hodnocení, Otázky*) a změna na úrovni typu se promítne i sem.
 - Přepnutím na **Vlastní** se nastavení **odpojí od typu** a rozbalí se jednotlivé volby, které teď platí jen pro tuto session. Pozdější změna typu už takovou session neovlivní.
 
-Proč to takhle funguje: většinu sessions stejného typu nastavíte jednou na úrovni typu a nemusíte je řešit kus po kuse. *Vlastní* použijte jen tam, kde se konkrétní session od svého typu skutečně liší (jiná kapacita, jiná viditelnost). Detaily dědičnosti najdete v článku [Jak fungují typy sessions](07_jak-funguji-typy-sessions.md).
+Proč to takhle funguje: většinu sessions stejného typu nastavíte jednou na úrovni typu a nemusíte je řešit kus po kuse. *Vlastní* použijte jen tam, kde se konkrétní session od svého typu skutečně liší (jiná kapacita, jiná viditelnost). Detaily dědičnosti najdete v článku Jak fungují typy sessions.
 
 ### Nastavení registrace u jednotlivé session
 
@@ -80,7 +80,7 @@ U typů Workshop a Časový slot lze po přepnutí na **Vlastní** nastavit:
 - **Upozornění účastníkovi při změně registrace na session** — pošle účastníkovi potvrzovací e-mail, když se sám zaregistruje nebo registraci zruší. Na změny, které uděláte vy, se nevztahuje; ty řídí přepínač na záložce **Účastníci**.
 - **Odeslat ICS účastníkovi** — přiloží k potvrzovacímu e-mailu ICS soubor pro kalendář. Samo o sobě nic neposílá: bez zapnutého upozornění účastníkovi nepřijde ani ICS.
 
-Tatáž pole se nastavují i jako výchozí na úrovni typu — viz [Nastavení workshopů a registrace na sessions](08_nastaveni-workshopu-a-registrace-na-sessions.md).
+Tatáž pole se nastavují i jako výchozí na úrovni typu — viz Nastavení workshopů a registrace na sessions.
 
 ### Záložka Viditelnost
 
@@ -91,7 +91,7 @@ Po přepnutí na **Vlastní** zvolíte:
 
 Volba *Pouze pro vybrané skupiny* zúží i nabídku u **Registrace pouze pro vybrané skupiny** na záložce Informace — k registraci pustíte jen skupinu, která session vidí. Nastavte proto viditelnost dřív než registraci.
 
-Viditelnost (kdo session uvidí) je něco jiného než **stav** (zda je session vůbec publikovaná) — viz dále. Práci se skupinami popisuje [Práce se skupinami a viditelností](../02_nastaveni-eventu-a-registrace/07_prace-se-skupinami-a-viditelnosti.md).
+Viditelnost (kdo session uvidí) je něco jiného než **stav** (zda je session vůbec publikovaná) — viz dále. Práci se skupinami popisuje Práce se skupinami a viditelností.
 
 ### Záložka Obsah
 
@@ -101,14 +101,14 @@ Viditelnost (kdo session uvidí) je něco jiného než **stav** (zda je session 
 
 ### Záložky Řečníci a Partneři
 
-- **Řečníci** — přiřadíte řečníky a samostatně moderátory. Do pole **Hledejte řečníka** zadáte jméno a vyberete z profilů; přiřazeného řečníka lze **Odebrat**. Profily se spravují v obsahové funkci Řečníci (viz [Správa řečníků](03_sprava-recniku.md)) — přiřazení jde i z druhé strany, z panelu řečníka.
+- **Řečníci** — přiřadíte řečníky a samostatně moderátory. Do pole **Hledejte řečníka** zadáte jméno a vyberete z profilů; přiřazeného řečníka lze **Odebrat**. Profily se spravují v obsahové funkci Řečníci (viz Správa řečníků) — přiřazení jde i z druhé strany, z panelu řečníka.
 - **Partneři** — k session přiřadíte sponzory nebo vystavovatele přes pole **Hledat sponzory a vystavovatele**.
 
 ### Záložka Účastníci
 
 U uložené session typu Workshop nebo Časový slot je k dispozici záložka **Účastníci** se seznamem registrovaných účastníků. Souhrn nad seznamem ukazuje obsazenost a odděluje registrace, které udělali účastníci sami, od těch, které jste udělali vy.
 
-U workshopu tu účastníky spravujete i ručně: nového přidáte přes pole **Hledat účastníky**, stávajícího ze seznamu odeberete. Ručně přidaní jsou označeni **Přiřazen organizátorem**. Přidávat smíte i nad nastavený limit registrací, systém vás na překročení jen upozorní. U časového slotu spravujete účastníky po slotech v dialogu **Upravit účastníky** (viz [Jak fungují časové sloty](09_jak-funguji-casove-sloty.md)).
+U workshopu tu účastníky spravujete i ručně: nového přidáte přes pole **Hledat účastníky**, stávajícího ze seznamu odeberete. Ručně přidaní jsou označeni **Přiřazen organizátorem**. Přidávat smíte i nad nastavený limit registrací, systém vás na překročení jen upozorní. U časového slotu spravujete účastníky po slotech v dialogu **Upravit účastníky** (viz Jak fungují časové sloty).
 
 Na téže záložce je přepínač **Upozornění účastníkovi při manuálním přiřazení/odebrání**. Když je zapnutý, účastník dostane e-mail, jakmile ho ručně přidáte nebo odeberete. E-mail obsahuje název session, datum a čas a název události; k e-mailu o přidání se přiloží ICS soubor, pokud je zapnuté **Odeslat ICS účastníkovi**. Organizátorovi se o ručních změnách nic neposílá. Přepínač je ve výchozím stavu vypnutý a z typu session se nedědí, takže ho zapínáte u každé session zvlášť; časový slot ho má u každého slotu. Pokud se e-mail nepodaří odeslat, změna se přesto uloží a e-mail čeká na opakované odeslání. Stejný přepínač řídí i e-maily při rušení registrací kvůli skrytí nebo smazání session.
 
@@ -135,7 +135,7 @@ Když u publikované session přepnete stav na **Skryto** a uložíte, nebo kdy�
 
 Jestli se účastníci o zrušení dozvědí e-mailem, řídí přepínač **Upozornění účastníkovi při manuálním přiřazení/odebrání** na záložce **Účastníci**. Dialog před potvrzením vypíše, kolika účastníkům e-mail odejde a kolika ne. Kdo e-mail nedostane, o zrušení neví, takže mu dejte vědět sami.
 
-Zrušené registrace se po opětovném publikování session nevrátí. Stejný dialog se objeví i při skrytí typu, na jehož sessions jsou registrace (viz [Jak fungují typy sessions](07_jak-funguji-typy-sessions.md)), a při deaktivaci časového slotu (viz [Jak fungují časové sloty](09_jak-funguji-casove-sloty.md)).
+Zrušené registrace se po opětovném publikování session nevrátí. Stejný dialog se objeví i při skrytí typu, na jehož sessions jsou registrace (viz Jak fungují typy sessions), a při deaktivaci časového slotu (viz Jak fungují časové sloty).
 
 ### Vyhledávání a filtrování v seznamu
 
@@ -167,7 +167,7 @@ Kopie je samostatná nová session — než ji uložíte, projděte si zejména 
 
 ### Import
 
-Sessions lze zakládat i hromadně z Excelu přes záložku **Import** v Programu. Import vytváří nové sessions, neupravuje existující — na hromadnou úpravu už založených sessions slouží hromadné akce výše. Podrobnosti v článku [Hromadný import sessions](20_hromadny-import-sessions.md).
+Sessions lze zakládat i hromadně z Excelu přes záložku **Import** v Programu. Import vytváří nové sessions, neupravuje existující — na hromadnou úpravu už založených sessions slouží hromadné akce výše. Podrobnosti v článku Hromadný import sessions.
 
 ## Na co si dát pozor
 
@@ -181,7 +181,7 @@ Jakmile u session přepnete registraci, viditelnost nebo engagement na **Vlastn�
 
 ### Některá pole jsou po první registraci zamčená
 
-Po registraci prvního účastníka na session typu Časový slot už nelze měnit typ, čas začátku a konce ani délku slotu; u registračních typů nejde přepínat ani **Výchozí / Vlastní** nastavení registrace. Tato rozhodnutí udělejte **před** spuštěním registrace. Viz [Jak fungují časové sloty](09_jak-funguji-casove-sloty.md).
+Po registraci prvního účastníka na session typu Časový slot už nelze měnit typ, čas začátku a konce ani délku slotu; u registračních typů nejde přepínat ani **Výchozí / Vlastní** nastavení registrace. Tato rozhodnutí udělejte **před** spuštěním registrace. Viz Jak fungují časové sloty.
 
 ### Hromadná změna místa nebo bloku přepíše stávající hodnoty
 

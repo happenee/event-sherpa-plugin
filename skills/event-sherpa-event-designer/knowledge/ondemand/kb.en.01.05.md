@@ -104,14 +104,14 @@ Decide by size and complexity, not by type. A large company conference needs the
 
 ## Related articles
 
-- [What is a workspace and what is an event](01_what-is-a-workspace-and-what-is-an-event.md)
-- [What to set up first after creating an event](03_what-to-set-up-first-after-creating-an-event.md)
-- [How the Event microsite works](../03_content-and-attendee-experience/01_how-the-event-microsite-works.md)
-- [How the attendee app and its home screen work](../03_content-and-attendee-experience/14_how-the-attendee-app-and-its-home-screen-work.md)
-- [How the Invitation e-mail works](../04_communication-and-invitations/01_how-the-invitation-e-mail-works.md)
-- [The attendee's journey from the microsite to the attendee app](../04_communication-and-invitations/07_the-attendees-journey-from-the-microsite-to-the-attendee-app.md)
-- [Must-have, optional, and advanced features and modules by event type](06_must-have-optional-and-advanced-features-and-modules-by-event-type.md)
-- [Minimum recommended setup for small, medium, and larger events](07_minimum-recommended-setup-for-small-medium-and-larger-events.md)
-- [Recommended order for setting up an event step by step](08_recommended-order-for-setting-up-an-event-step-by-step.md)
-- [Recommended setup for an incentive trip or itinerary](../07_event-sherpa/05_recommended-setup-for-an-incentive-trip-or-itinerary.md)
-- [Recommended setup for a webinar or online event](../07_event-sherpa/07_recommended-setup-for-a-webinar-or-online-event.md)
+- What is a workspace and what is an event
+- What to set up first after creating an event
+- How the Event microsite works
+- How the attendee app and its home screen work
+- How the Invitation e-mail works
+- The attendee's journey from the microsite to the attendee app
+- Must-have, optional, and advanced features and modules by event type
+- Minimum recommended setup for small, medium, and larger events
+- Recommended order for setting up an event step by step
+- Recommended setup for an incentive trip or itinerary
+- Recommended setup for a webinar or online event

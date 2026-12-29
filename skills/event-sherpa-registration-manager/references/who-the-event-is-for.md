@@ -27,16 +27,17 @@ registration. Do not choose again what the story chose.
   `story_basis`) appear in `shown_on`. When the journey needs another one,
   propose it in `story_changes` with the module key in `module` and list the
   entry in its `refs`.
-- Settings that follow from who the event is for and that the write cannot
-  set go to `access_settings` (KB 02.04): restrict registration to assigned
+- Settings that follow from who the event is for and that the registration
+  write cannot set go to `access_settings` (KB 02.04): restrict registration to assigned
   contacts when a public link must exist but only the invited may register,
   show the event to all contacts in the app for an internal event everyone may
   join, give access without the form only when the event needs no answers
   (KB 02.04: not when you need data or consents, so never with questions).
   Each is a `proposal` with its `reason` and `kb_ref` until a person confirms
-  it, and a `blocked_operations` entry of area `access_settings` names the
-  manual step (Nastavení události, Nastavení přístupů a registrace; domain
-  lists through customer support). Derive app access from the form, not from
+  it. The restriction to assigned contacts goes through the lifecycle
+  preview with its own approval; for the others a `blocked_operations` entry
+  of area `access_settings` names the manual step (Nastavení události,
+  Nastavení přístupů a registrace; domain lists through customer support). Derive app access from the form, not from
   the archetype: an internal event that asks for answers keeps `after_form`.
 - Approval of each registration cannot be combined with Paid tickets (KB
   02.04). When the story selects Paid tickets and the event seems to need

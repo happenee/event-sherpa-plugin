@@ -54,7 +54,7 @@ When to use it:
 
 ### Every link is built on the microsite address
 
-The personal link, the public link, and individual free admission all lead to the microsite address `https://www.happenee.com/events/<slug>` and differ only in what Happenee appends after it. When you change the slug under **Event microsite → Settings**, **all three link types** in e-mails already sent stop working, not just the public link shared on the website. There is no redirect from the old address. Change the address before the first send; the details are in [How the Event microsite works](../03_content-and-attendee-experience/01_how-the-event-microsite-works.md).
+The personal link, the public link, and individual free admission all lead to the microsite address `https://www.happenee.com/events/<slug>` and differ only in what Happenee appends after it. When you change the slug under **Event microsite → Settings**, **all three link types** in e-mails already sent stop working, not just the public link shared on the website. There is no redirect from the old address. Change the address before the first send; the details are in How the Event microsite works.
 
 ### Individual free admission (paid events only)
 

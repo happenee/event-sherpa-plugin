@@ -43,7 +43,7 @@ Every item carries the same fields:
 - `default` is the assumption to carry when the person says they do not know, and
   how it gets marked.
 - `cs` and `en` are the wordings. Keep their meaning and their register, tie them
-  to the brief; keep the vykání, the hyphen in "e-mail" and the absence of dashes.
+  to the brief; keep the conversation's form of address, the hyphen in "e-mail" and the absence of dashes.
 - `skip_if` says when the brief already answers it.
 - `ask_only_if`, where present, says the item is assumed by default and asked
   only in that case; without it the default applies and the card says

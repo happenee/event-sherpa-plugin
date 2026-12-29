@@ -13,12 +13,17 @@ which one it takes:
   private preparation through `save_event_preparation`, then read it back
   and report the real audience and remaining manual steps.
 - A message of the Invitation e-mail or the Confirmation e-mail goes to
-  Happenee only through a tool the conversation offers for it, with the
-  preview and read back that tool asks for. A template that already affects
-  participants is never a private draft. Where no such tool is offered, list
-  it in `blocked_operations` with the manual step in the administration.
+  Happenee through its own tool (`preview_event_microsite` for the default
+  Invitation e-mail, `preview_event_registration_confirmation` for the
+  Confirmation e-mail), with the preview and read back that tool asks for,
+  as [the mapping](email-batch-mapping.md) says. A template that already
+  affects participants is never a private draft. Where the conversation
+  offers no such tool, list it in `blocked_operations` with the manual step
+  in the administration.
 
-Placeholders, the registration button, attachments and other languages are
-manual steps in the administration unless a tool offered in the conversation
-covers them. Sending, scheduling and deleting follow the approval rule of
+Personalization follows [the mapping](email-batch-mapping.md): native tokens
+the tools allow can go into a draft the organizer asks to personalize, other
+placeholders are refused, and QR codes need their own approved preparation.
+The registration button, attachments and other languages are manual steps in
+the administration unless a tool offered in the conversation covers them. Sending, scheduling and deleting follow the approval rule of
 the section "Rules every role keeps" in SKILL.md.

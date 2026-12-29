@@ -129,7 +129,7 @@ Záložka **Nastavení** nemá tlačítko **Uložit**. Každou změnu přepína�
 
 ### Viditelnost na microsite a v aplikaci
 
-Všechny obsahové funkce (včetně Programu) mají samostatné přepínače zobrazení pro microsite a účastnickou aplikaci. Sessions se v aplikaci zobrazují v chronologickém pořadí; sessions se stejným časem začátku se řadí podle pořadí typů (viz [Jak fungují typy sessions](07_jak-funguji-typy-sessions.md)). Registrace na sessions typu **Workshop** a **Časový slot** je dostupná **pouze v účastnické aplikaci** — přes microsite se účastník nemůže na workshop přihlásit.
+Všechny obsahové funkce (včetně Programu) mají samostatné přepínače zobrazení pro microsite a účastnickou aplikaci. Sessions se v aplikaci zobrazují v chronologickém pořadí; sessions se stejným časem začátku se řadí podle pořadí typů (viz Jak fungují typy sessions). Registrace na sessions typu **Workshop** a **Časový slot** je dostupná **pouze v účastnické aplikaci** — přes microsite se účastník nemůže na workshop přihlásit.
 
 ## Na co si dát pozor
 
@@ -139,7 +139,7 @@ Rozhodněte typ **před** vytvářením. Pro registraci volte **Workshop** (libo
 
 ### Změna nastavení typu (například kapacity) se nepropíše do sessions přepnutých na *Vlastní*
 
-Změna se promítne do sessions, které dané nastavení dědí (přepínač ve stavu **Výchozí**) — včetně existujících. Sessions, u kterých jste dané nastavení přepnuli na **Vlastní**, se od typu odpojily a změnu nedostanou; ty musíte srovnat samostatně u jednotlivých sessions — viz [Správa sessions](21_sprava-sessions.md).
+Změna se promítne do sessions, které dané nastavení dědí (přepínač ve stavu **Výchozí**) — včetně existujících. Sessions, u kterých jste dané nastavení přepnuli na **Vlastní**, se od typu odpojily a změnu nedostanou; ty musíte srovnat samostatně u jednotlivých sessions — viz Správa sessions.
 
 ### Program s paralelními sessions, ale bez míst. Účastník nerozumí, kde se co děje
 

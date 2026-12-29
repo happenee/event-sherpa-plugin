@@ -40,7 +40,7 @@ Deleting is useful in two situations: when you reuse the module for another run 
 
 ### Exports
 
-Module data downloads to Excel. Use it as **a supplement to the central exports**, not a replacement: taking part in the Online module is not the same as registering or checking in. The event's central exports are described in [Working with Orders and exports](03_working-with-orders-and-exports.md).
+Module data downloads to Excel. Use it as **a supplement to the central exports**, not a replacement: taking part in the Online module is not the same as registering or checking in. The event's central exports are described in Working with Orders and exports.
 
 ### How this relates to the other statistics
 

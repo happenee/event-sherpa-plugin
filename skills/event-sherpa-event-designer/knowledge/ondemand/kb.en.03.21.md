@@ -13,11 +13,11 @@ version: 11
 
 ## Getting started
 
-- Before you create your first session, have your **types** ready — the type sets the default behavior (registration, visibility, engagement). See [How session types work](07_how-session-types-work.md). Optionally prepare stages, tags, and registration blocks up front.
+- Before you create your first session, have your **types** ready — the type sets the default behavior (registration, visibility, engagement). See How session types work. Optionally prepare stages, tags, and registration blocks up front.
 - Add a new session on the **Sessions** tab with **+ New session**. If a similar session already exists, copying it is usually faster — see *Copying a session* below.
 - Fill in the required fields: **Session name**, **Date**, **Start**, **End**, and **Type**. The rest (stage, tags, description, speakers, partners) is optional.
 - Save: **Save** creates the session unpublished; **Save and publish** publishes it to attendees right away.
-- Time is entered in the event's time zone (see [Creating a new event](../02_event-setup-and-registration/01_creating-a-new-event.md)).
+- Time is entered in the event's time zone (see Creating a new event).
 
 ## Details
 
@@ -36,7 +36,7 @@ A session is created and edited in a slide-out panel (**New session** / **Edit s
 - **Partners** — sponsors and exhibitors assigned to the session.
 - **Attendees** — the list of registrants (only when editing a Workshop or Time slots session).
 
-For the **Time slots** type, a **Slots** tab is added as well — see [How time slots work](09_how-time-slots-work.md).
+For the **Time slots** type, a **Slots** tab is added as well — see How time slots work.
 
 ### The Information tab
 
@@ -44,7 +44,7 @@ This is where the session basics live:
 
 - **Date**, **Start**, **End** — the session's time in the event's time zone.
 - **Type** — shown as *custom name (base behavior)*, for example *Workshop (Workshop)*. The type sets the session's default behavior.
-- **Block** — the registration block (only for Workshop and Time slots types; see [How registration blocks, stages, and tags work](11_how-registration-blocks-stages-and-tags-work.md)).
+- **Block** — the registration block (only for Workshop and Time slots types; see How registration blocks, stages, and tags work).
 - **Stage** — the room or stage where the session takes place (also serves as a filter in the app).
 - **Tags** — topic tags for the session.
 - **Organizer note** — an internal note. It is **not shown** to attendees; it is for organizers only.
@@ -64,7 +64,7 @@ Each one has a **Default / Custom** toggle:
 - While it is set to **Default**, the session shares the setting with the type — you see only a summary (for example, *Public* or *Session rating, Questions*), and a change at the type level flows here too.
 - Switching to **Custom** **decouples** the setting from the type and reveals the individual options, which now apply to this session only. A later change to the type no longer affects such a session.
 
-Why it works this way: you set most sessions of the same type once at the type level and do not have to touch them one by one. Use *Custom* only where a specific session genuinely differs from its type (different capacity, different visibility). For the inheritance details, see [How session types work](07_how-session-types-work.md).
+Why it works this way: you set most sessions of the same type once at the type level and do not have to touch them one by one. Use *Custom* only where a specific session genuinely differs from its type (different capacity, different visibility). For the inheritance details, see How session types work.
 
 ### Registration settings on an individual session
 
@@ -80,7 +80,7 @@ For Workshop and Time slots types, after switching to **Custom** you can set:
 - **Notify the attendee when their session registration changes** — sends the attendee a confirmation e-mail when they register or cancel their registration themselves. It does not cover changes you make; those are controlled by the toggle on the **Attendees** tab.
 - **Send ICS to attendee** — attaches an ICS calendar file to the confirmation e-mail. It sends nothing on its own: without the attendee notification turned on, the attendee does not get the ICS either.
 
-The same fields are set as defaults at the type level — see [Setting up workshops and session registration](08_setting-up-workshops-and-session-registration.md).
+The same fields are set as defaults at the type level — see Setting up workshops and session registration.
 
 ### The Visibility tab
 
@@ -91,7 +91,7 @@ After switching to **Custom**, you choose:
 
 Choosing *Selected groups only* also narrows the picker under **Registration only for selected groups** on the Information tab — you can admit only a group that can see the session. Set visibility before registration.
 
-Visibility (who can see the session) is different from **status** (whether the session is published at all) — see below. Working with groups is covered in [Working with groups and visibility](../02_event-setup-and-registration/07_working-with-groups-and-visibility.md).
+Visibility (who can see the session) is different from **status** (whether the session is published at all) — see below. Working with groups is covered in Working with groups and visibility.
 
 ### The Content tab
 
@@ -101,14 +101,14 @@ Visibility (who can see the session) is different from **status** (whether the s
 
 ### The Speakers and Partners tabs
 
-- **Speakers** — assign speakers and, separately, moderators. Type a name into **Search for a speaker** and pick a profile; you can **Remove** an assigned speaker. Profiles are managed in the Speakers content feature (see [Managing Speakers](03_managing-speakers.md)) — assignment also works from the speaker's panel.
+- **Speakers** — assign speakers and, separately, moderators. Type a name into **Search for a speaker** and pick a profile; you can **Remove** an assigned speaker. Profiles are managed in the Speakers content feature (see Managing Speakers) — assignment also works from the speaker's panel.
 - **Partners** — assign sponsors or exhibitors through **Search sponsors and exhibitors**.
 
 ### The Attendees tab
 
 On a saved Workshop or Time slots session, the **Attendees** tab lists the registered attendees. The summary above the list shows how full the session is and separates registrations attendees made themselves from the ones you made.
 
-For a Workshop, you also manage attendees here manually: add a new one through the **Search attendees** field, and remove an existing one from the list. Manually added attendees are marked **Assigned by organizer**. You can add attendees even beyond the registration limit; the system only warns you that it has been exceeded. For a Time slots session, you manage attendees slot by slot in the **Edit attendees** dialog (see [How time slots work](09_how-time-slots-work.md)).
+For a Workshop, you also manage attendees here manually: add a new one through the **Search attendees** field, and remove an existing one from the list. Manually added attendees are marked **Assigned by organizer**. You can add attendees even beyond the registration limit; the system only warns you that it has been exceeded. For a Time slots session, you manage attendees slot by slot in the **Edit attendees** dialog (see How time slots work).
 
 The same tab has the **Notify attendee on manual assign/unassign** toggle. When it is on, the attendee gets an e-mail whenever you add or remove them manually. The e-mail contains the session name, the date and time, and the event name; the e-mail about being added includes an ICS file if **Send ICS to attendee** is on. The organizer gets nothing about manual changes. The toggle is off by default and is not inherited from the session type, so you turn it on for each session separately; a Time slots session has it on each slot. If the e-mail cannot be sent, the change is still saved and the e-mail waits to be sent again. The same toggle also controls e-mails when registrations are canceled because a session is hidden or deleted.
 
@@ -135,7 +135,7 @@ When you switch a published session's status to **Hidden** and save, or when you
 
 Whether attendees learn about the cancellation by e-mail depends on the **Notify attendee on manual assign/unassign** toggle on the **Attendees** tab. Before you confirm, the dialog tells you how many attendees will get an e-mail and how many will not. Anyone who does not get one does not know about the cancellation, so let them know yourself.
 
-Canceled registrations do not come back when you publish the session again. The same dialog appears when you hide a type whose sessions have registrations (see [How session types work](07_how-session-types-work.md)) and when you deactivate a time slot (see [How time slots work](09_how-time-slots-work.md)).
+Canceled registrations do not come back when you publish the session again. The same dialog appears when you hide a type whose sessions have registrations (see How session types work) and when you deactivate a time slot (see How time slots work).
 
 ### Searching and filtering the list
 
@@ -167,7 +167,7 @@ The copy is a separate new session — before you save it, check the **date, sta
 
 ### Import
 
-Sessions can also be created in bulk from Excel through the **Import** tab in the Agenda. Import creates new sessions; it does not edit existing ones — use the bulk actions above to edit sessions that already exist. See [Bulk import of sessions](20_bulk-import-of-sessions.md).
+Sessions can also be created in bulk from Excel through the **Import** tab in the Agenda. Import creates new sessions; it does not edit existing ones — use the bulk actions above to edit sessions that already exist. See Bulk import of sessions.
 
 ## Common pitfalls
 
@@ -181,7 +181,7 @@ Once you switch a session's registration, visibility, or engagement to **Custom*
 
 ### Some fields are locked after the first registration
 
-Once the first attendee registers for a Time slots session, you can no longer change the type, the start and end time, or the slot length; for registration types, you also cannot switch the **Default / Custom** registration toggle. Make these decisions **before** registration opens. See [How time slots work](09_how-time-slots-work.md).
+Once the first attendee registers for a Time slots session, you can no longer change the type, the start and end time, or the slot length; for registration types, you also cannot switch the **Default / Custom** registration toggle. Make these decisions **before** registration opens. See How time slots work.
 
 ### A bulk stage or block change overwrites existing values
 

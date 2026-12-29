@@ -62,7 +62,7 @@ Jde o data konkrétního běhu události, ne o setup. Nová událost proto zač�
 
 ### Výchozí název obsahuje „Kopie“ a datum
 
-Pokud předvyplněný název v průvodci nepřepíšete, nová událost se bude jmenovat *Kopie {datum} - {název}* a stejný tvar bude mít i adresa microsite. Ve druhém jazyce události dostane název tento tvar vždy. Po vytvoření kopie proto zkontrolujte název ve všech jazycích a případně i adresu microsite, dřív než pošlete první pozvánku. Jak adresu změnit, popisuje [Jak funguje microsite události](../03_obsah-a-zkusenost-ucastnika/01_jak-funguje-microsite-udalosti.md).
+Pokud předvyplněný název v průvodci nepřepíšete, nová událost se bude jmenovat *Kopie {datum} - {název}* a stejný tvar bude mít i adresa microsite. Ve druhém jazyce události dostane název tento tvar vždy. Po vytvoření kopie proto zkontrolujte název ve všech jazycích a případně i adresu microsite, dřív než pošlete první pozvánku. Jak adresu změnit, popisuje Jak funguje microsite události.
 
 ### Kratší termín vynechá část programu
 

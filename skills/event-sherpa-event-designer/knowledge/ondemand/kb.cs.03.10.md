@@ -75,7 +75,7 @@ Pokud má aktivita **konkrétního instruktora nebo experta**, přidejte ho do *
 
 ### Seznam v aplikaci
 
-V účastnické aplikaci se Program zobrazí jako seznam sessions v chronologickém pořadí; sessions se stejným časem začátku se řadí podle pořadí typů (viz [Jak fungují typy sessions](07_jak-funguji-typy-sessions.md)). Filtry (**Typ**, **Místo**, **Štítky**) pomáhají účastníkovi najít, co ho zajímá. Sessions typu Časový slot jsou vizuálně odlišeny — účastník vidí, že jde o rezervaci.
+V účastnické aplikaci se Program zobrazí jako seznam sessions v chronologickém pořadí; sessions se stejným časem začátku se řadí podle pořadí typů (viz Jak fungují typy sessions). Filtry (**Typ**, **Místo**, **Štítky**) pomáhají účastníkovi najít, co ho zajímá. Sessions typu Časový slot jsou vizuálně odlišeny — účastník vidí, že jde o rezervaci.
 
 ### Kombinace s engagement funkcemi
 

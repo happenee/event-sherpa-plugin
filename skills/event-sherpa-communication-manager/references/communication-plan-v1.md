@@ -12,7 +12,7 @@ emit a plan.
 | `output` | id and revision of this plan, the same shape in every Event Sherpa skill: `output_id` (assigned by whoever stores the plan, copied, `null` when not stored), `revision` (`1` for a new plan, else the previous plus 1), `supersedes_revision`, `change_id`, `bindings[]` (written only by the MCP, copied unchanged); see [plan revisions](output-revision.md) |
 | `story_ref` | the approved Event Story: `story_id` and `story_version` from its `presentation`, always set; `blueprint_id` and `revision` when the story is stored, both `null` for a story made in the conversation |
 | `story_basis` | what the plan took from the story: `source`, `archetypes[]`, the eight `modules[]` with their `selection`; the same shape in every Event Sherpa skill, see [reading the Event Story](story-basis.md) |
-| `content_ref` | the Compose output this builds on: `schema_version` (`event_content-v1`), the `story_id` and `story_version` of its `story_ref` (the plan's story) and its `mode` and the `output_id` and `revision` of its `output` header (revision `1` for an output without one); `null` when there is none |
+| `content_ref` | the Compose output this builds on: `schema_version` (`event_content-v1`), the `story_id` and `story_version` of its `story_ref` (the plan's story) and its `mode` and its `output_id` and `revision`: the storage receipt's `plan_id` and `revision` when it was read from plan storage, else those of its `output` header (revision `1` for an output without one); `null` when there is none |
 | `registration_ref` | the Register output, same shape with `schema_version` `registration_plan-v1`; `null` when there is none. Its `journey` says which ways into the event exist |
 | `language` | `cs` or `en`, same as the story |
 | `mode` | `compose` (proposes) or `adopt` (takes over a finished brief, writes no text) |
@@ -66,8 +66,8 @@ emit a plan.
 
 A subject is one line of plain text, at most 250 characters. A body is plain
 text without HTML or placeholders, at most 10 000 bytes in UTF-8 after its
-parts are joined, and without characters outside the basic Unicode plane
-(no emoji). Those are the limits the admin's draft accepts.
+parts are joined. Keep supplied emoji intact in every slot, including
+buttons. Count their full UTF-8 byte length in the body.
 
 ## Rules a checker enforces
 
@@ -78,8 +78,6 @@ parts are joined, and without characters outside the basic Unicode plane
 - A message with `send_at: null` that a person has to send (every module but
   `confirmation-email`) is named in an `open_items` entry of kind `timing`.
   `send_at` is never set from a proposal.
-- Every `invitation-email` and `confirmation-email` message is named in
-  `blocked_operations`, because the admin's MCP cannot write either module.
 - No text carries HTML, a `::PLACEHOLDER::`, the internal labels `LIVE`,
   `PROTOTYPE` or `VISION`, or, in a proposal, a dash used as a mid-sentence
   pause.
@@ -116,8 +114,7 @@ line below holds; fix what does not, or move it to `open_items` or
   plan has that way in: the public link only with a public entry, the
   personal link only with personal invitations.
 - A message in a module the story does not select is in the `refs` of a
-  story change and keeps `send_at: null` until a person approves it. A
-  module the admin's MCP cannot write is in `blocked_operations`.
+  story change and keeps `send_at: null` until a person approves it.
 - Each subject is one line of at most 250 characters, and each body is plain
-  text within 10 000 bytes with no HTML, placeholder, emoji, internal label
+  text within 10 000 bytes with no HTML, placeholder, internal label
   or note to the organizer.

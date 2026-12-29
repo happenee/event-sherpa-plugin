@@ -47,10 +47,10 @@ Use Overview as your daily starting point, not as the place for deep reporting.
 
 It contains four areas:
 
-1. **Attendee statistics** — statuses, who viewed the event, who has the app. See [Interpreting attendee statistics](02_interpreting-attendee-statistics.md) for detail.
-2. **Ticket statistics** — only for paid events. Covered in detail in [Setting up Tickets](../02_event-setup-and-registration/10_setting-up-tickets.md) (statistics section).
+1. **Attendee statistics** — statuses, who viewed the event, who has the app. See Interpreting attendee statistics for detail.
+2. **Ticket statistics** — only for paid events. Covered in detail in Setting up Tickets (statistics section).
 3. **Charts** — invitation e-mail responses, attendance, registration over time. The product author explicitly says *"more charts and statistics will keep being added"* — if something is missing, it is likely coming in the future.
-4. **Exports** — to Excel/CSV, including scanning logs, form responses, and the list of app users. All exports are described in [Working with Orders and exports](03_working-with-orders-and-exports.md).
+4. **Exports** — to Excel/CSV, including scanning logs, form responses, and the list of app users. All exports are described in Working with Orders and exports.
 
 ### Getting the numbers out of the admin
 
@@ -58,7 +58,7 @@ Statistics are part of the admin, so anyone without admin access cannot see them
 
 When management, sales reps, or colleagues outside Happenee need the numbers, you have two routes:
 
-- **An export to Excel or CSV** — under **Statistics → Exports**. You send the file and the recipient works with it on their own. All exports are described in [Working with Orders and exports](03_working-with-orders-and-exports.md).
+- **An export to Excel or CSV** — under **Statistics → Exports**. You send the file and the recipient works with it on their own. All exports are described in Working with Orders and exports.
 - **Your own summary** — for regular reporting (a weekly registration status for management), a short overview of the numbers works better than a raw export. An export contains personal data of the attendees, which the recipient usually does not need.
 
 Keep in mind that an export is a **snapshot taken at the moment of download**. Anyone who needs the numbers continuously has to ask for a new export — or you send it to them on a regular schedule.
@@ -69,7 +69,7 @@ Statistics are not counted by hand — they are a direct reflection of:
 
 - **Invitation e-mails** — sent, delivered, opened, responded
 - **Registration form** — completed registrations
-- **Campaigns** — send statistics in the campaign detail, see [Creating and sending an E-mail campaign](../04_communication-and-invitations/03_creating-and-sending-an-e-mail-campaign.md)
+- **Campaigns** — send statistics in the campaign detail, see Creating and sending an E-mail campaign
 - **Service app / Check-in** — who came in and when
 - **Attendee app** — who has the app downloaded and signed in
 

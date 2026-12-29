@@ -240,7 +240,7 @@ Group assignment on a ticket **does not apply retroactively**. If you turn the o
 
 Watch out, because group assignment on sessions works the other way around — there, turning it on or off also applies to attendees who are already registered. Experience from one part of the product does not carry over here.
 
-When it happens, add the membership by hand: either one by one in the **Edit contact** side panel on the *Groups* tab, or for larger numbers, import the same contacts again with the **Add groups to all** option, which adds the groups to existing contacts and overwrites nothing. Both are described in [Managing contacts and groups in your workspace](03_managing-contacts-and-groups-in-your-workspace.md). The more reliable path is to set the group and its assignment up **before sales open**.
+When it happens, add the membership by hand: either one by one in the **Edit contact** side panel on the *Groups* tab, or for larger numbers, import the same contacts again with the **Add groups to all** option, which adds the groups to existing contacts and overwrites nothing. Both are described in Managing contacts and groups in your workspace. The more reliable path is to set the group and its assignment up **before sales open**.
 
 ### Bulk import fails because the group does not exist in the workspace yet
 

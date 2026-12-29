@@ -130,19 +130,19 @@ A scan is not a commercial result, a reservation is not a completed meeting, and
 
 ## Related articles
 
-- [Must-have, optional, and advanced features and modules by event type](../01_getting-started/06_must-have-optional-and-advanced-features-and-modules-by-event-type.md)
-- [Minimum recommended setup for small, medium, and larger events](../01_getting-started/07_minimum-recommended-setup-for-small-medium-and-larger-events.md)
-- [Recommended order for setting up an event step by step](../01_getting-started/08_recommended-order-for-setting-up-an-event-step-by-step.md)
-- [Building the event Agenda — architecture](../03_content-and-attendee-experience/06_building-the-event-agenda-architecture.md)
-- [Setting up workshops and session registration](../03_content-and-attendee-experience/08_setting-up-workshops-and-session-registration.md)
-- [How time slots work](../03_content-and-attendee-experience/09_how-time-slots-work.md)
-- [Setting up Tickets](../02_event-setup-and-registration/10_setting-up-tickets.md)
-- [How the attendee app and its home screen work](../03_content-and-attendee-experience/14_how-the-attendee-app-and-its-home-screen-work.md)
-- [How Networking works](../03_content-and-attendee-experience/16_how-networking-works.md)
-- [How check-in and QR-code scanning work](../05_event-day-and-on-site/01_how-check-in-and-qr-code-scanning-work.md)
-- [Printing badges](../05_event-day-and-on-site/02_printing-badges.md)
-- [Recommended setup for an external client event](02_recommended-setup-for-an-external-client-event.md)
-- [Recommended setup for an expo or trade show](04_recommended-setup-for-an-expo-or-trade-show.md)
-- [Setting up Seating](../02_event-setup-and-registration/12_setting-up-seating.md)
-- [Recommended setup for a hybrid event](06_recommended-setup-for-a-hybrid-event.md)
-- [Planning an event and where Happenee helps](10_planning-an-event-and-where-happenee-helps.md)
+- Must-have, optional, and advanced features and modules by event type
+- Minimum recommended setup for small, medium, and larger events
+- Recommended order for setting up an event step by step
+- Building the event Agenda — architecture
+- Setting up workshops and session registration
+- How time slots work
+- Setting up Tickets
+- How the attendee app and its home screen work
+- How Networking works
+- How check-in and QR-code scanning work
+- Printing badges
+- Recommended setup for an external client event
+- Recommended setup for an expo or trade show
+- Setting up Seating
+- Recommended setup for a hybrid event
+- Planning an event and where Happenee helps

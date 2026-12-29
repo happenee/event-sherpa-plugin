@@ -109,7 +109,7 @@ In the form admin you can edit:
 
 - **Form preview** opens the form exactly as the attendee will see it.
 - **Question structure** shows an overview of how conditional questions are linked.
-- **Exports** — answers from the form can be downloaded in Excel or CSV (the **Results (Excel)** export). The admin lets you save filtered views for different teams. The same tab also offers the **GDPR consents beyond the legal minimum** export — a list of all attendees of the event showing who granted each extra consent and who did not. The same export is also available in the **Statistics** section; for when to use which export, see [Working with Orders and exports](../06_reporting-and-after/03_working-with-orders-and-exports.md).
+- **Exports** — answers from the form can be downloaded in Excel or CSV (the **Results (Excel)** export). The admin lets you save filtered views for different teams. The same tab also offers the **GDPR consents beyond the legal minimum** export — a list of all attendees of the event showing who granted each extra consent and who did not. The same export is also available in the **Statistics** section; for when to use which export, see Working with Orders and exports.
 
 ### Multiple languages
 

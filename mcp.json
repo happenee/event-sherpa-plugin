@@ -2,6 +2,19 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
   "mcpServers": {
     "happenee": {
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "authorizationUrl": "https://admin2.happenee.com/mcp/connections/oauth/authorize",
+            "client": {
+              "mode": "dcr"
+            },
+            "registrationUrl": "https://admin2.happenee.com/mcp/connections/oauth/register",
+            "tokenUrl": "https://admin2.happenee.com/mcp/connections/oauth/token",
+            "type": "oauth"
+          }
+        }
+      },
       "type": "streamable-http",
       "url": "https://admin2.happenee.com/mcp/event-insights"
     }

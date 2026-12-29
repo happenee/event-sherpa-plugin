@@ -70,7 +70,7 @@ Příklady:
 7. Na záložce **Engagement** nastavte výchozí: **Hodnocení session**, **Otázky**, **Anonymní otázky**, **Hlasování**.
 8. Uložte tlačítkem **Uložit** nebo **Uložit a publikovat**.
 
-Pořadí kroků 4 a 5 není náhodné. Pokud u **Viditelnosti** zvolíte *Pouze pro vybrané skupiny*, nabídne **Registrace pouze pro vybrané skupiny** jen tytéž skupiny — k registraci pustíte jen někoho, kdo sessions daného typu vůbec vidí. Viditelnost proto nastavte dřív než registraci; detail v článku [Nastavení workshopů a registrace na sessions](08_nastaveni-workshopu-a-registrace-na-sessions.md).
+Pořadí kroků 4 a 5 není náhodné. Pokud u **Viditelnosti** zvolíte *Pouze pro vybrané skupiny*, nabídne **Registrace pouze pro vybrané skupiny** jen tytéž skupiny — k registraci pustíte jen někoho, kdo sessions daného typu vůbec vidí. Viditelnost proto nastavte dřív než registraci; detail v článku Nastavení workshopů a registrace na sessions.
 
 ### Dědičnost a přepsání
 
@@ -91,7 +91,7 @@ Obdobně funguje přepnutí u záložky **Viditelnost** (toggle **Výchozí nast
 - **Filtr Typ.** V programu na microsite, v mobilní i webové účastnické aplikaci se hodnoty filtru **Typ** zobrazují v tom pořadí, v jakém typy seřadíte v tabulce. Klíčové typy (například *Keynote*) tak dostanete na začátek filtru.
 - **Sessions ve stejný čas.** Když dvě sessions začínají ve stejný čas, program je seřadí podle pořadí jejich typů — typ výš v tabulce se v programu zobrazí dřív.
 
-Stejný princip „pořadí určíte přetažením" platí i pro **Místa** a **Štítky** a jejich filtry — viz [Jak fungují registrační bloky, místa a štítky](11_jak-funguji-registracni-bloky-mista-a-stitky.md).
+Stejný princip „pořadí určíte přetažením" platí i pro **Místa** a **Štítky** a jejich filtry — viz Jak fungují registrační bloky, místa a štítky.
 
 ### Změna typu session
 
@@ -101,7 +101,7 @@ Typ session lze **změnit** v panelu úprav session na záložce **Informace**. 
 
 Skrytím typu se **skryjí všechny sessions** k němu přiřazené. Sessions se nezobrazí účastníkům v aplikaci ani na microsite, dokud typ nebude opět zviditelněn.
 
-Jsou-li na sessions daného typu registrovaní účastníci, zobrazí se při skrytí typu potvrzovací dialog s jejich počtem, a to i při hromadné změně stavu více typů. Tlačítkem **Odebrat účastníky a uložit** registrace zrušíte a typ skryjete; když dialog zavřete, změna se neuloží a registrace zůstanou. Zrušené registrace se po opětovném zveřejnění typu nevrátí. Proč to tak je a kdy účastníkům odejde e-mail, popisuje článek [Správa sessions](21_sprava-sessions.md).
+Jsou-li na sessions daného typu registrovaní účastníci, zobrazí se při skrytí typu potvrzovací dialog s jejich počtem, a to i při hromadné změně stavu více typů. Tlačítkem **Odebrat účastníky a uložit** registrace zrušíte a typ skryjete; když dialog zavřete, změna se neuloží a registrace zůstanou. Zrušené registrace se po opětovném zveřejnění typu nevrátí. Proč to tak je a kdy účastníkům odejde e-mail, popisuje článek Správa sessions.
 
 ### Smazání typu
 
@@ -111,7 +111,7 @@ Typ nelze smazat, pokud k němu jsou přiřazeny sessions. Nejprve přesuňte v�
 
 ### Změna nastavení typu se nepropíše do sessions přepnutých na *Vlastní* — organizátor očekává, že se srovnají i ty
 
-Změna na úrovni typu se promítne do všech sessions, které dané nastavení dědí — mají u něj přepínač ve stavu **Výchozí** (včetně existujících). Sessions, u kterých jste dané nastavení přepnuli na **Vlastní**, se od typu odpojily a změnu nedostanou; ty srovnáte samostatně u jednotlivých sessions — přepnutím zpět na **Výchozí**, nebo úpravou jejich vlastních hodnot (viz [Správa sessions](21_sprava-sessions.md)).
+Změna na úrovni typu se promítne do všech sessions, které dané nastavení dědí — mají u něj přepínač ve stavu **Výchozí** (včetně existujících). Sessions, u kterých jste dané nastavení přepnuli na **Vlastní**, se od typu odpojily a změnu nedostanou; ty srovnáte samostatně u jednotlivých sessions — přepnutím zpět na **Výchozí**, nebo úpravou jejich vlastních hodnot (viz Správa sessions).
 
 ### Vlastní typ vytvořen bez rozhodnutí o základním chování. Organizátor pak zjistí, že Workshop nemůže změnit na Časové sloty
 
