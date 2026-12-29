@@ -117,8 +117,8 @@ Připravte krátkou zprávu, kdo ji vydá a jakou ověřenou alternativu nabídn
 Jsou to různé kroky. Zvlášť uvádějte, co bylo změřeno, a neodvozujte skutečnou účast jen z registrace.
 
 ## Související články
-- [Doporučený setup pro konferenci](03_doporuceny-setup-pro-konferenci.md)
-- [Použití Online modulu](../03_obsah-a-zkusenost-ucastnika/18_pouziti-online-modulu.md)
-- [Must-have, optional a advanced funkce a moduly podle typu události](../01_zaciname/06_must-have-optional-a-advanced-moduly-podle-typu-akce.md)
-- [Reporting a správa obsahu Online modulu](../06_reporting-a-po-akci/05_reporting-a-sprava-obsahu-online-modulu.md)
-- [Doporučený setup pro webinář a online event](07_doporuceny-setup-pro-webinar-a-online-event.md)
+- Doporučený setup pro konferenci
+- Použití Online modulu
+- Must-have, optional a advanced funkce a moduly podle typu události
+- Reporting a správa obsahu Online modulu
+- Doporučený setup pro webinář a online event

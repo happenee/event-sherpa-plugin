@@ -108,16 +108,16 @@ Předem ověřte způsob sběru, výstupní pole a oprávněného příjemce. Ne
 
 ## Související články
 
-- [Must-have, optional a advanced funkce a moduly podle typu události](../01_zaciname/06_must-have-optional-a-advanced-moduly-podle-typu-akce.md)
-- [Minimální doporučený setup pro malý, střední a větší event](../01_zaciname/07_minimalni-doporuceny-setup-pro-maly-stredni-a-vetsi-event.md)
-- [Doporučené pořadí setupu eventu krok za krokem](../01_zaciname/08_doporucene-poradi-setupu-eventu-krok-za-krokem.md)
-- [Správa vystavovatelů](../03_obsah-a-zkusenost-ucastnika/13_sprava-vystavovatelu.md)
-- [Správa sponzorů](../03_obsah-a-zkusenost-ucastnika/12_sprava-sponzoru.md)
-- [Sestavení programu události — architektura](../03_obsah-a-zkusenost-ucastnika/06_sestaveni-programu-udalosti-architektura.md)
-- [Jak funguje Networking](../03_obsah-a-zkusenost-ucastnika/16_jak-funguje-networking.md)
-- [Jak funguje účastnická aplikace a její hlavní stránka](../03_obsah-a-zkusenost-ucastnika/14_jak-funguje-ucastnicka-aplikace-a-jeji-hlavni-stranka.md)
-- [Jak funguje check-in a skenování QR kódů](../05_den-akce-a-provoz/01_jak-funguje-check-in-a-skenovani-qr-kodu.md)
-- [Tisk jmenovek](../05_den-akce-a-provoz/02_tisk-jmenovek.md)
-- [Nastavení placených vstupenek](../02_nastaveni-eventu-a-registrace/10_nastaveni-placenych-vstupenek.md)
-- [Doporučený setup pro konferenci](03_doporuceny-setup-pro-konferenci.md)
-- [Nastavení Seatingu](../02_nastaveni-eventu-a-registrace/12_nastaveni-seating.md)
+- Must-have, optional a advanced funkce a moduly podle typu události
+- Minimální doporučený setup pro malý, střední a větší event
+- Doporučené pořadí setupu eventu krok za krokem
+- Správa vystavovatelů
+- Správa sponzorů
+- Sestavení programu události — architektura
+- Jak funguje Networking
+- Jak funguje účastnická aplikace a její hlavní stránka
+- Jak funguje check-in a skenování QR kódů
+- Tisk jmenovek
+- Nastavení placených vstupenek
+- Doporučený setup pro konferenci
+- Nastavení Seatingu

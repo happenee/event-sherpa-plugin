@@ -2,9 +2,9 @@
   "edition": "skills+app",
   "pack_version": "0.8.1",
   "plugin": "happenee-mcp",
-  "prompt_version": "describe-v0.2.50",
-  "public_version": "1.0.6",
-  "qa_plugin_version": "0.54.53",
+  "prompt_version": "describe-v0.2.51",
+  "public_version": "1.0.7",
+  "qa_plugin_version": "0.55.3",
   "skills": [
     "event-sherpa",
     "event-sherpa-app-designer",
@@ -16,6 +16,6 @@
     "event-sherpa-product-specialist",
     "event-sherpa-registration-manager"
   ],
-  "source_commit": "919617799937b38774eaeeab9b5adcde6424ec2c",
+  "source_commit": "4956d98715e4e8ef030c18e7cbeaec482924c890",
   "tier": "A"
 }

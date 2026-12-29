@@ -13,7 +13,7 @@ version: 9
 
 ## Getting started
 
-- Consider whether the import is the right route. It pays off from roughly ten sessions upwards. If you only need a handful that differ in small details, it is faster to create one and copy the rest — see [Managing sessions](21_managing-sessions.md).
+- Consider whether the import is the right route. It pays off from roughly ten sessions upwards. If you only need a handful that differ in small details, it is faster to create one and copy the rest — see Managing sessions.
 - Decide **which Agenda instance** you are importing into. If the event has more than one Agenda (for example *Main agenda* and *Workshops*), the **Import** tab is separate for each.
 - Prepare your data in Excel. You can either download the **template** from the admin or use **your own file** — you map the columns by hand in the second step of the wizard.
 - **Type is always required on a session.** You do not have to put it in the file — if you leave the Type column empty, you assign a type to all imported sessions at once in the *Relations* step. So have your **session types** ready in the Agenda (and any **blocks**, **stages**, and **tags** you will reference in the file).
@@ -75,12 +75,12 @@ At the top of the screen there is a step indicator: **Upload → Mapping → Rel
 
 The wizard compares the file's rows against **sessions that already exist** in that Agenda (and also watches for repeats within the file itself). Anything it considers a duplicate is **not imported** — the row is counted under **Duplicates** and skipped. From repeated rows, only the **first occurrence** is imported.
 
-This means the import **does not overwrite existing sessions**. To change sessions already in the Agenda in bulk, the import is not the tool — use [bulk actions in the Sessions tab](21_managing-sessions.md).
+This means the import **does not overwrite existing sessions**. To change sessions already in the Agenda in bulk, the import is not the tool — use bulk actions in the Sessions tab.
 
 ### What import does not cover
 
 - **Creating speakers and moderators.** This wizard only creates sessions. Import speakers separately (*Bulk import of speakers*) and link them in the *Relations* step or later from the session or speaker panel.
-- **Overwriting existing sessions.** Duplicate rows are skipped. To bulk-edit existing sessions, use [bulk actions in the Sessions tab](21_managing-sessions.md).
+- **Overwriting existing sessions.** Duplicate rows are skipped. To bulk-edit existing sessions, use bulk actions in the Sessions tab.
 - **Setting the session status.** Neither the template nor the import has a column for the status — the status (Published / Hidden) cannot be set through the import. Check it in the session list after the import (see the pitfall below).
 
 ## Common pitfalls
@@ -99,7 +99,7 @@ These four fields are required. If the source does not have them (or you do not 
 
 ### Re-importing the same file creates nothing — every row falls into Duplicates
 
-Because imported rows are compared against existing sessions, importing the same file a second time ends with every row treated as a duplicate and skipped (*Preview* shows *Valid 0*, *Duplicates = the row count*). So always check the **Duplicates** count before you click **Import**: a higher number than you expect means some of those sessions are already in the Agenda. The import will not recreate or overwrite them — if you meant to change existing sessions, use [bulk actions in the Sessions tab](21_managing-sessions.md).
+Because imported rows are compared against existing sessions, importing the same file a second time ends with every row treated as a duplicate and skipped (*Preview* shows *Valid 0*, *Duplicates = the row count*). So always check the **Duplicates** count before you click **Import**: a higher number than you expect means some of those sessions are already in the Agenda. The import will not recreate or overwrite them — if you meant to change existing sessions, use bulk actions in the Sessions tab.
 
 ### Speakers and moderators are not assigned in the Mapping step
 

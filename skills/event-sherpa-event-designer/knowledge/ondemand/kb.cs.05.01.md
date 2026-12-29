@@ -17,7 +17,7 @@ version: 9
 - Rozhodněte, **kolik míst pro odbavení** budete mít (jeden vstup, víc vstupů, šatna, workshop, bus) a jaký **typ chování** má každé místo — viz *Typy míst pro odbavení* níže.
 - Rozhodněte, **které skupiny** chcete při skenování zobrazit (VIP, řečník, typ vstupenky) a jestli se mají ukazovat všude, nebo jen na vybraných místech — nastavte je předem v sekci odbavení v administraci.
 - Objednejte si u **customer success** účty pro personál, pokud bude mít obsluha vlastní přihlášení nad rámec administrátora — není to samoobslužné, domluvte je s předstihem.
-- Stáhněte si **servisní aplikaci Happenee Service App** — pro iOS z [App Store](https://apps.apple.com/cz/app/happenee-service-app/id6499516161), pro Android z [Google Play](https://play.google.com/store/apps/details?id=com.happenee.serviceapp2&hl=cs). Přihlaste se a otestujte: vyberte událost, zvolte **Režim obsluhy** nebo **Kiosk režim**, **Místo check-inu** a spárujte tiskárnu (viz [Tisk jmenovek](02_tisk-jmenovek.md)).
+- Stáhněte si **servisní aplikaci Happenee Service App** — pro iOS z [App Store](https://apps.apple.com/cz/app/happenee-service-app/id6499516161), pro Android z [Google Play](https://play.google.com/store/apps/details?id=com.happenee.serviceapp2&hl=cs). Přihlaste se a otestujte: vyberte událost, zvolte **Režim obsluhy** nebo **Kiosk režim**, **Místo check-inu** a spárujte tiskárnu (viz Tisk jmenovek).
 - Pro účastníky bez QR kódu, kterým je potřeba znovu poslat vstupenku nebo zobrazit QR, mějte u vstupu připravený i webový **Check-in (Prezenci)** — viz níže.
 
 ## Detail
@@ -35,7 +35,7 @@ Po přihlášení vyberete událost ze seznamu. U události zvolíte **režim** 
 - **Režim obsluhy** (*„Skenování QR kódů“*) — obsluhuje personál. Skenuje QR i odbavuje ze seznamu.
 - **Kiosk režim** (*„Samoobslužný check-in“*) — bezobslužné stanoviště, účastník se odbaví sám.
 - **Místo check-inu** — vyberete jedno z míst nastavených v administraci (každé má svůj typ chování, viz níže). Aplikace ukazuje názvy míst, ne jejich typy.
-- **Tiskárna** — volitelně spárujete tiskárnu jmenovek (viz [Tisk jmenovek](02_tisk-jmenovek.md)). Bez ní check-in funguje, jen se netiskne.
+- **Tiskárna** — volitelně spárujete tiskárnu jmenovek (viz Tisk jmenovek). Bez ní check-in funguje, jen se netiskne.
 
 Volbu potvrdíte tlačítkem **Pokračovat**. Režim i místo jdou kdykoli přepnout (přes přepnutí události v *Nastavení* nebo zpět na výběr).
 
@@ -79,7 +79,7 @@ Při skenování můžete zobrazení skupiny omezit na vybraná **místa** (pole
 
 Omezení na místa využijete tam, kde obsluha nemá po skenu vidět všechno. U hlavního vstupu dává smysl *VIP* a *Řečník*, u dveří do sálu jen skupina, která na něj má nárok.
 
-Skupiny se plní ručně (ve správě kontaktů, při importu) nebo automaticky (přiřazením ke vstupence, odpovědí ve formuláři, přihlášením na workshop, slevovým kódem). Detail v článku [Práce se skupinami a viditelností](../02_nastaveni-eventu-a-registrace/07_prace-se-skupinami-a-viditelnosti.md).
+Skupiny se plní ručně (ve správě kontaktů, při importu) nebo automaticky (přiřazením ke vstupence, odpovědí ve formuláři, přihlášením na workshop, slevovým kódem). Detail v článku Práce se skupinami a viditelností.
 
 ### Kiosk režim — samoobslužný check-in
 
@@ -95,7 +95,7 @@ Samostatné odbavení **na konkrétní workshop** nebo **časový slot** Happene
 
 Část lidí QR kód po ruce mít nebude (smazali e-mail, nestáhli aplikaci, registrovali se teď). Většinu z nich teď odbavíte **přímo v servisní aplikaci** — v záložce **Účastníci** je najdete podle jména a odbavíte, nebo přes **Přidat účastníka** založíte hosta bez registrace.
 
-Webový **Check-in (Prezenci)** mějte u vstupu pro případy, které aplikace neumí: **znovu odeslat vstupenku e-mailem** a **zobrazit QR kód na obrazovce** (účastník nebo sousední stanoviště ho pak naskenuje). Detail postupu v článku [Co dělat, když účastník bez QR stojí ve frontě](../08_reseni-problemu/06_co-delat-kdyz-ucastnik-bez-qr-stoji-ve-fronte.md).
+Webový **Check-in (Prezenci)** mějte u vstupu pro případy, které aplikace neumí: **znovu odeslat vstupenku e-mailem** a **zobrazit QR kód na obrazovce** (účastník nebo sousední stanoviště ho pak naskenuje). Detail postupu v článku Co dělat, když účastník bez QR stojí ve frontě.
 
 ### Export skenování
 
@@ -125,4 +125,4 @@ Servisní aplikace umí účastníka **najít, přidat a odbavit**, ale **neumí
 
 ### Čeká se na tisk jmenovky a tiskárna se zasekne
 
-Mějte záložní tiskárnu a záložní roli jmenovek. Typická chyba je špatně nastavená velikost jmenovky — detail v článku [Tisk jmenovek](02_tisk-jmenovek.md).
+Mějte záložní tiskárnu a záložní roli jmenovek. Typická chyba je špatně nastavená velikost jmenovky — detail v článku Tisk jmenovek.

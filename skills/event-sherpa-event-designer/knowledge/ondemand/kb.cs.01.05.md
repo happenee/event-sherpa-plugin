@@ -104,14 +104,14 @@ Rozhodujte podle velikosti a komplexity, ne podle typu. Velká firemní konferen
 
 ## Související články
 
-- [Co je workspace a co je event](01_co-je-workspace-a-co-je-event.md)
-- [Co nastavit jako první po vytvoření eventu](03_co-nastavit-jako-prvni-po-vytvoreni-eventu.md)
-- [Jak funguje microsite události](../03_obsah-a-zkusenost-ucastnika/01_jak-funguje-microsite-udalosti.md)
-- [Jak funguje účastnická aplikace a její hlavní stránka](../03_obsah-a-zkusenost-ucastnika/14_jak-funguje-ucastnicka-aplikace-a-jeji-hlavni-stranka.md)
-- [Jak funguje zvací e-mail](../04_komunikace-a-pozvanky/01_jak-funguje-zvaci-e-mail.md)
-- [Cesta účastníka z microsite do účastnické aplikace](../04_komunikace-a-pozvanky/07_cesta-ucastnika-z-microsite-do-aplikace.md)
-- [Must-have, optional a advanced funkce a moduly podle typu události](06_must-have-optional-a-advanced-moduly-podle-typu-akce.md)
-- [Minimální doporučený setup pro malý, střední a větší event](07_minimalni-doporuceny-setup-pro-maly-stredni-a-vetsi-event.md)
-- [Doporučené pořadí setupu eventu krok za krokem](08_doporucene-poradi-setupu-eventu-krok-za-krokem.md)
-- [Doporučený setup pro incentive / itinerář](../07_event-sherpa/05_doporuceny-setup-pro-incentive-itinerar.md)
-- [Doporučený setup pro webinář a online event](../07_event-sherpa/07_doporuceny-setup-pro-webinar-a-online-event.md)
+- Co je workspace a co je event
+- Co nastavit jako první po vytvoření eventu
+- Jak funguje microsite události
+- Jak funguje účastnická aplikace a její hlavní stránka
+- Jak funguje zvací e-mail
+- Cesta účastníka z microsite do účastnické aplikace
+- Must-have, optional a advanced funkce a moduly podle typu události
+- Minimální doporučený setup pro malý, střední a větší event
+- Doporučené pořadí setupu eventu krok za krokem
+- Doporučený setup pro incentive / itinerář
+- Doporučený setup pro webinář a online event

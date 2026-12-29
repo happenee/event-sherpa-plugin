@@ -13,9 +13,22 @@ SKILL.md says.
 - `manual_steps[]` say, per admin screen as the knowledge base names it
   (Microsite události, Obsah, Nastavení grafiky), what to set, with `refs`
   to the plan entries and `kb_ref` to the article.
-- `blocked_operations[]` list what the MCP cannot write yet (intro text,
-  tab order and display, feature content), each with the `manual_step`
-  that does it by hand.
+- Before you call a step manual, check what the connected tools accept for
+  this event; their schemas decide, not a list in this skill. Public
+  content still waits for approval of the exact preview. `blocked_operations[]`
+  list only what no connected tool writes, each with the `manual_step` that
+  does it by hand.
+- The registration button keeps the admin's four positions in the plan.
+  `top` and `bottom` are the same values of the microsite tool's
+  `registration_button_position`; `middle` and `auto` have no verified
+  equivalent there and stay a manual step on Microsite události. The tool's
+  `both` and `hidden` have no plan value: when the input asks for one, add
+  an `open_items` entry of kind `verify` and leave it to a person.
+- With Paid tickets, the place of the ticket offer among the tabs is the
+  Vstupenky row on Microsite události (KB 03.01), not the registration
+  button. The plan has no section for it: when the input places the ticket
+  offer, write a manual step that drags the Vstupenky row there, with
+  `refs` to the sections around it.
 - Only for a new event, the structure of Venue, Contact, Agenda and Speakers
   may go to `preview_event_creation` as `handoffs[]` with
   `arguments.module_types` from `locality`, `contact`, `sessions`,

@@ -62,7 +62,7 @@ These are data from a specific run of the event, not setup. That is why the new 
 
 ### The pre-filled name contains "Kopie" and a date
 
-If you do not replace the pre-filled name in the wizard, the new event is called *Kopie {date} - {name}*, and the microsite address takes the same form. In the event's other language, the name always gets this form. After creating the copy, check the name in every language and, if needed, the microsite address before you send the first invitation. How to change the address is covered in [How the event microsite works](../03_content-and-attendee-experience/01_how-the-event-microsite-works.md).
+If you do not replace the pre-filled name in the wizard, the new event is called *Kopie {date} - {name}*, and the microsite address takes the same form. In the event's other language, the name always gets this form. After creating the copy, check the name in every language and, if needed, the microsite address before you send the first invitation. How to change the address is covered in How the event microsite works.
 
 ### Shorter dates leave part of the Agenda out
 

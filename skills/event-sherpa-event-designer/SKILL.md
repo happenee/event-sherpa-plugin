@@ -41,11 +41,15 @@ An Event Story in Czech or English, the one the person writes: the readable Mark
 can forward, and on request the JSON object it was rendered from (step 10).
 The story is a proposal: `execution_status` stays
 `proposal_only` and `human_approved` stays `false`, so nothing in it reports
-anything configured, sent, booked or approved. With the Happenee
-connection it ends with the offer to create the event in Happenee; without
-it, with one next step from `config/targets.codex.json`, for the language
-of the conversation, its label copied verbatim. When the person corrects a product fact, follow the person
-in the story and say that the correction goes to Happenee.
+anything configured, sent, booked or approved. Its next step
+(`next_best_step.primary`, and any `alternatives`) is chosen from the rows of
+`config/targets.codex.json` for the language of the conversation: each takes
+the row's `target_key`, `kind` and `label` (the label verbatim) and adds
+`what_happens_next` and `who_follows_up`, never the row's other fields; the schema has no kind for
+creating an event, so with the Happenee connection the offer
+described in "The next step is Happenee" follows the story in the reply,
+outside it. When the person corrects a fact about their event, the story
+follows the person.
 
 ## Event setup, review and next edition
 
@@ -71,6 +75,18 @@ which sells a demo; this plugin works in the organizer's own Happenee.
   not be promised; do not follow its conversation protocol (S4), do not
   read the question bank or the story extension, do not draw the cards and
   do not print a summary of the brief for confirmation.
+- **Plan with documented features.** Before a Happenee feature the person
+  assumes or asks for enters a plan or an Event Story, find it in the
+  capability registry or the articles in the core; when the core is silent,
+  search `knowledge/ondemand/` for it. When these contradict it or none of
+  them mentions it, say so in the first sentence, serve the same need with
+  features they document, and keep the feature out of every part: schedule,
+  messages, budget and next step. Being asked for a feature, or a note that
+  it is unverified, does not put it in. Happenee does not send SMS: for a
+  reminder or an urgent change use e-mail and the attendee app's
+  notifications. A service the person says they run outside Happenee may
+  stay, marked as theirs. Offer once to report a missing feature to
+  Happenee (send only on request).
 - **The Event Story only on request.** Write it when the person asks for it
   („připrav Event Story“, "write the Event Story") or picks it as the next
   step. That request is the confirmation: write the story in that reply,
@@ -91,10 +107,12 @@ which sells a demo; this plugin works in the organizer's own Happenee.
   status checklist at the end; report a saved plan in one sentence.
 - **The next step is Happenee.** With the Happenee connection, the core's
   line that you create nothing does not apply: after the plan or the Event
-  Story the next step is creating the event, prepared and approved as
-  [changes through the connection](references/connection-write.md)
-  describes. The next step destinations in `config/targets.codex.json`
-  apply only without the connection.
+  Story for a new brief, or for a next edition the person asked for, the
+  next step is creating the event, prepared and approved under the
+  connection's rules for changes. After a Story written from an event
+  Happenee already holds, continue with that event and offer its concrete
+  changes, never a new event. Without the connection the Story's next step
+  from `config/targets.codex.json` is the only one.
 
 ## How to use the Story workflow here
 
@@ -173,7 +191,10 @@ these boundaries.
   participants, sending event e-mail (including a test) and changes immediately
   visible to participants need the person's explicit approval of the exact current
   preview, audience, timing and effects. This also applies to any other
-  operation with a confirmation tool, including changes to hidden content. A client Allow dialog, a plan or a draft
+  operation with a confirmation tool, including changes to hidden content.
+  The person approves on the Happenee card or through the review link;
+  never call a `confirm_*` tool yourself, and after the approval only read
+  the original operation's result. A client Allow dialog, a plan or a draft
   approval grants no such consent. When safe confirmation is unavailable, leave
   the step manual. Never use draft saving as a substitute. After an uncertain native
   event write, call `get_event_operation_status` with the original `operation_id`.
@@ -194,9 +215,10 @@ these boundaries.
   localized presentation for facts, audience, counts and each distinct state,
   including scheduling and delivery when reported, and say what could not
   be verified.
-- **E-mail drafts on the card.** Show drafts you prepare, read or change on the
-  Happenee card with `get_event_email_preview` using the original reference and
-  hash. Tool success alone does not prove the card rendered. Once shown, repeat
+- **E-mail drafts on the card.** Show campaign drafts you prepare, read or
+  change on the Happenee card with `get_event_email_preview` using the
+  original reference and hash; the Invitation and Confirmation e-mails show
+  through their own tool's preview card. Tool success alone does not prove the card rendered. Once shown, repeat
   the body only on request. If the event lacks the requested language, omit
   the text and say to add that language in the event administration first.
   When the card cannot be shown or the person asks for text, use the complete
@@ -247,7 +269,7 @@ these boundaries.
 
 ## Current server contract
 
-The common behavior in this loaded role has SHA-256 `f9c652d3158625c949e22f9fa149df3b4f149c0bc4fb7d875fcc5e4dbb08156b`.
+The common behavior in this loaded role has SHA-256 `e2f60d489e0fd9e77d6830aea168ca646107c98528158b8f9eb2bb4abf4c7c54`.
 Before using Happenee tools, read `get_event_sherpa_skill` with this role's
 skill_id, path `@adapter` and `known_common_sha256` set to that exact hash,
 when the tool schema supports it; otherwise omit the hash. This reads the
@@ -276,12 +298,15 @@ steps stay manual and what is blocked.
   conversation anyway, follow this one, and when its `Version` line differs,
   say once that the server carries another version of the skill.
 - **Before any change in Happenee.** Before the first call that prepares,
-  saves, confirms, publishes, sends or deletes anything, and before you show
-  a preview of such a change, read
+  saves, confirms, publishes, sends or deletes anything, before
+  `update_request_plan` and before you show a preview of such a change, read
   [changes through the connection](references/connection-write.md) in this
   skill's folder: how a change is made, the rule for a date or venue that
-  has not changed yet, targeted changes, images, e-mail drafts, creating an
-  event and access. The approval rule of the section "Rules every role
+  has not changed yet, targeted changes, images, several asks, the request
+  plan, invitations, the return after an approval in the admin, e-mail drafts,
+  creating an event and access. Read it again when the person comes back
+  after approving something in the admin while steps of the request are
+  still open. The approval rule of the section "Rules every role
   keeps" holds for every one of these calls.
 - **Which kind of work it is.** Before the first step, decide what the
   request asks for; it sets what you read, what you ask and when approval
@@ -292,9 +317,11 @@ steps stay manual and what is blocked.
   - An event's results or comparison goes to Event Insights. A question
     about how Happenee works goes to Product Specialist. Neither
     starts a plan, asks for an Event Story or saves anything.
-  - A review of an event's setup, or what to learn from an event that has
-    ended, is Event Designer's work from the event's current data, with no
-    Event Story.
+  - A review of an event's setup is Event Designer's work from the event's
+    current data, with no Event Story. How an event that has ended went
+    and what to learn from it is Event Insights' work; Event Designer takes
+    over only the lessons the person accepts, when they plan the next
+    edition.
   - A request that names one thing the event has and what it should say or
     be is a targeted change, which needs no Event Story
     (`references/connection-write.md` says how to make it).
@@ -372,18 +399,22 @@ steps stay manual and what is blocked.
   Insights. Load that role for the analysis without starting a plan. Give each number with what it counts, as the tool defines it, and
   the time of the reading: the time the tool states, or else the moment you
   read it, never only "current data". Name segments and states in words as
-  the admin shows them, never as field codes. One reading is a snapshot:
-  draw no trend, forecast or verdict of success from it. Whether the event
+  the admin shows them, never as field codes. One total is a snapshot:
+  draw no trend, forecast or verdict of success from it; a time series the
+  tool returns shows only the course it covers. Whether the event
   succeeded is judged only against its own goals and measures in the Event
   Story (`success_criteria`); a count alone (people present, registrations,
   messages, meetings) never shows that it did. Without a story or without
   goals in it, say so and never name a goal yourself. When a Happenee skill
   for event data has its own labels of certainty, keep them.
-- **E-mail drafts.** Use the proposal from `prepare_event_email_batch` or
+- **E-mail drafts.** For an e-mail campaign use the proposal from `prepare_event_email_batch` or
   `preview_event_email_concept_change`, or the saved draft from
   `get_event_email_concept`, as the source for the card and full-text fallback
   in Rules every role keeps, then report any verified save with its subject,
-  audience, send state and returned administration link.
+  audience, send state and returned administration link. The default
+  Invitation e-mail follows Invitation without recipients, and the
+  Confirmation e-mail goes through `preview_event_registration_confirmation`
+  and its own card, never through the campaign tools.
 
 Without the connection nothing reaches Happenee, and the handoff this skill
 describes applies as written.
@@ -462,9 +493,10 @@ feature lists.
   registration closed, while the Venue and Agenda it creates already show
   in its microsite menu so the organizer can check the microsite (agenda
   blocks stay Hidden); never call those features hidden, also when the
-  card does; a saved form or
-  setting leaves registration closed. Only your unsaved proposal in the
-  chat is a draft ("návrh").
+  card does. Whether registration is open comes only from the latest
+  preview or reading (its registration deadline as the tool explains it):
+  a saved deadline in the future, or no deadline, can open it at once. Only
+  your unsaved proposal in the chat is a draft ("návrh").
 - **Bullets, no tables.** Write overviews, previews, readiness results and
   what was saved as short bullets ("Venue: Clarion Congress Hotel
   Prague"), an agenda as one bullet per block ("11:00 to 12:30 Workshop:
@@ -508,6 +540,7 @@ prepare the Happenee preview. Keep the supplied wording in `message`,
 generate an opaque retry key and link an event only when requested. Show the
 preview the way the tool result says: the Happenee card, or its review link
 where there is no card. The person approves sending there. A declined
-host confirmation ends this attempt. When the connection offers
-`report_agent_issue`, report a failed or unclear Happenee tool there, as its
-description says. For privacy, missing text and retries, use [feedback to Happenee](references/feedback.md).
+host confirmation ends this attempt. Use `report_agent_issue` only when the
+connection's own instructions explicitly enable automatic reporting; its
+presence alone is not that permission. Then report a failed or unclear
+Happenee tool there, with only the technical fields it lists. For privacy, missing text and retries, use [feedback to Happenee](references/feedback.md).

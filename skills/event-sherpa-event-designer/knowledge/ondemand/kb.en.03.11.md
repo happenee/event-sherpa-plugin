@@ -95,7 +95,7 @@ Hidden stages do not appear as a filter.
 
 On the full agenda subpage, the filters sit in the right-hand column next to the session listing on a wide display. On mobile they move behind a **Filters** button next to the search field and open in a drawer, so the listing starts right below the search instead of below the whole filter panel.
 
-The **Show filter** toggle does not govern only the filter panel in the agenda. It also decides whether **quick filters on the microsite homepage** render — the row of buttons you turn on for the agenda in *Event microsite* through the *Agenda display* dialog. The dropdown in that dialog comes straight from this table: it holds only the filters with *Show filter* on, under the names and in the order you give them here. Turn a filter off and it disappears from the dropdown, and the saved quick filter choice falls back to *Do not show*. So if you set quick filters to *Stage*, leave the *Stage* filter turned on here. See [How the Event microsite works](01_how-the-event-microsite-works.md) for the detail.
+The **Show filter** toggle does not govern only the filter panel in the agenda. It also decides whether **quick filters on the microsite homepage** render — the row of buttons you turn on for the agenda in *Event microsite* through the *Agenda display* dialog. The dropdown in that dialog comes straight from this table: it holds only the filters with *Show filter* on, under the names and in the order you give them here. Turn a filter off and it disappears from the dropdown, and the saved quick filter choice falls back to *Do not show*. So if you set quick filters to *Stage*, leave the *Stage* filter turned on here. See How the Event microsite works for the detail.
 
 **The order of values inside a filter** is set elsewhere — by manually ordering the rows in the relevant Agenda tab. Drag the rows (by the handle on the left) in the **Stages** tab to set the order of stages in the Stage filter, in the **Tags** tab for tags, and in the **Types** tab for types. This order carries over identically to the microsite and to the mobile and web attendee apps.
 
@@ -107,7 +107,7 @@ The **Show filter** toggle does not govern only the filter panel in the agenda. 
 
 ### Session order
 
-Session order in the agenda is driven primarily by **time**. When two sessions start at the same time, they are ordered by the **order of their types** — a type higher in the **Types** tab appears first (see [How session types work](07_how-session-types-work.md)). Stages and tags only affect filtering, not how sessions are sorted.
+Session order in the agenda is driven primarily by **time**. When two sessions start at the same time, they are ordered by the **order of their types** — a type higher in the **Types** tab appears first (see How session types work). Stages and tags only affect filtering, not how sessions are sorted.
 
 ## Common pitfalls
 

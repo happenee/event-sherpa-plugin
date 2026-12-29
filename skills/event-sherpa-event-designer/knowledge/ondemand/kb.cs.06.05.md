@@ -40,7 +40,7 @@ Mazání se hodí ve dvou situacích: když modul znovu použijete pro další b
 
 ### Exporty
 
-Data z modulu se stahují do Excelu. Používejte je jako **doplněk k centrálním exportům**, ne jako jejich náhradu: účast v Online modulu není totéž co registrace ani odbavení. Centrální exporty události najdete popsané v článku [Práce s objednávkami a exporty](03_prace-s-objednavkami-a-exporty.md).
+Data z modulu se stahují do Excelu. Používejte je jako **doplněk k centrálním exportům**, ne jako jejich náhradu: účast v Online modulu není totéž co registrace ani odbavení. Centrální exporty události najdete popsané v článku Práce s objednávkami a exporty.
 
 ### Vztah k ostatním statistikám
 

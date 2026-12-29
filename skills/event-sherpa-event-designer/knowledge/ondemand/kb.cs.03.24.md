@@ -25,15 +25,15 @@ version: 2
 
 Tlačítko **+ Přidat** nabízí devět engagement funkcí. Čtyři z nich popisuje tenhle článek, zbylých pět má vlastní:
 
-- **QR vstupenka** — *Odbavení účastníků a tisk štítků*. Účastník má vstupenku v aplikaci; odkaz na kartě vede rovnou do *Odbavení na místě*. Viz [Jak funguje check-in a skenování QR kódů](../05_den-akce-a-provoz/01_jak-funguje-check-in-a-skenovani-qr-kodu.md).
-- **QR doprovod** — *QR pro doprovod zvolený v registračním formuláři*. Zobrazí se jen tehdy, když formulář otázku na doprovod obsahuje; nastavuje se v [Nastavení registračního formuláře](../02_nastaveni-eventu-a-registrace/05_nastaveni-registracniho-formulare.md).
-- **Oznámení** — *Oznámení v účastnické aplikaci a push notifikace*. Viz [Používání oznámení v účastnické aplikaci](../04_komunikace-a-pozvanky/08_pouzivani-oznameni-v-ucastnicke-aplikaci.md).
+- **QR vstupenka** — *Odbavení účastníků a tisk štítků*. Účastník má vstupenku v aplikaci; odkaz na kartě vede rovnou do *Odbavení na místě*. Viz Jak funguje check-in a skenování QR kódů.
+- **QR doprovod** — *QR pro doprovod zvolený v registračním formuláři*. Zobrazí se jen tehdy, když formulář otázku na doprovod obsahuje; nastavuje se v Nastavení registračního formuláře.
+- **Oznámení** — *Oznámení v účastnické aplikaci a push notifikace*. Viz Používání oznámení v účastnické aplikaci.
 - **Hlasování** — *Interaktivní ankety a soutěže*. Níže v tomhle článku.
 - **Otázky** — *Otázky z publika*. Níže v tomhle článku.
 - **Dotazník** — *Zpětná vazba, názory, doplňující otázky*. Níže v tomhle článku.
-- **Účastníci** — *Networking a schůzky*. Viz [Jak funguje Networking](16_jak-funguje-networking.md).
+- **Účastníci** — *Networking a schůzky*. Viz Jak funguje Networking.
 - **Registrační údaje** — *Údaje účastníků zadané při registraci*. Níže v tomhle článku.
-- **Online modul** — *Livestream, video, 3D, social wall, hry*. Viz [Použití Online modulu](18_pouziti-online-modulu.md).
+- **Online modul** — *Livestream, video, 3D, social wall, hry*. Viz Použití Online modulu.
 
 ### Tři místa, kde se stejné názvy potkávají
 

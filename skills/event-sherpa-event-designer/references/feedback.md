@@ -16,11 +16,10 @@ for it.
   ("this does not work"), praise, frustration or a finished task is not such
   a request, so never send a person's report on your own. Never send a
   summary of the conversation when work is done.
-- **Technical reports are another tool.** When the connection offers
-  `report_agent_issue`, a failed Happenee tool, an unclear result or repeated
-  attempts are reported there, as its description says, and never through
-  `submit_feedback`. Without that tool, a failed call is not a reason to
-  call `submit_feedback`.
+- **Technical reports are another tool.** A failed Happenee tool, an
+  unclear result or repeated attempts go to `report_agent_issue` only when
+  the section Feedback to Happenee of SKILL.md allows it, and never through
+  `submit_feedback`.
 - **Prepare the preview in the same reply.** For “Nahlas chybu: …”,
   “Chci nahlásit chybu: …” or “Report this bug: …”, call `submit_feedback`
   with the supplied wording and line breaks. Show the preview the way the

@@ -200,11 +200,11 @@
             "string",
             "null"
           ],
-          "description": "output.output_id of the output this plan reads; null when it is not stored."
+          "description": "The plan_id from the storage receipt when the output this plan reads was read from plan storage, otherwise its output.output_id; null when it is not stored."
         },
         "revision": {
           "type": "integer",
-          "description": "output.revision of the output this plan reads; 1 for an output written before revisions."
+          "description": "The revision from the storage receipt when the output was read from plan storage, otherwise its output.revision; 1 for an output written before revisions."
         },
         "story_id": {
           "type": "string"
@@ -248,11 +248,11 @@
             "string",
             "null"
           ],
-          "description": "output.output_id of the output this plan reads; null when it is not stored."
+          "description": "The plan_id from the storage receipt when the output this plan reads was read from plan storage, otherwise its output.output_id; null when it is not stored."
         },
         "revision": {
           "type": "integer",
-          "description": "output.revision of the output this plan reads; 1 for an output written before revisions."
+          "description": "The revision from the storage receipt when the output was read from plan storage, otherwise its output.revision; 1 for an output written before revisions."
         },
         "story_id": {
           "type": "string"

@@ -209,11 +209,11 @@
             "string",
             "null"
           ],
-          "description": "output.output_id of the output this plan reads; null when it is not stored."
+          "description": "The plan_id from the storage receipt when the output this plan reads was read from plan storage, otherwise its output.output_id; null when it is not stored."
         },
         "revision": {
           "type": "integer",
-          "description": "output.revision of the output this plan reads; 1 for an output written before revisions."
+          "description": "The revision from the storage receipt when the output was read from plan storage, otherwise its output.revision; 1 for an output written before revisions."
         },
         "story_id": {
           "type": "string"
@@ -257,11 +257,11 @@
             "string",
             "null"
           ],
-          "description": "output.output_id of the output this plan reads; null when it is not stored."
+          "description": "The plan_id from the storage receipt when the output this plan reads was read from plan storage, otherwise its output.output_id; null when it is not stored."
         },
         "revision": {
           "type": "integer",
-          "description": "output.revision of the output this plan reads; 1 for an output written before revisions."
+          "description": "The revision from the storage receipt when the output was read from plan storage, otherwise its output.revision; 1 for an output written before revisions."
         },
         "story_id": {
           "type": "string"
@@ -311,7 +311,7 @@
             "unavailable",
             "not_requested"
           ],
-          "description": "used when get_organization_context returned records that apply; unavailable when the tool or its scope is missing; not_requested outside the admin."
+          "description": "used when get_organization_context returned records that apply; unavailable when the tool or its scope is missing or no story archetype has an equivalent the tool accepts; not_requested outside the admin."
         },
         "records": {
           "type": "array",
@@ -412,7 +412,7 @@
               "properties": {
                 "field": {
                   "type": "string",
-                  "description": "Field of the feature, for example venue.address, contact.email, custom.detail."
+                  "description": "Field of the feature, for example venue.address, contact.email, custom.detail_text, registration_information.description."
                 },
                 "content_ref": {
                   "type": "string",
@@ -779,7 +779,7 @@
                   "unverified",
                   "not_tracked"
                 ],
-                "description": "selected when the story recommends the capability or makes it conditional; pending_change when it rests on a proposed story change that lists this entry in refs; unverified when the story's capabilities were not in the input; not_tracked for features the story's capability list does not carry (My agenda follows Agenda, Session rating)."
+                "description": "selected when the story recommends the capability or makes it conditional; pending_change when it rests on a proposed story change that lists this entry in refs; unverified when the story's capabilities were not in the input; not_tracked for features the story's capability list does not carry (Session rating; My agenda only in a plan stored before the split, a new plan records it as a setting of the Agenda instance)."
               },
               "source": {
                 "type": "string"

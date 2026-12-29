@@ -14,7 +14,9 @@ change it, why, and the knowledge base articles that support it, by source id.
 
 Keep working while a change waits. The rest of the plan follows the story as
 approved, and a plan item that needs the change stays a `proposal` or an
-`open` setting, listed in the change's `refs`, until a person approves it.
+`open` setting, listed in the change's `refs`, until a person approves it. A
+question listed there stays out of the preview, with the follow-ups only it
+reveals, until then.
 Approved changes go into the next story version through Describe; Register
 never applies one silently and never records one in `decisions`.
 

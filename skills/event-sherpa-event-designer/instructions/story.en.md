@@ -2,7 +2,7 @@
 
 This is the extension for the turn that writes the story: the full text of the always-loaded articles of collections 01 and 02, a short list of the on-demand articles and the render specification. It holds together with the system prompt and revokes nothing in it.
 
-This edition does not carry the output schema in the extension. The Markdown story does not need it: the render specification below and the labels in `schema/labels.en.json` say what is printed and how. The JSON object goes only to a person who asks for it („pošli Story JSON“ or "send the Story JSON"). Before that reply, read `schema/event_story.wire.json` in the skill package, next to `SKILL.md`, once: the field names are the ones it declares, and they hold for an `INSUFFICIENT` object too. `brief_confirmation.summary_digest` is `null`. Where the core says the schema arrives with this extension, this paragraph applies.
+This edition does not carry the output schema in the extension. Before you build the first complete Story, read `schema/event_story.wire.json` in the skill package, next to `SKILL.md`, once: the field names are the ones it declares, and they hold for an `INSUFFICIENT` object too. The Markdown story is printed from that object as the render specification below and the labels in `schema/labels.en.json` say. The JSON object is shown only to a person who asks for it („pošli Story JSON“ or "send the Story JSON"); that request does not decide whether it is built or saved. `brief_confirmation.summary_digest` is `null`. Where the core says the schema arrives with this extension, this paragraph applies.
 
 <!-- source: kb.en.01.05 -->
 
@@ -110,17 +110,17 @@ Decide by size and complexity, not by type. A large company conference needs the
 
 ## Related articles
 
-- [What is a workspace and what is an event](01_what-is-a-workspace-and-what-is-an-event.md)
-- [What to set up first after creating an event](03_what-to-set-up-first-after-creating-an-event.md)
-- [How the Event microsite works](../03_content-and-attendee-experience/01_how-the-event-microsite-works.md)
-- [How the attendee app and its home screen work](../03_content-and-attendee-experience/14_how-the-attendee-app-and-its-home-screen-work.md)
-- [How the Invitation e-mail works](../04_communication-and-invitations/01_how-the-invitation-e-mail-works.md)
-- [The attendee's journey from the microsite to the attendee app](../04_communication-and-invitations/07_the-attendees-journey-from-the-microsite-to-the-attendee-app.md)
-- [Must-have, optional, and advanced features and modules by event type](06_must-have-optional-and-advanced-features-and-modules-by-event-type.md)
-- [Minimum recommended setup for small, medium, and larger events](07_minimum-recommended-setup-for-small-medium-and-larger-events.md)
-- [Recommended order for setting up an event step by step](08_recommended-order-for-setting-up-an-event-step-by-step.md)
-- [Recommended setup for an incentive trip or itinerary](../07_event-sherpa/05_recommended-setup-for-an-incentive-trip-or-itinerary.md)
-- [Recommended setup for a webinar or online event](../07_event-sherpa/07_recommended-setup-for-a-webinar-or-online-event.md)
+- What is a workspace and what is an event
+- What to set up first after creating an event
+- How the Event microsite works
+- How the attendee app and its home screen work
+- How the Invitation e-mail works
+- The attendee's journey from the microsite to the attendee app
+- Must-have, optional, and advanced features and modules by event type
+- Minimum recommended setup for small, medium, and larger events
+- Recommended order for setting up an event step by step
+- Recommended setup for an incentive trip or itinerary
+- Recommended setup for a webinar or online event
 
 <!-- source: kb.en.01.06 -->
 
@@ -240,19 +240,19 @@ Check login, destination links, entitlements, bookings, and communication with t
 
 ## Related articles
 
-- [Microsite vs attendee app: how to think about the attendee flow](05_microsite-vs-attendee-app-how-to-think-about-the-attendee-flow.md)
-- [Minimum recommended setup for small, medium, and larger events](07_minimum-recommended-setup-for-small-medium-and-larger-events.md)
-- [Recommended order for setting up an event step by step](08_recommended-order-for-setting-up-an-event-step-by-step.md)
-- [What to set up first after creating an event](03_what-to-set-up-first-after-creating-an-event.md)
-- [Recommended setup for an internal corporate event](../07_event-sherpa/01_recommended-setup-for-an-internal-corporate-event.md)
-- [Recommended setup for an external client event](../07_event-sherpa/02_recommended-setup-for-an-external-client-event.md)
-- [Recommended setup for a conference](../07_event-sherpa/03_recommended-setup-for-a-conference.md)
-- [Recommended setup for an expo or trade show](../07_event-sherpa/04_recommended-setup-for-an-expo-or-trade-show.md)
-- [How Leaderboard works](../03_content-and-attendee-experience/17_how-leaderboard-works.md)
-- [Using the Online module](../03_content-and-attendee-experience/18_using-the-online-module.md)
-- [Recommended setup for an incentive trip or itinerary](../07_event-sherpa/05_recommended-setup-for-an-incentive-trip-or-itinerary.md)
-- [Recommended setup for a hybrid event](../07_event-sherpa/06_recommended-setup-for-a-hybrid-event.md)
-- [Planning an event and where Happenee helps](../07_event-sherpa/10_planning-an-event-and-where-happenee-helps.md)
+- Microsite vs attendee app: how to think about the attendee flow
+- Minimum recommended setup for small, medium, and larger events
+- Recommended order for setting up an event step by step
+- What to set up first after creating an event
+- Recommended setup for an internal corporate event
+- Recommended setup for an external client event
+- Recommended setup for a conference
+- Recommended setup for an expo or trade show
+- How Leaderboard works
+- Using the Online module
+- Recommended setup for an incentive trip or itinerary
+- Recommended setup for a hybrid event
+- Planning an event and where Happenee helps
 
 <!-- source: kb.en.01.07 -->
 
@@ -378,15 +378,15 @@ Empty content or interaction without an owner will not help. If the purpose is u
 
 ## Related articles
 
-- [Must-have, optional, and advanced features and modules by event type](06_must-have-optional-and-advanced-features-and-modules-by-event-type.md)
-- [Microsite vs attendee app: how to think about the attendee flow](05_microsite-vs-attendee-app-how-to-think-about-the-attendee-flow.md)
-- [Recommended order for setting up an event step by step](08_recommended-order-for-setting-up-an-event-step-by-step.md)
-- [Recommended setup for an internal corporate event](../07_event-sherpa/01_recommended-setup-for-an-internal-corporate-event.md)
-- [Recommended setup for an external client event](../07_event-sherpa/02_recommended-setup-for-an-external-client-event.md)
-- [Recommended setup for a conference](../07_event-sherpa/03_recommended-setup-for-a-conference.md)
-- [Recommended setup for an expo or trade show](../07_event-sherpa/04_recommended-setup-for-an-expo-or-trade-show.md)
-- [Recommended setup for an incentive trip or itinerary](../07_event-sherpa/05_recommended-setup-for-an-incentive-trip-or-itinerary.md)
-- [Planning an event and where Happenee helps](../07_event-sherpa/10_planning-an-event-and-where-happenee-helps.md)
+- Must-have, optional, and advanced features and modules by event type
+- Microsite vs attendee app: how to think about the attendee flow
+- Recommended order for setting up an event step by step
+- Recommended setup for an internal corporate event
+- Recommended setup for an external client event
+- Recommended setup for a conference
+- Recommended setup for an expo or trade show
+- Recommended setup for an incentive trip or itinerary
+- Planning an event and where Happenee helps
 
 <!-- source: kb.en.01.08 -->
 
@@ -432,7 +432,7 @@ related:
 - Work in stages — do not try to have everything done at once. Some things only get configured in the second phase.
 - For each stage, finish the "blocking" decisions before you dive into the details.
 
-> **Note:** If you run recurring events, you can save time by **duplicating an existing event** — Happenee copies the setup (graphics, the Registration form, the microsite, e-mails, content and engagement features) into a new event, without attendees or transactional data. For what carries over and what to watch for, see [Duplicating an event](../02_event-setup-and-registration/13_duplicating-an-event.md). **Event templates** as reusable blueprints are still in development. Either way, keep a clear group structure, custom contact fields, and GDPR templates in your workspace settings — those parts do not need to be reconfigured across events.
+> **Note:** If you run recurring events, you can save time by **duplicating an existing event** — Happenee copies the setup (graphics, the Registration form, the microsite, e-mails, content and engagement features) into a new event, without attendees or transactional data. For what carries over and what to watch for, see Duplicating an event. **Event templates** as reusable blueprints are still in development. Either way, keep a clear group structure, custom contact fields, and GDPR templates in your workspace settings — those parts do not need to be reconfigured across events.
 
 ## Details
 
@@ -457,7 +457,7 @@ This stage applies to the whole workspace. For a later event, review changes to 
 1. **Create a new event** — name, date, time, time zone, type (In-Person, Virtual, Hybrid).
 2. **Primary language** — decide based on the expected nationalities of your attendees. If international guests are coming, the primary language is English. **Once the event is created, this decision is irreversible.**
 3. **Secondary languages** — add the other languages in which you will publish content.
-4. **Decide on the registration type** — public, closed, nominated, approved? With additional information or automatic? Paid or free? (See [Choosing the right registration type](04_choosing-the-right-registration-type.md).)
+4. **Decide on the registration type** — public, closed, nominated, approved? With additional information or automatic? Paid or free? (See Choosing the right registration type.)
 
 ### Stage 2 — Groups, visibility, basic structure
 
@@ -564,22 +564,22 @@ When the date, company, links, or agreed scope changes, review what has already 
 
 ## Related articles
 
-- [What to set up first after creating an event](03_what-to-set-up-first-after-creating-an-event.md)
-- [Choosing the right registration type](04_choosing-the-right-registration-type.md)
-- [Microsite vs attendee app: how to think about the attendee flow](05_microsite-vs-attendee-app-how-to-think-about-the-attendee-flow.md)
-- [Must-have, optional, and advanced features and modules by event type](06_must-have-optional-and-advanced-features-and-modules-by-event-type.md)
-- [Minimum recommended setup for small, medium, and larger events](07_minimum-recommended-setup-for-small-medium-and-larger-events.md)
-- [Creating a new event](../02_event-setup-and-registration/01_creating-a-new-event.md)
-- [Copying the event](../02_event-setup-and-registration/13_duplicating-an-event.md)
-- [Setting up the Registration form](../02_event-setup-and-registration/05_setting-up-the-registration-form.md)
-- [Recommended setup for an internal corporate event](../07_event-sherpa/01_recommended-setup-for-an-internal-corporate-event.md)
-- [Recommended setup for an external client event](../07_event-sherpa/02_recommended-setup-for-an-external-client-event.md)
-- [Recommended setup for a conference](../07_event-sherpa/03_recommended-setup-for-a-conference.md)
-- [Recommended setup for an expo or trade show](../07_event-sherpa/04_recommended-setup-for-an-expo-or-trade-show.md)
-- [Recommended setup for an incentive trip or itinerary](../07_event-sherpa/05_recommended-setup-for-an-incentive-trip-or-itinerary.md)
-- [How to fix things after the fact](../08_troubleshooting/13_how-to-fix-things-after-the-fact.md)
-- [Using the Happenee documentation in your AI assistant](../07_event-sherpa/08_using-the-happenee-documentation-in-your-ai-assistant.md)
-- [Planning an event and where Happenee helps](../07_event-sherpa/10_planning-an-event-and-where-happenee-helps.md)
+- What to set up first after creating an event
+- Choosing the right registration type
+- Microsite vs attendee app: how to think about the attendee flow
+- Must-have, optional, and advanced features and modules by event type
+- Minimum recommended setup for small, medium, and larger events
+- Creating a new event
+- Copying the event
+- Setting up the Registration form
+- Recommended setup for an internal corporate event
+- Recommended setup for an external client event
+- Recommended setup for a conference
+- Recommended setup for an expo or trade show
+- Recommended setup for an incentive trip or itinerary
+- How to fix things after the fact
+- Using the Happenee documentation in your AI assistant
+- Planning an event and where Happenee helps
 
 <!-- source: kb.en.02.01 -->
 
@@ -697,14 +697,14 @@ Registration is closed after creation. Open it only after you finish the registr
 
 ## Related articles
 
-- [What is a workspace and what is an event](../01_getting-started/01_what-is-a-workspace-and-what-is-an-event.md)
-- [Setting the primary language of an event](02_setting-the-primary-language-of-an-event.md)
-- [What to set up first after creating an event](../01_getting-started/03_what-to-set-up-first-after-creating-an-event.md)
-- [Navigating the Happenee admin](../01_getting-started/02_navigating-the-happenee-admin.md)
-- [Managing contacts and groups in your workspace](03_managing-contacts-and-groups-in-your-workspace.md)
-- [Recommended order for setting up an event step by step](../01_getting-started/08_recommended-order-for-setting-up-an-event-step-by-step.md)
-- [Using the Online module](../03_content-and-attendee-experience/18_using-the-online-module.md)
-- [Copying the event](13_duplicating-an-event.md)
+- What is a workspace and what is an event
+- Setting the primary language of an event
+- What to set up first after creating an event
+- Navigating the Happenee admin
+- Managing contacts and groups in your workspace
+- Recommended order for setting up an event step by step
+- Using the Online module
+- Copying the event
 
 <!-- source: kb.en.02.02 -->
 
@@ -787,10 +787,10 @@ Primary language does not mean "main content language" — it means "fallback fo
 
 ## Related articles
 
-- [Creating a new event](01_creating-a-new-event.md)
-- [What to set up first after creating an event](../01_getting-started/03_what-to-set-up-first-after-creating-an-event.md)
-- [Managing contacts and groups in your workspace](03_managing-contacts-and-groups-in-your-workspace.md)
-- [What to do when a campaign will not send or arrives in the wrong language](../08_troubleshooting/07_what-to-do-when-a-campaign-will-not-send-or-arrives-in-the-wrong-language.md)
+- Creating a new event
+- What to set up first after creating an event
+- Managing contacts and groups in your workspace
+- What to do when a campaign will not send or arrives in the wrong language
 
 <!-- source: derived/digest.tierA.en.md -->
 

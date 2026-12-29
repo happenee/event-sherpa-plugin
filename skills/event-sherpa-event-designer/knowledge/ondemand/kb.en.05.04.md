@@ -52,7 +52,7 @@ At startup, staff pick the event, the **mode** (*Staff mode* for scanning, *Kios
 
 ### Pairing the printer
 
-You pair the badge printer directly in the app over Bluetooth. Check-in works fine without it; it just does not print. Pairing and label sizes are covered in [Printing badges](02_printing-badges.md).
+You pair the badge printer directly in the app over Bluetooth. Check-in works fine without it; it just does not print. Pairing and label sizes are covered in Printing badges.
 
 Print a **test badge** before the event. That verifies not only the printer but also that the longest name and company name in your data actually fit on the label.
 

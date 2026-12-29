@@ -114,14 +114,14 @@ Web use, activity reservations, and a useful contact mean different things from 
 
 ## Related articles
 
-- [Must-have, optional, and advanced features and modules by event type](../01_getting-started/06_must-have-optional-and-advanced-features-and-modules-by-event-type.md)
-- [Minimum recommended setup for small, medium, and larger events](../01_getting-started/07_minimum-recommended-setup-for-small-medium-and-larger-events.md)
-- [Recommended order for setting up an event step by step](../01_getting-started/08_recommended-order-for-setting-up-an-event-step-by-step.md)
-- [What to set up first after creating an event](../01_getting-started/03_what-to-set-up-first-after-creating-an-event.md)
-- [Building the event Agenda — architecture](../03_content-and-attendee-experience/06_building-the-event-agenda-architecture.md)
-- [How the attendee app and its home screen work](../03_content-and-attendee-experience/14_how-the-attendee-app-and-its-home-screen-work.md)
-- [How the Invitation e-mail works](../04_communication-and-invitations/01_how-the-invitation-e-mail-works.md)
-- [How check-in and QR-code scanning work](../05_event-day-and-on-site/01_how-check-in-and-qr-code-scanning-work.md)
-- [Recommended setup for an external client event](02_recommended-setup-for-an-external-client-event.md)
-- [Recommended setup for an incentive trip or itinerary](05_recommended-setup-for-an-incentive-trip-or-itinerary.md)
-- [Planning an event and where Happenee helps](10_planning-an-event-and-where-happenee-helps.md)
+- Must-have, optional, and advanced features and modules by event type
+- Minimum recommended setup for small, medium, and larger events
+- Recommended order for setting up an event step by step
+- What to set up first after creating an event
+- Building the event Agenda — architecture
+- How the attendee app and its home screen work
+- How the Invitation e-mail works
+- How check-in and QR-code scanning work
+- Recommended setup for an external client event
+- Recommended setup for an incentive trip or itinerary
+- Planning an event and where Happenee helps

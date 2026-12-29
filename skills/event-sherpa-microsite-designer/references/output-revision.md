@@ -25,6 +25,12 @@ the caller gave, else `chg-` with the new revision number, for example
 output without a header counts as revision 1 with `output_id: null`. A plan
 whose reference names an older revision than the current one is stale.
 
+A plan read from the connection's plan storage is named by the storage
+receipt, not by the header inside it: a reference to it carries the
+receipt's `plan_id` as `output_id` and the receipt's `revision`. The stored
+document stays exactly as it was saved; never edit its `output` header to
+match the receipt.
+
 ## depends_on
 
 Every item in `content_items` has `depends_on[]`: what the text states, so
@@ -37,8 +43,9 @@ that a later change finds it without a model. List an entry for each of:
 - the id of an item of this plan or of an earlier plan you read, when the
   text states something about it: a block (`b03`, or `b03.start` when the
   text gives only its start), a person (`p02`), a partner (`sp01`), a
-  registration question, a message, a feature instance or a section. Add the
-  field after a dot when the text uses only that field.
+  registration question (its `ref`, `q:12` or `new:attendance`), a message,
+  a feature instance or a section. Add the field after a dot when the text
+  uses only that field (`q:12.type`).
 
 Leave it empty (`[]`) when the text states none of these. A text never
 depends on itself. A block's own title and description need no entry for

@@ -11,7 +11,9 @@ also changes the microsite and the e-mails, so every save to them waits for
 approval as the section "Rules every role keeps" in SKILL.md says.
 
 - `manual_steps[]` say, per admin screen as the knowledge base names it
-  (Účastnická aplikace, Obsah, Engagement, the session's Engagement tab),
+  (Účastnická aplikace, Obsah, Engagement, the engagement settings of a
+  session without naming its tab, as "Engagement on a session" in
+  [the feature vocabulary](features.md) says),
   what to set, with `refs` to the plan entries and `kb_ref` to the article.
 - Names and order of features the event already has in the app go through
   the app navigation tool when the connection offers it; its preview says
@@ -38,6 +40,8 @@ approval as the section "Rules every role keeps" in SKILL.md says.
   creates the features empty, not yet Published in the attendee app but
   already shown in the microsite menu; say so in `note`. One handoff
   per event: when the microsite plan of the same story already hands these
-  over, do not repeat it. The agenda itself goes from Compose through
-  Content Manager using the server program contract, not from this plan, and `program-v1` writes no
-  session engagement.
+  over, do not repeat it. The sessions themselves are not in this plan:
+  the agenda's blocks may go into the same creation preview as
+  `program_blocks` (the section "Rules every role keeps" says how), and
+  later blocks through a program change; neither writes session
+  engagement.

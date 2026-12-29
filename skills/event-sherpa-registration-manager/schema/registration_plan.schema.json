@@ -200,11 +200,11 @@
             "string",
             "null"
           ],
-          "description": "output.output_id of the output this plan reads; null when it is not stored."
+          "description": "The plan_id from the storage receipt when the output this plan reads was read from plan storage, otherwise its output.output_id; null when it is not stored."
         },
         "revision": {
           "type": "integer",
-          "description": "output.revision of the output this plan reads; 1 for an output written before revisions."
+          "description": "The revision from the storage receipt when the output was read from plan storage, otherwise its output.revision; 1 for an output written before revisions."
         },
         "story_id": {
           "type": "string"
@@ -359,7 +359,7 @@
                 "string",
                 "null"
               ],
-              "description": "Local YYYY-MM-DD HH:mm:ss in Europe/Prague, or null for no deadline; only with status confirmed. Any confirmed deadline opens registration at once."
+              "description": "Local YYYY-MM-DD HH:mm:ss in Europe/Prague, or null for no deadline; only with status confirmed. A new event is closed only by its initial 2000-01-01 00:00:00; a future deadline or null may open registration at once, a past one has already passed."
             },
             "source": {
               "type": [
@@ -699,9 +699,10 @@
                   "text",
                   "singleSelect",
                   "multiSelect",
+                  "infoText",
                   null
                 ],
-                "description": "null when the type is not confirmed; the admin cannot change a type after the write."
+                "description": "null when the type is not confirmed; the admin cannot change a type after the write. infoText is an optional information block with no answers, options, Other or limits; it records no consent."
               },
               "label_ref": {
                 "type": "string"

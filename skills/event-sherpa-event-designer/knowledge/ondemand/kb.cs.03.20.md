@@ -13,7 +13,7 @@ version: 9
 
 ## Jak začít
 
-- Zvažte, jestli je import ta správná cesta. Vyplatí se od zhruba deseti sessions výš. Potřebujete-li jen pár sessions, které se od sebe liší v detailech, je rychlejší založit jednu a zbytek **zkopírovat** — viz [Správa sessions](21_sprava-sessions.md).
+- Zvažte, jestli je import ta správná cesta. Vyplatí se od zhruba deseti sessions výš. Potřebujete-li jen pár sessions, které se od sebe liší v detailech, je rychlejší založit jednu a zbytek **zkopírovat** — viz Správa sessions.
 - Rozhodněte, do **které instance Programu** importujete. Pokud má událost víc Programů (například *Hlavní program* a *Workshopy*), záložka **Import** je samostatná pro každý z nich.
 - Připravte si data v Excelu. Můžete stáhnout **šablonu** přímo z administrace, nebo použít **vlastní soubor** — sloupce ručně namapujete v druhém kroku průvodce.
 - **Typ je u session vždy povinný.** V souboru ho mít nemusíte — pokud sloupec Typ nevyplníte, v kroku *Vazby* přiřadíte typ všem importovaným sessions najednou. Mějte proto v Programu připravené **typy sessions** (a podle potřeby **bloky**, **místa** a **štítky**, na které se budete v souboru odkazovat).
@@ -75,12 +75,12 @@ V horní části obrazovky je krokový indikátor: **Nahrát → Mapování → 
 
 Průvodce porovnává řádky souboru s **už existujícími sessions** v daném Programu (a zároveň hlídá opakování v rámci souboru). Co vyhodnotí jako duplicitu, **nezaimportuje** — řádek se započítá do **Duplicit** a přeskočí se. Z opakujících se řádků se zaimportuje **první výskyt**.
 
-Z toho plyne, že import **nepřepisuje existující sessions**. Pokud potřebujete hromadně změnit sessions, které už v Programu jsou, import na to není — použijte [hromadné akce v záložce Sessions](21_sprava-sessions.md).
+Z toho plyne, že import **nepřepisuje existující sessions**. Pokud potřebujete hromadně změnit sessions, které už v Programu jsou, import na to není — použijte hromadné akce v záložce Sessions.
 
 ### Co import neumí
 
 - **Zakládat řečníky a moderátory.** Tento průvodce vytváří jen sessions. Řečníky importujte zvlášť (*Hromadný import řečníků*) a navažte je v kroku *Vazby* nebo později z panelu session či řečníka.
-- **Přepisovat existující sessions.** Duplicitní řádky se přeskakují. Na hromadnou úpravu existujících sessions slouží [hromadné akce v záložce Sessions](21_sprava-sessions.md).
+- **Přepisovat existující sessions.** Duplicitní řádky se přeskakují. Na hromadnou úpravu existujících sessions slouží hromadné akce v záložce Sessions.
 - **Nastavit stav session.** Šablona ani import nemají sloupec pro stav — stav (Publikováno / Skryto) nelze importem nastavit. Po importu ho zkontrolujte v seznamu sessions (viz pozor níže).
 
 ## Na co si dát pozor
@@ -99,7 +99,7 @@ V *Náhledu* se u řádků zobrazuje stav (například *published* / *hidden*), 
 
 ### Opakovaný import stejného souboru nevytvoří nic — všechny řádky spadnou do Duplicit
 
-Protože se importované řádky porovnávají s už existujícími sessions, druhý import téhož souboru skončí tak, že jsou všechny řádky vyhodnoceny jako duplicitní a přeskočeny (v *Náhledu* uvidíte *Validní 0*, *Duplicity = počet řádků*). Před kliknutím na **Importovat** proto vždy zkontrolujte počet **Duplicit**: vyšší číslo, než čekáte, znamená, že část těch sessions už v Programu je. Import je znovu nevytvoří ani nepřepíše — pokud jste chtěli existující sessions upravit, použijte [hromadné akce v záložce Sessions](21_sprava-sessions.md).
+Protože se importované řádky porovnávají s už existujícími sessions, druhý import téhož souboru skončí tak, že jsou všechny řádky vyhodnoceny jako duplicitní a přeskočeny (v *Náhledu* uvidíte *Validní 0*, *Duplicity = počet řádků*). Před kliknutím na **Importovat** proto vždy zkontrolujte počet **Duplicit**: vyšší číslo, než čekáte, znamená, že část těch sessions už v Programu je. Import je znovu nevytvoří ani nepřepíše — pokud jste chtěli existující sessions upravit, použijte hromadné akce v záložce Sessions.
 
 ### Řečníci a moderátoři se v kroku Mapování nepřiřazují
 

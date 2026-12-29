@@ -111,7 +111,7 @@ V administraci formuláře můžete upravit:
 
 - **Náhled formuláře** otevře formulář přesně tak, jak ho uvidí účastník.
 - **Struktura otázek** zobrazí přehled, jak jsou podmíněné otázky navázané.
-- **Exporty** — odpovědi z formuláře lze stáhnout v Excelu nebo CSV. V administraci je možnost ukládat různá filtrovaná zobrazení pro týmy. Na stejné záložce stáhnete i export **GDPR souhlasy nad rámec** — seznam všech účastníků události s přehledem, kdo který souhlas nad rámec udělil a kdo ne. Stejný export nabízí i sekce **Statistiky**; kdy který export použít, popisuje článek [Práce s objednávkami a exporty](../06_reporting-a-po-akci/03_prace-s-objednavkami-a-exporty.md).
+- **Exporty** — odpovědi z formuláře lze stáhnout v Excelu nebo CSV. V administraci je možnost ukládat různá filtrovaná zobrazení pro týmy. Na stejné záložce stáhnete i export **GDPR souhlasy nad rámec** — seznam všech účastníků události s přehledem, kdo který souhlas nad rámec udělil a kdo ne. Stejný export nabízí i sekce **Statistiky**; kdy který export použít, popisuje článek Práce s objednávkami a exporty.
 
 ### Vícejazyčnost
 

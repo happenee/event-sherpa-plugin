@@ -39,7 +39,7 @@ Vyplněná **Země** se účastníkovi zobrazí na **detailu řečníka** na mic
 
 ### Co řídí podobu výpisu na microsite
 
-Nastavení u řečníka rozhoduje o **jeho profilu** — jak vypadá karta a kde je vidět. **Kolik řečníků se vypíše na hlavní stránce microsite** ale řídí něco jiného: v **Microsite události → Obsah** má záložka *Řečníci* tlačítko **Zobrazení** a v něm volbu mezi náhledem prvních řádků s proklikem na podstránku a výpisem všech. Detail v článku [Jak funguje microsite události](01_jak-funguje-microsite-udalosti.md).
+Nastavení u řečníka rozhoduje o **jeho profilu** — jak vypadá karta a kde je vidět. **Kolik řečníků se vypíše na hlavní stránce microsite** ale řídí něco jiného: v **Microsite události → Obsah** má záložka *Řečníci* tlačítko **Zobrazení** a v něm volbu mezi náhledem prvních řádků s proklikem na podstránku a výpisem všech. Detail v článku Jak funguje microsite události.
 
 ### Úrovně zobrazení
 
@@ -117,14 +117,14 @@ Rozdíl je vizuální — na detailu session jsou řečníci uvedeni pod nadpise
 Obě evidence stojí vedle sebe a nepropojují se. V praxi to znamená tři věci:
 
 - **Účastník, který už je zaregistrovaný a má vystoupit v programu** — vytvořte mu profil v *Obsah → Řečníci* (nebo ho naimportujte) a přiřaďte ho k jeho sessions. Profil vzniká **vedle** jeho registrace, ne místo ní — na účastnickém záznamu se nic nemění, takže není co opakovat ani přenastavovat.
-- **Řečník, který zatím existuje jen jako profil** — do události ho profil nepřidá. Nepřijde mu pozvánka, QR vstupenku nedostane a v seznamu účastníků není. Pokud má mít i přístup do účastnické aplikace nebo se odbavit na místě, přiřaďte jeho kontakt k události a nechte ho dokončit registraci; samotné přiřazení registrace není. Postup je v článku [Ruční přidání účastníka do události](../02_nastaveni-eventu-a-registrace/15_rucni-pridani-ucastnika-do-udalosti.md).
+- **Řečník, který zatím existuje jen jako profil** — do události ho profil nepřidá. Nepřijde mu pozvánka, QR vstupenku nedostane a v seznamu účastníků není. Pokud má mít i přístup do účastnické aplikace nebo se odbavit na místě, přiřaďte jeho kontakt k události a nechte ho dokončit registraci; samotné přiřazení registrace není. Postup je v článku Ruční přidání účastníka do události.
 - **Údaje se mezi evidencemi nezrcadlí.** Změna firmy nebo pracovní pozice u kontaktu se do profilu řečníka nepropíše a naopak; smazání profilu řečníka registraci nezruší.
 
 ### Kde jsou role a kde skupiny
 
 Role **Řečník** a **Moderátor** patří k přiřazení profilu k session. Neurčují, co člověk uvidí, ani jestli je zaregistrovaný — přepínač, kterým byste ze zaregistrovaného účastníka udělali řečníka, v administraci není.
 
-Když potřebujete řečníky rozlišit i na straně účastníků — poslat jim jinou pozvánku, zpřístupnit jim obsah navíc, filtrovat je ve statistikách — použijte **skupinu kontaktů** (typicky *Řečníci*). Skupina řídí viditelnost obsahových a engagement funkcí a cílení e-mailových kampaní — profily v modulu Řečníci ale nezakládá ani nemění. Detail v článku [Práce se skupinami a viditelností](../02_nastaveni-eventu-a-registrace/07_prace-se-skupinami-a-viditelnosti.md).
+Když potřebujete řečníky rozlišit i na straně účastníků — poslat jim jinou pozvánku, zpřístupnit jim obsah navíc, filtrovat je ve statistikách — použijte **skupinu kontaktů** (typicky *Řečníci*). Skupina řídí viditelnost obsahových a engagement funkcí a cílení e-mailových kampaní — profily v modulu Řečníci ale nezakládá ani nemění. Detail v článku Práce se skupinami a viditelností.
 
 ### Hromadné akce
 
@@ -146,7 +146,7 @@ Firma se typicky nepřekládá (název firmy je konzistentní), ale textové pol
 
 ### Import
 
-Řečníky lze naimportovat hromadně dvěma způsoby: **ze souboru** (XLS, XLSX nebo CSV — jméno, příjmení, firma, země, pracovní pozice, bio, úroveň zobrazení, stav) nebo **z jiné události**, kde vyberete konkrétní řečníky z existujícího modulu Speakers. Profilové fotografie se **ze souboru nenahrávají** — doplňte je ručně po importu; při importu z jiné události se naopak kopírují. Podrobný popis průvodce, šablony a kódů pro Úroveň zobrazení a Stav najdete v článku [Hromadný import řečníků](19_hromadny-import-recniku.md).
+Řečníky lze naimportovat hromadně dvěma způsoby: **ze souboru** (XLS, XLSX nebo CSV — jméno, příjmení, firma, země, pracovní pozice, bio, úroveň zobrazení, stav) nebo **z jiné události**, kde vyberete konkrétní řečníky z existujícího modulu Speakers. Profilové fotografie se **ze souboru nenahrávají** — doplňte je ručně po importu; při importu z jiné události se naopak kopírují. Podrobný popis průvodce, šablony a kódů pro Úroveň zobrazení a Stav najdete v článku Hromadný import řečníků.
 
 ## Na co si dát pozor
 

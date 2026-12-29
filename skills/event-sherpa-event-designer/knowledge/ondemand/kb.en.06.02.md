@@ -43,7 +43,7 @@ For invited contacts you track four values:
 - **Responded** — they clicked a button or opened the microsite
 - **Registered** — they completed the form (the status now flips to *Attending*)
 
-These values are also **filters for an E-mail campaign** — for example, *"send a second wave to everyone who has not responded yet"*. See [Targeting communication by groups and statuses](../04_communication-and-invitations/05_targeting-communication-by-groups-and-statuses.md).
+These values are also **filters for an E-mail campaign** — for example, *"send a second wave to everyone who has not responded yet"*. See Targeting communication by groups and statuses.
 
 ### Activity in the attendee app
 
@@ -72,7 +72,7 @@ These actions are logged and reflected in the statistics immediately.
 
 ### Sharing with management
 
-Attendee statistics are visible only from the admin. A particular view — *Attending* including companions, or *Checked-in* — cannot be shared through a link, just as the event statistics cannot. Anyone who needs the numbers and does not go into the admin gets them as an export from **Statistics → Exports**, or as a summary you prepare for them. See [Interpreting event statistics](01_interpreting-event-statistics.md).
+Attendee statistics are visible only from the admin. A particular view — *Attending* including companions, or *Checked-in* — cannot be shared through a link, just as the event statistics cannot. Anyone who needs the numbers and does not go into the admin gets them as an export from **Statistics → Exports**, or as a summary you prepare for them. See Interpreting event statistics.
 
 ## Common pitfalls
 

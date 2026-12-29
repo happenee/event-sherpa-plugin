@@ -59,7 +59,7 @@ A public microsite can explain the value and attract registrations. Direct acces
 
 ### Connect the stream with interaction
 
-Use the Online module for the stream and relevant interactive tabs. Prepare the video source according to the provider's instructions and [Using the Online module](../03_content-and-attendee-experience/18_using-the-online-module.md). An ordinary video URL is not necessarily a usable embed.
+Use the Online module for the stream and relevant interactive tabs. Prepare the video source according to the provider's instructions and Using the Online module. An ordinary video URL is not necessarily a usable embed.
 
 - **Audience questions:** explain when you will address them and name the person monitoring them.
 - **Polls:** use them when the answer will shape the presentation or engage the audience with a specific topic.
@@ -121,7 +121,7 @@ Name a moderator and allocate time for answers. If something cannot be addressed
 Verify rights, availability, and audience. The organizer must know who supplies the recording and who makes it accessible.
 
 ## Related articles
-- [Recommended setup for a hybrid event](06_recommended-setup-for-a-hybrid-event.md)
-- [Using the Online module](../03_content-and-attendee-experience/18_using-the-online-module.md)
-- [Microsite vs attendee app: how to think about the attendee flow](../01_getting-started/05_microsite-vs-attendee-app-how-to-think-about-the-attendee-flow.md)
-- [Reporting and content management in the Online module](../06_reporting-and-after/05_reporting-and-content-management-in-the-online-module.md)
+- Recommended setup for a hybrid event
+- Using the Online module
+- Microsite vs attendee app: how to think about the attendee flow
+- Reporting and content management in the Online module

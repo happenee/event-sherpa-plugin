@@ -27,7 +27,7 @@ Termíny posuňte podle typu události: u interního firemního setkání stač�
 
 ### Save the date
 
-První vlna má jediný úkol — zablokovat lidem termín v kalendáři. Program ani registrace ještě nemusí být hotové. V Happenee se posílá jako varianta zvacího e-mailu se **skrytým registračním tlačítkem** a s přiloženým ICS souborem, aby si účastník rovnou uložil termín do kalendáře. Detailní postup je v článku [Zvací e-mail jako save the date](09_zvaci-e-mail-jako-save-the-date.md).
+První vlna má jediný úkol — zablokovat lidem termín v kalendáři. Program ani registrace ještě nemusí být hotové. V Happenee se posílá jako varianta zvacího e-mailu se **skrytým registračním tlačítkem** a s přiloženým ICS souborem, aby si účastník rovnou uložil termín do kalendáře. Detailní postup je v článku Zvací e-mail jako save the date.
 
 ### Plná pozvánka
 
@@ -36,7 +36,7 @@ Druhá vlna už zve k registraci. Tady se rozhoduje, jestli použijete zvací e-
 - **Zvací e-mail** stačí, když posíláte jednu zprávu všem přiřazeným kontaktům a nepotřebujete cílit.
 - **Kampaň** zvolte, když chcete oslovit různé skupiny jiným textem (jinak zvete vedení, jinak řadové zaměstnance) nebo rozesílku naplánovat na konkrétní čas.
 
-Rozdíl v možnostech obou nástrojů je popsaný v článku [Kdy použít zvací e-mail a kdy e-mailovou kampaň](04_kdy-pouzit-zvaci-e-mail-a-kdy-kampan.md).
+Rozdíl v možnostech obou nástrojů je popsaný v článku Kdy použít zvací e-mail a kdy e-mailovou kampaň.
 
 ### Připomínky nezaregistrovaným
 
@@ -52,7 +52,7 @@ Detailní logistika nepatří do pozvánky — v momentě zvaní ji stejně vět
 
 ### Čím se liší od komunikace v den události
 
-Tenhle článek končí den před událostí. Ranní e-mail s QR vstupenkou, oznámení v aplikaci během dne a poslední kampaň pro nezaregistrované jsou samostatná sekvence — viz [Komunikační flow v den události](10_komunikacni-flow-v-den-akce.md).
+Tenhle článek končí den před událostí. Ranní e-mail s QR vstupenkou, oznámení v aplikaci během dne a poslední kampaň pro nezaregistrované jsou samostatná sekvence — viz Komunikační flow v den události.
 
 ### Příprava textů dopředu
 

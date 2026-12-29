@@ -39,7 +39,7 @@ When **Country** is filled in, the attendee sees it on the **speaker detail** on
 
 ### What governs the listing on the microsite
 
-A speaker's own settings decide **their profile** — what the card looks like and where it appears. **How many speakers are listed on the microsite home page** is governed elsewhere: under **Event microsite → Content**, the *Speakers* tab has a **Display** button offering a choice between a preview of the first rows with a link to a subpage, and the full list. See [How the event microsite works](01_how-the-event-microsite-works.md) for details.
+A speaker's own settings decide **their profile** — what the card looks like and where it appears. **How many speakers are listed on the microsite home page** is governed elsewhere: under **Event microsite → Content**, the *Speakers* tab has a **Display** button offering a choice between a preview of the first rows with a link to a subpage, and the full list. See How the event microsite works for details.
 
 ### Display levels
 
@@ -117,14 +117,14 @@ A speaker is not an attendee role. A speaker profile is a **content record** —
 The two records sit side by side and are not linked. In practice that means three things:
 
 - **An attendee who is already registered and is going to appear in the Agenda** — create their profile in *Content → Speakers* (or import it) and assign them to their sessions. The profile is created **alongside** their registration, not instead of it — nothing changes on their attendee record, so there is nothing to redo or reset.
-- **A speaker who exists only as a profile** — the profile does not add them to the event. No invitation reaches them, they get no QR ticket, and they are not on the attendee list. If they also need access to the attendee app or need to be checked in on site, assign their contact to the event and have them complete the registration; assignment on its own is not a registration. The procedure is in [Adding an attendee manually](../02_event-setup-and-registration/15_adding-an-attendee-manually.md).
+- **A speaker who exists only as a profile** — the profile does not add them to the event. No invitation reaches them, they get no QR ticket, and they are not on the attendee list. If they also need access to the attendee app or need to be checked in on site, assign their contact to the event and have them complete the registration; assignment on its own is not a registration. The procedure is in Adding an attendee manually.
 - **Details are not mirrored between the two.** Changing the company or job title on the contact does not carry over to the speaker profile, or the other way round; deleting a speaker profile does not cancel a registration.
 
 ### Where roles live, and where groups live
 
 The **Speaker** and **Moderator** roles belong to the profile's session assignment. They do not control what a person sees or whether they are registered — there is no switch in the administration that turns a registered attendee into a speaker.
 
-When you need to tell speakers apart on the attendee side — send them a different invitation, give them extra content, filter them in the statistics — use a **contact group** (typically *Speakers*). The group drives the visibility of content and engagement features and the targeting of e-mail campaigns — it does not create or change profiles in the Speakers module. See [Working with groups and visibility](../02_event-setup-and-registration/07_working-with-groups-and-visibility.md) for details.
+When you need to tell speakers apart on the attendee side — send them a different invitation, give them extra content, filter them in the statistics — use a **contact group** (typically *Speakers*). The group drives the visibility of content and engagement features and the targeting of e-mail campaigns — it does not create or change profiles in the Speakers module. See Working with groups and visibility for details.
 
 ### Bulk actions
 
@@ -146,7 +146,7 @@ The company is usually not translated (the company name is consistent), but the 
 
 ### Import
 
-You can bulk-import speakers two ways: **from a file** (XLS, XLSX, or CSV — first name, last name, company, country, job title, bio, display level, status) or **from another event**, where you pick specific speakers out of an existing Speakers module. Profile photos are **not uploaded from a file** — add them by hand after the import; an import from another event copies them. For a full walkthrough of the wizard, the template, and the numeric codes for Display level and Status, see [Bulk import of speakers](19_bulk-import-of-speakers.md).
+You can bulk-import speakers two ways: **from a file** (XLS, XLSX, or CSV — first name, last name, company, country, job title, bio, display level, status) or **from another event**, where you pick specific speakers out of an existing Speakers module. Profile photos are **not uploaded from a file** — add them by hand after the import; an import from another event copies them. For a full walkthrough of the wizard, the template, and the numeric codes for Display level and Status, see Bulk import of speakers.
 
 ## Common pitfalls
 

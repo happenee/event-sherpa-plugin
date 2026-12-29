@@ -18,7 +18,7 @@ Rozhodněte, **na co data potřebujete**:
 - **Účetnictví a fakturace** — Objednávky, Objednávky po vstupenkách, Export PDF faktur, Statistiky vstupenek. Pracujete nejspíš s někým, kdo je zvyklý na Excel.
 - **Partneři a pozvánky zdarma** — Export registračních odkazů: kolikrát byl který odkaz použit a které hromadné odkazy už mají vyčerpaný limit.
 - **Hotel, catering, organizační tým** — Seznam účastníků (filtr podle skupin, ubytování). Obvykle jeden export stačí.
-- **Jeden přehled s vybranými údaji z více zdrojů** — **Reporty účastníků** v části **Exporty** na stránce **Statistiky a reporting**: sloupce ze skupin, formuláře, programu, engagementu i vstupenek v jednom XLSX, každý účastník na jednom řádku. Postup v článku [Sestavení reportu účastníků](06_sestaveni-reportu-ucastniku.md).
+- **Jeden přehled s vybranými údaji z více zdrojů** — **Reporty účastníků** v části **Exporty** na stránce **Statistiky a reporting**: sloupce ze skupin, formuláře, programu, engagementu i vstupenek v jednom XLSX, každý účastník na jednom řádku. Postup v článku Sestavení reportu účastníků.
 - **GDPR audit / dotaz na konkrétní osobu** — export *GDPR souhlasy nad rámec*.
 - **Vyhodnocení check-inu** — export skenování.
 - **Odpovědi z formuláře pro analýzu** — export registračního formuláře (Excel nebo CSV pro zpracování skriptem).
@@ -35,13 +35,13 @@ Jeden soubor se všemi kontakty přiřazenými k události. Obsahuje kontaktní 
 - Sestavení jmenovek, pokud nepoužíváte tisk přímo z Happenee
 - Rychlé zkontrolování, kdo není v jaké skupině
 
-Pro přípravu dat pro hotel má Happenee omezený export — viz [Příprava dat pro ubytovatele](../05_den-akce-a-provoz/03_priprava-dat-pro-ubytovatele.md).
+Pro přípravu dat pro hotel má Happenee omezený export — viz Příprava dat pro ubytovatele.
 
 ### 2. GDPR souhlasy nad rámec
 
 Samostatný export jen pro souhlasy, které organizátor přidal navíc k základnímu GDPR (marketingový souhlas, souhlas s fotografováním, souhlas s předáním dat partnerovi apod.). Obsahuje **všechny účastníky události** — i ty, kteří žádný souhlas nad rámec neudělili. Z jednoho souboru tak doložíte udělení souhlasu i to, že ho konkrétní osoba neudělila.
 
-Export stáhnete v sekci **Registrační formulář** na záložce **Exporty** (spolu s odpověďmi z formuláře — viz [Nastavení registračního formuláře](../02_nastaveni-eventu-a-registrace/05_nastaveni-registracniho-formulare.md)) nebo v sekci **Statistiky**.
+Export stáhnete v sekci **Registrační formulář** na záložce **Exporty** (spolu s odpověďmi z formuláře — viz Nastavení registračního formuláře) nebo v sekci **Statistiky**.
 
 **Typické použití:**
 - Audit — dokázat, kdo a kdy co odsouhlasil (a kdo ne)
@@ -56,7 +56,7 @@ Jedna řádka za každé skenování QR kódu v servisní aplikaci nebo Prezenci
 - Kontrola, zda někdo prošel několikrát (duplicitní skeny)
 - Vazba check-inu na konkrétní události skenování (*Příchod*, *Kontrola jednorázově* pro voucher atd.)
 
-Pro pochopení typů míst viz [Jak funguje check-in a skenování QR kódů](../05_den-akce-a-provoz/01_jak-funguje-check-in-a-skenovani-qr-kodu.md).
+Pro pochopení typů míst viz Jak funguje check-in a skenování QR kódů.
 
 ### 4. Objednávky (Excel)
 
@@ -66,7 +66,7 @@ Kompletní seznam všech objednávek pro placenou událost — kdo, kolik, čím
 - Podklad pro účetní (alternativa k jednotlivým fakturám)
 - Kontrola, které objednávky čekají na úhradu
 
-Detail objednávky (jedna objednávka) je popsaný v článku [Správa objednávek a faktur](../02_nastaveni-eventu-a-registrace/11_sprava-objednavek-a-faktur.md). Export je hromadný pohled.
+Detail objednávky (jedna objednávka) je popsaný v článku Správa objednávek a faktur. Export je hromadný pohled.
 
 ### 5. Objednávky po vstupenkách (Excel)
 
@@ -92,7 +92,7 @@ Agregovaná čísla — prodané, zaplacené, nezaplacené, zdarma, stornované,
 - Finanční reporting události (kolik se vybralo, kolik čeká)
 - Vyhodnocení prodejních vln (kdy se co prodalo)
 
-Detailní vysvětlení statistik vstupenek je v [Nastavení placených vstupenek](../02_nastaveni-eventu-a-registrace/10_nastaveni-placenych-vstupenek.md).
+Detailní vysvětlení statistik vstupenek je v Nastavení placených vstupenek.
 
 ### 8. Export registračních odkazů
 
@@ -103,7 +103,7 @@ Přehled všech individuálních a hromadných registračních odkazů události
 - Kontrola, kterým hromadným odkazům došel limit a je potřeba ho navýšit
 - Rozeslání odkazů vlastní cestou, bez kopírování adres z administrace po jedné
 
-Export ukazuje jen počty. Kdo konkrétně se přes hromadný odkaz zaregistroval, v něm není, a chybí v něm i skupina, do které odkaz registrované zařazuje. Jak se odkazy zakládají, popisuje [Nastavení placených vstupenek](../02_nastaveni-eventu-a-registrace/10_nastaveni-placenych-vstupenek.md).
+Export ukazuje jen počty. Kdo konkrétně se přes hromadný odkaz zaregistroval, v něm není, a chybí v něm i skupina, do které odkaz registrované zařazuje. Jak se odkazy zakládají, popisuje Nastavení placených vstupenek.
 
 ### 9. Odpovědi registračního formuláře (Excel / CSV)
 
@@ -133,8 +133,8 @@ Jen **kdo si aplikaci stáhl a přihlásil se** k této konkrétní události. M
 
 ### Co v exportech NENÍ
 
-- **Automatický export do hotelu** — chybí. Musíte si data ručně poskládat ze *Všech účastníků* a odpovědí formuláře. Detail v [Příprava dat pro ubytovatele](../05_den-akce-a-provoz/03_priprava-dat-pro-ubytovatele.md).
-- **Reporting rozesílky e-mailové kampaně** — je v **detailu kampaně** (ne v centrálním exportu). Viz [Vytvoření a odeslání e-mailové kampaně](../04_komunikace-a-pozvanky/03_vytvoreni-a-odeslani-e-mailove-kampane.md).
+- **Automatický export do hotelu** — chybí. Musíte si data ručně poskládat ze *Všech účastníků* a odpovědí formuláře. Detail v Příprava dat pro ubytovatele.
+- **Reporting rozesílky e-mailové kampaně** — je v **detailu kampaně** (ne v centrálním exportu). Viz Vytvoření a odeslání e-mailové kampaně.
 - **Interpretační vrstva** — Happenee exporty jsou syrová data. Kdy je registrační křivka *zdravá*, kdy *se neděje dost* — to si organizátor vyhodnotí sám nebo s pomocí customer success.
 
 ## Na co si dát pozor

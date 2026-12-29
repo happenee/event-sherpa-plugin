@@ -82,11 +82,11 @@ The data is pulled from the **contact details in Contacts and groups**. If an at
 
 ### When to print a QR code on the badge
 
-**Only when you plan to turn on the Attendees engagement feature in the attendee app** (Networking with QR scanning). Attendees scan each other's QR codes from the badges to save the contact. If you do not use that feature, a QR on the badge has no purpose. A QR **can only be printed on the large badge (80 × 50 mm) with normal font size**. For the mechanics, see [How Networking works](../03_content-and-attendee-experience/16_how-networking-works.md).
+**Only when you plan to turn on the Attendees engagement feature in the attendee app** (Networking with QR scanning). Attendees scan each other's QR codes from the badges to save the contact. If you do not use that feature, a QR on the badge has no purpose. A QR **can only be printed on the large badge (80 × 50 mm) with normal font size**. For the mechanics, see How Networking works.
 
 ### Printing without a scan — quickly adding an attendee
 
-When a walk-in arrives, register them right in the Service app with **Add attendee** (on the **Attendees** list) and then print their badge with **Print badge**. The same is possible in the web **Check-in** tool. Details in [How check-in and QR-code scanning work](01_how-check-in-and-qr-code-scanning-work.md).
+When a walk-in arrives, register them right in the Service app with **Add attendee** (on the **Attendees** list) and then print their badge with **Print badge**. The same is possible in the web **Check-in** tool. Details in How check-in and QR-code scanning work.
 
 ## Common pitfalls
 

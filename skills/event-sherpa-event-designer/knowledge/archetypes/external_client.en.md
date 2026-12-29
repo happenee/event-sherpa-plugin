@@ -115,15 +115,15 @@ Show each other beforehand which data you need and who will receive it. A scanne
 
 ## Related articles
 
-- [Must-have, optional, and advanced features and modules by event type](../01_getting-started/06_must-have-optional-and-advanced-features-and-modules-by-event-type.md)
-- [Minimum recommended setup for small, medium, and larger events](../01_getting-started/07_minimum-recommended-setup-for-small-medium-and-larger-events.md)
-- [Recommended order for setting up an event step by step](../01_getting-started/08_recommended-order-for-setting-up-an-event-step-by-step.md)
-- [Building the event Agenda — architecture](../03_content-and-attendee-experience/06_building-the-event-agenda-architecture.md)
-- [How the attendee app and its home screen work](../03_content-and-attendee-experience/14_how-the-attendee-app-and-its-home-screen-work.md)
-- [How the Invitation e-mail works](../04_communication-and-invitations/01_how-the-invitation-e-mail-works.md)
-- [How Networking works](../03_content-and-attendee-experience/16_how-networking-works.md)
-- [How check-in and QR-code scanning work](../05_event-day-and-on-site/01_how-check-in-and-qr-code-scanning-work.md)
-- [Printing badges](../05_event-day-and-on-site/02_printing-badges.md)
-- [Recommended setup for an internal corporate event](01_recommended-setup-for-an-internal-corporate-event.md)
-- [Recommended setup for a conference](03_recommended-setup-for-a-conference.md)
-- [Planning an event and where Happenee helps](10_planning-an-event-and-where-happenee-helps.md)
+- Must-have, optional, and advanced features and modules by event type
+- Minimum recommended setup for small, medium, and larger events
+- Recommended order for setting up an event step by step
+- Building the event Agenda — architecture
+- How the attendee app and its home screen work
+- How the Invitation e-mail works
+- How Networking works
+- How check-in and QR-code scanning work
+- Printing badges
+- Recommended setup for an internal corporate event
+- Recommended setup for a conference
+- Planning an event and where Happenee helps

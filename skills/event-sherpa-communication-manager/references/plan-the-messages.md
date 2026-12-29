@@ -61,9 +61,14 @@ message has one purpose and one call to action.
   an `open_items` entry of kind `timing`. A working offset you choose is a
   `proposal` and goes into `decisions` as an assumption.
 - **Call to action and link.** Choose the action the message asks for and,
-  when it leads to registration, the link (04.06): a personal link keeps the
-  invited person's identity, a public link can be shared on, free entry exists
-  only for paid events. Do not write a URL; the button carries the link.
+  when it leads to registration, the link (04.06): without Paid tickets a
+  personal link keeps the invited person's identity; with Paid tickets it
+  only personalizes the microsite and the buyer may give another e-mail, so
+  it does not close registration. A public link can be shared on, free entry
+  exists only for paid events. When the organizer needs registration closed
+  to the invited people, check the event's real registration setting (only
+  assigned contacts) instead of promising it through the link. Do not write
+  a URL; the button carries the link.
 - **Attachments.** ICS for a save the date and the confirmation, the PDF
   ticket for the confirmation and the event day e-mail, only as the article
   describes.

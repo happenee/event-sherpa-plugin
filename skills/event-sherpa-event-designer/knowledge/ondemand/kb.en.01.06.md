@@ -116,16 +116,16 @@ Check login, destination links, entitlements, bookings, and communication with t
 
 ## Related articles
 
-- [Microsite vs attendee app: how to think about the attendee flow](05_microsite-vs-attendee-app-how-to-think-about-the-attendee-flow.md)
-- [Minimum recommended setup for small, medium, and larger events](07_minimum-recommended-setup-for-small-medium-and-larger-events.md)
-- [Recommended order for setting up an event step by step](08_recommended-order-for-setting-up-an-event-step-by-step.md)
-- [What to set up first after creating an event](03_what-to-set-up-first-after-creating-an-event.md)
-- [Recommended setup for an internal corporate event](../07_event-sherpa/01_recommended-setup-for-an-internal-corporate-event.md)
-- [Recommended setup for an external client event](../07_event-sherpa/02_recommended-setup-for-an-external-client-event.md)
-- [Recommended setup for a conference](../07_event-sherpa/03_recommended-setup-for-a-conference.md)
-- [Recommended setup for an expo or trade show](../07_event-sherpa/04_recommended-setup-for-an-expo-or-trade-show.md)
-- [How Leaderboard works](../03_content-and-attendee-experience/17_how-leaderboard-works.md)
-- [Using the Online module](../03_content-and-attendee-experience/18_using-the-online-module.md)
-- [Recommended setup for an incentive trip or itinerary](../07_event-sherpa/05_recommended-setup-for-an-incentive-trip-or-itinerary.md)
-- [Recommended setup for a hybrid event](../07_event-sherpa/06_recommended-setup-for-a-hybrid-event.md)
-- [Planning an event and where Happenee helps](../07_event-sherpa/10_planning-an-event-and-where-happenee-helps.md)
+- Microsite vs attendee app: how to think about the attendee flow
+- Minimum recommended setup for small, medium, and larger events
+- Recommended order for setting up an event step by step
+- What to set up first after creating an event
+- Recommended setup for an internal corporate event
+- Recommended setup for an external client event
+- Recommended setup for a conference
+- Recommended setup for an expo or trade show
+- How Leaderboard works
+- Using the Online module
+- Recommended setup for an incentive trip or itinerary
+- Recommended setup for a hybrid event
+- Planning an event and where Happenee helps

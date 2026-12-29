@@ -114,14 +114,14 @@ Webové použití, rezervace aktivit a užitečný kontakt mají jiný význam n
 
 ## Související články
 
-- [Must-have, optional a advanced funkce a moduly podle typu události](../01_zaciname/06_must-have-optional-a-advanced-moduly-podle-typu-akce.md)
-- [Minimální doporučený setup pro malý, střední a větší event](../01_zaciname/07_minimalni-doporuceny-setup-pro-maly-stredni-a-vetsi-event.md)
-- [Doporučené pořadí setupu eventu krok za krokem](../01_zaciname/08_doporucene-poradi-setupu-eventu-krok-za-krokem.md)
-- [Co nastavit jako první po vytvoření eventu](../01_zaciname/03_co-nastavit-jako-prvni-po-vytvoreni-eventu.md)
-- [Sestavení programu události — architektura](../03_obsah-a-zkusenost-ucastnika/06_sestaveni-programu-udalosti-architektura.md)
-- [Jak funguje účastnická aplikace a její hlavní stránka](../03_obsah-a-zkusenost-ucastnika/14_jak-funguje-ucastnicka-aplikace-a-jeji-hlavni-stranka.md)
-- [Jak funguje zvací e-mail](../04_komunikace-a-pozvanky/01_jak-funguje-zvaci-e-mail.md)
-- [Jak funguje check-in a skenování QR kódů](../05_den-akce-a-provoz/01_jak-funguje-check-in-a-skenovani-qr-kodu.md)
-- [Doporučený setup pro externí klientský event](02_doporuceny-setup-pro-externi-klientsky-event.md)
-- [Doporučený setup pro incentive / itinerář](05_doporuceny-setup-pro-incentive-itinerar.md)
-- [Plánování události a kde pomůže Happenee](10_planovani-udalosti-a-kde-pomuze-happenee.md)
+- Must-have, optional a advanced funkce a moduly podle typu události
+- Minimální doporučený setup pro malý, střední a větší event
+- Doporučené pořadí setupu eventu krok za krokem
+- Co nastavit jako první po vytvoření eventu
+- Sestavení programu události — architektura
+- Jak funguje účastnická aplikace a její hlavní stránka
+- Jak funguje zvací e-mail
+- Jak funguje check-in a skenování QR kódů
+- Doporučený setup pro externí klientský event
+- Doporučený setup pro incentive / itinerář
+- Plánování události a kde pomůže Happenee

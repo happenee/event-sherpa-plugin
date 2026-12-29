@@ -34,8 +34,11 @@
 - Internal labels `LIVE`, `PROTOTYPE` and `VISION` never appear in any text.
 - Never claim the admin does something its write does not carry; name the
   manual step instead.
-- Opening registration is a consequence, not a detail: a plan that sets the
-  deadline says that the links work right after the write.
+- Opening registration is a consequence, not a detail: a plan that sets a
+  future deadline or none says that the links may work right after the
+  write, and what the preview returns about it. Only the initial
+  `2000-01-01 00:00:00` keeps a new event closed; a past deadline has
+  already passed.
 
 ## Voice
 

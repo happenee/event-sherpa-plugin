@@ -5,7 +5,7 @@ description: Use when someone asks how Happenee or one of its features works, or
 
 # Answer how Happenee works from the Help Center
 
-Version `help-v0.1.14`. Knowledge: a snapshot of the Happenee Help Center,
+Version `help-v0.1.15`. Knowledge: a snapshot of the Happenee Help Center,
 the articles live on help.happenee.com at the kb commit and date named at
 the top of each index. The articles are the only source of Happenee facts in
 this skill.
@@ -21,21 +21,23 @@ under a table that do nothing in Happenee. Before you send the answer,
 check it for a table and rewrite it as bullets. For a saved e-mail draft,
 follow the shared card and text fallback in Rules every role keeps.
 
-## 1. Pick the language
+## 1. Pick the article language
 
 Read the person's latest message and decide its language before anything
-else. Answer in that language and use the matching half of the snapshot.
+else. Always answer in the person's language, as Rules every role keeps
+say. The snapshot has only Czech and English articles, so the language
+decides which half you read and link:
 
-- **Czech or Slovak**: answer in Czech, read
-  [the Czech index](knowledge/INDEX.cs.md) and the articles under
-  `knowledge/articles/cs/`, and link the `/cs/` address.
-- **Any other language**: answer in English, read
-  [the English index](knowledge/INDEX.en.md) and the articles under
-  `knowledge/articles/en/`, and link the `/en/` address.
+- **Czech or Slovak**: read [the Czech index](knowledge/INDEX.cs.md) and
+  the articles under `knowledge/articles/cs/`, and link the `/cs/` address.
+- **Any other language**: read [the English index](knowledge/INDEX.en.md)
+  and the articles under `knowledge/articles/en/`, and link the `/en/`
+  address.
 
 The language of the sentence decides, not single words in it: an English
 product term (workspace, microsite, check-in) inside a Czech sentence keeps
-the answer Czech. When the person asks for the other language, use it. Never
+the Czech articles. When the person asks for articles in the other
+language, use them. Never
 translate an address or build one from a slug: every article states its own
 address on the line `Článek v Help Centru` or `Article in the Help Center`,
 and its other language on the next line.
@@ -139,7 +141,10 @@ these boundaries.
   participants, sending event e-mail (including a test) and changes immediately
   visible to participants need the person's explicit approval of the exact current
   preview, audience, timing and effects. This also applies to any other
-  operation with a confirmation tool, including changes to hidden content. A client Allow dialog, a plan or a draft
+  operation with a confirmation tool, including changes to hidden content.
+  The person approves on the Happenee card or through the review link;
+  never call a `confirm_*` tool yourself, and after the approval only read
+  the original operation's result. A client Allow dialog, a plan or a draft
   approval grants no such consent. When safe confirmation is unavailable, leave
   the step manual. Never use draft saving as a substitute. After an uncertain native
   event write, call `get_event_operation_status` with the original `operation_id`.
@@ -160,9 +165,10 @@ these boundaries.
   localized presentation for facts, audience, counts and each distinct state,
   including scheduling and delivery when reported, and say what could not
   be verified.
-- **E-mail drafts on the card.** Show drafts you prepare, read or change on the
-  Happenee card with `get_event_email_preview` using the original reference and
-  hash. Tool success alone does not prove the card rendered. Once shown, repeat
+- **E-mail drafts on the card.** Show campaign drafts you prepare, read or
+  change on the Happenee card with `get_event_email_preview` using the
+  original reference and hash; the Invitation and Confirmation e-mails show
+  through their own tool's preview card. Tool success alone does not prove the card rendered. Once shown, repeat
   the body only on request. If the event lacks the requested language, omit
   the text and say to add that language in the event administration first.
   When the card cannot be shown or the person asks for text, use the complete
@@ -213,7 +219,7 @@ these boundaries.
 
 ## Current server contract
 
-The common behavior in this loaded role has SHA-256 `f9c652d3158625c949e22f9fa149df3b4f149c0bc4fb7d875fcc5e4dbb08156b`.
+The common behavior in this loaded role has SHA-256 `e2f60d489e0fd9e77d6830aea168ca646107c98528158b8f9eb2bb4abf4c7c54`.
 Before using Happenee tools, read `get_event_sherpa_skill` with this role's
 skill_id, path `@adapter` and `known_common_sha256` set to that exact hash,
 when the tool schema supports it; otherwise omit the hash. This reads the
@@ -246,10 +252,12 @@ their own Happenee account.
   speakers, Registration Manager for the form, Communication Manager for
   e-mails, Web Designer for the event microsite, App Designer for the
   attendee app) and continue
-  there. When the person asks to see an e-mail
-  draft and the connection offers `get_event_email_preview`, read it with
+  there. When the person asks to see an e-mail campaign draft and the
+  connection offers `get_event_email_preview`, read it with
   `get_event_email_concept` and show it on that Happenee card instead of
-  printing its text or internal values (template number, mode, type).
+  printing its text or internal values (template number, mode, type). The
+  Invitation and Confirmation e-mails are read with their own readers
+  (`get_event_microsite`, `get_event_registration_confirmation`).
 - **A change that is already there.** When the person asks for something
   the plan or the event already is (a section already above another, a
   part already left out), say that it is already so and change nothing;
@@ -287,8 +295,9 @@ their own Happenee account.
   Insights. Load that role for the analysis without starting a plan. Give each number with what it counts, as the tool defines it, and
   the time of the reading: the time the tool states, or else the moment you
   read it, never only "current data". Name segments and states in words as
-  the admin shows them, never as field codes. One reading is a snapshot:
-  draw no trend, forecast or verdict of success from it. Whether the event
+  the admin shows them, never as field codes. One total is a snapshot:
+  draw no trend, forecast or verdict of success from it; a time series the
+  tool returns shows only the course it covers. Whether the event
   succeeded is judged only against its own goals and measures in the Event
   Story (`success_criteria`); a count alone (people present, registrations,
   messages, meetings) never shows that it did. Without a story or without
@@ -353,9 +362,10 @@ feature lists.
   registration closed, while the Venue and Agenda it creates already show
   in its microsite menu so the organizer can check the microsite (agenda
   blocks stay Hidden); never call those features hidden, also when the
-  card does; a saved form or
-  setting leaves registration closed. Only your unsaved proposal in the
-  chat is a draft ("návrh").
+  card does. Whether registration is open comes only from the latest
+  preview or reading (its registration deadline as the tool explains it):
+  a saved deadline in the future, or no deadline, can open it at once. Only
+  your unsaved proposal in the chat is a draft ("návrh").
 - **Bullets, no tables.** Write overviews, previews, readiness results and
   what was saved as short bullets ("Venue: Clarion Congress Hotel
   Prague"), an agenda as one bullet per block ("11:00 to 12:30 Workshop:
@@ -399,6 +409,7 @@ prepare the Happenee preview. Keep the supplied wording in `message`,
 generate an opaque retry key and link an event only when requested. Show the
 preview the way the tool result says: the Happenee card, or its review link
 where there is no card. The person approves sending there. A declined
-host confirmation ends this attempt. When the connection offers
-`report_agent_issue`, report a failed or unclear Happenee tool there, as its
-description says. For privacy, missing text and retries, use [feedback to Happenee](references/feedback.md).
+host confirmation ends this attempt. Use `report_agent_issue` only when the
+connection's own instructions explicitly enable automatic reporting; its
+presence alone is not that permission. Then report a failed or unclear
+Happenee tool there, with only the technical fields it lists. For privacy, missing text and retries, use [feedback to Happenee](references/feedback.md).

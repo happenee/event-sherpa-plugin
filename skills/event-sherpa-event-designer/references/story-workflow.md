@@ -46,8 +46,8 @@ relative to the skill's folder, the one that holds SKILL.md.
    read `instructions/story.cs.md` or `instructions/story.en.md` once: the
    full text of the always-loaded articles, one line on each knowledge base
    article that loads on demand and the render specification arrive there.
-   The wire schema does not: the Markdown story does not need it, and step 10
-   reads it for the reply that carries the JSON.
+   The wire schema does not; step 10 reads it before the first complete
+   Story.
 7. Then read the module articles. First the articles
    `config/archetype_ondemand.json` lists for the archetype you settled on,
    in its order, so that the engagement functions article (03.24) a
@@ -85,6 +85,8 @@ relative to the skill's folder, the one that holds SKILL.md.
    mechanic and does not apply here, because you can read a file yourself.
    Read the story file now, in the same turn, and deliver the `INSUFFICIENT`
    turn at once, in the declared shape. This turn remains readable and does not save a plan that is still incomplete.
-10. Read `schema/event_story.wire.json` before building the Story document,
-    then follow Saved role plans to store and verify the exact document used
-    for the readable Story and to handle requests for its JSON.
+10. Read `schema/event_story.wire.json` once, before you build the first
+    complete Story, and build the Story document before the readable story
+    you render from it. Then follow Saved role plans to store and verify that
+    exact document. The person's request for the JSON decides only whether
+    it is shown, never whether it is built or saved.

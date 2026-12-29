@@ -143,7 +143,7 @@ The exhibitor name is typically not translated.
 
 ### Importing exhibitors from Excel
 
-You can create exhibitors in bulk from Excel through the **Import** tab — a five-step wizard (upload, column mapping, assigning categories and locations, preview, results). Only the **Name** is required; category and location values from the file are assigned to existing ones or created as new. Logos, representatives, and tags are not set by the import — logos are fastest to add afterward with the **Find logos** bulk action. The full walkthrough, template, and limitations are in [Bulk import of exhibitors](23_bulk-import-of-exhibitors.md).
+You can create exhibitors in bulk from Excel through the **Import** tab — a five-step wizard (upload, column mapping, assigning categories and locations, preview, results). Only the **Name** is required; category and location values from the file are assigned to existing ones or created as new. Logos, representatives, and tags are not set by the import — logos are fastest to add afterward with the **Find logos** bulk action. The full walkthrough, template, and limitations are in Bulk import of exhibitors.
 
 ## Common pitfalls
 

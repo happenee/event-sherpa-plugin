@@ -52,7 +52,7 @@ Při spuštění obsluha vybere událost, **režim** (*Režim obsluhy* pro skeno
 
 ### Párování tiskárny
 
-Tiskárnu jmenovek spárujete přímo v aplikaci přes Bluetooth. Bez ní check-in normálně funguje, jen se netiskne. Párování a velikosti štítků popisuje článek [Tisk jmenovek](02_tisk-jmenovek.md).
+Tiskárnu jmenovek spárujete přímo v aplikaci přes Bluetooth. Bez ní check-in normálně funguje, jen se netiskne. Párování a velikosti štítků popisuje článek Tisk jmenovek.
 
 Vytiskněte si **testovací jmenovku** ještě před událostí. Ověříte tím nejen tiskárnu, ale i to, že se na štítek vejde nejdelší jméno a název firmy, které v datech máte.
 

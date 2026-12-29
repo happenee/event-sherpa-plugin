@@ -70,7 +70,7 @@ Rozhodujte podle toho, **kolik řečníků máte a jak moc na nich stavíte prog
 
 Pozor na slovo **řádky**: kolik řečníků se na řádek vejde, závisí na šířce obrazovky a na úrovni zobrazení, takže „řádky" a „řečníci" nejsou totéž. Kolik jich náhled reálně ukáže, si po nastavení otevřete tlačítkem **Microsite** vpravo nahoře.
 
-Podobu výpisu řečníků tedy **neřídí nastavení konkrétního řečníka**, ale tahle volba u záložky. Detail profilů je v článku [Správa řečníků](03_sprava-recniku.md).
+Podobu výpisu řečníků tedy **neřídí nastavení konkrétního řečníka**, ale tahle volba u záložky. Detail profilů je v článku Správa řečníků.
 
 ### Zobrazení programu na hlavní stránce
 
@@ -96,7 +96,7 @@ Volbu potvrdíte tlačítkem **Uložit**.
 
 Tady se vyplatí přemýšlet o **délce stránky**. Program s třiceti sessions, u každé plný popis, řečníci a jejich profily, udělá z hlavní stránky několikametrový sloupec, ve kterém účastník přestane hledat. Kombinace, která funguje skoro vždy: **náhled prvních 6 sessions** plus **proklik na detail** a **zobrazení řečníků** — na hlavní stránce je vidět, o čem událost je, a kdo chce víc, proklikne se.
 
-Těch **400 znaků** je dobré držet v hlavě už při psaní programu: pokud popisy sessions píšete delší a checkbox nezapnete, uvidí účastník na hlavní stránce jen jejich začátek. Detail psaní popisů je v článku [Správa sessions](21_sprava-sessions.md).
+Těch **400 znaků** je dobré držet v hlavě už při psaní programu: pokud popisy sessions píšete delší a checkbox nezapnete, uvidí účastník na hlavní stránce jen jejich začátek. Detail psaní popisů je v článku Správa sessions.
 
 ### Quick filtry u programu
 
@@ -111,7 +111,7 @@ Jak se tlačítka chovají:
 - **Nastavení je samostatné pro každou záložku typu Sessions.** Microsite se dvěma programy může mít quick filtry u jednoho zapnuté a u druhého ne.
 - U štítků tlačítka přebírají **barvu štítku**, takže řada vypadá stejně jako štítky na kartách sessions.
 
-**Nabídku i uložený výběr hlídá nastavení programu.** Jestli se filtr vůbec dostane do nabídky, rozhoduje přepínač **Zobrazit filtr** u daného filtru v *Obsah → (program) → Nastavení*. Když ho vypnete u filtru, který je zrovna vybraný jako quick filtr, vrátí Happenee volbu rovnou na *Nezobrazovat* — neuloží se stav, ve kterém je vybraný filtr, který se na hlavní stránce nemá jak projevit. Odebrání jedné hodnoty (jednoho sálu, jednoho štítku) je něco jiného: volba zůstane a řada tlačítek jen přijde o tuhle hodnotu. Souvislosti filtrů popisuje [Jak fungují registrační bloky, místa a štítky](11_jak-funguji-registracni-bloky-mista-a-stitky.md).
+**Nabídku i uložený výběr hlídá nastavení programu.** Jestli se filtr vůbec dostane do nabídky, rozhoduje přepínač **Zobrazit filtr** u daného filtru v *Obsah → (program) → Nastavení*. Když ho vypnete u filtru, který je zrovna vybraný jako quick filtr, vrátí Happenee volbu rovnou na *Nezobrazovat* — neuloží se stav, ve kterém je vybraný filtr, který se na hlavní stránce nemá jak projevit. Odebrání jedné hodnoty (jednoho sálu, jednoho štítku) je něco jiného: volba zůstane a řada tlačítek jen přijde o tuhle hodnotu. Souvislosti filtrů popisuje Jak fungují registrační bloky, místa a štítky.
 
 Quick filtry mají smysl tam, kde program běží ve více paralelních stopách — více sálů, více tematických tracků. Účastník hned na hlavní stránce vidí, kolik stop událost má, a přepne se do jedné kliknutím. U jednodenního programu v jednom sále nechte **Nezobrazovat**: řada s jediným tlačítkem nikomu nepomůže a jen přidá prvek nad program.
 
@@ -156,7 +156,7 @@ Slug proto měňte dřív, než odkaz poprvé rozešlete: u čerstvě založené
 
 ### White label: microsite na vlastní doméně
 
-Pokud má váš workspace **white label** nastavení (vlastní doména, logo, účastnická aplikace pod vlastním jménem), microsite neběží na `www.happenee.com`, ale na vaší doméně. Tvar adresy zůstává stejný, jen s jinou doménou: `https://<vaše doména>/events/<slug>`, a pro slug platí stejná pravidla včetně jedinečnosti napříč celým Happenee. Doménu si v administraci nenastavíte — white label zajišťuje **zákaznická podpora** a počítejte s přípravou v řádu týdnů. Jak white label ovlivňuje e-maily a účastnickou aplikaci, popisuje [Cesta účastníka z microsite do účastnické aplikace](../04_komunikace-a-pozvanky/07_cesta-ucastnika-z-microsite-do-aplikace.md).
+Pokud má váš workspace **white label** nastavení (vlastní doména, logo, účastnická aplikace pod vlastním jménem), microsite neběží na `www.happenee.com`, ale na vaší doméně. Tvar adresy zůstává stejný, jen s jinou doménou: `https://<vaše doména>/events/<slug>`, a pro slug platí stejná pravidla včetně jedinečnosti napříč celým Happenee. Doménu si v administraci nenastavíte — white label zajišťuje **zákaznická podpora** a počítejte s přípravou v řádu týdnů. Jak white label ovlivňuje e-maily a účastnickou aplikaci, popisuje Cesta účastníka z microsite do účastnické aplikace.
 
 ### Sdílení a veřejnost
 

@@ -143,7 +143,7 @@ Název vystavovatele typicky nepřekládáme.
 
 ### Import vystavovatelů z Excelu
 
-Vystavovatele lze založit hromadně z Excelu přes záložku **Import** — pětikrokový průvodce (nahrání souboru, mapování sloupců, přiřazení kategorií a míst, náhled, výsledek). Povinný je jen **Název**; hodnoty kategorií a míst ze souboru přiřadíte k existujícím, nebo necháte vytvořit nové. Loga, zástupci ani štítky se importem nenastaví — loga pak nejrychleji doplníte hromadnou akcí **Najít loga**. Detailní postup, šablonu a omezení popisuje [Hromadný import vystavovatelů](23_hromadny-import-vystavovatelu.md).
+Vystavovatele lze založit hromadně z Excelu přes záložku **Import** — pětikrokový průvodce (nahrání souboru, mapování sloupců, přiřazení kategorií a míst, náhled, výsledek). Povinný je jen **Název**; hodnoty kategorií a míst ze souboru přiřadíte k existujícím, nebo necháte vytvořit nové. Loga, zástupci ani štítky se importem nenastaví — loga pak nejrychleji doplníte hromadnou akcí **Najít loga**. Detailní postup, šablonu a omezení popisuje Hromadný import vystavovatelů.
 
 ## Na co si dát pozor
 

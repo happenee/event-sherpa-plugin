@@ -102,8 +102,8 @@ Oprávnění k jízdě, dokumenty, stav vozu a bezpečnostní podmínky ověřuj
 
 ## Související články
 
-- [Nastavení rezervací v programu — auta, workshopy, doprovodný program](../03_obsah-a-zkusenost-ucastnika/10_nastaveni-rezervaci-v-programu.md)
-- [Jak fungují časové sloty](../03_obsah-a-zkusenost-ucastnika/09_jak-funguji-casove-sloty.md)
-- [Sestavení programu události — architektura](../03_obsah-a-zkusenost-ucastnika/06_sestaveni-programu-udalosti-architektura.md)
-- [Nastavení workshopů a registrace na sessions](../03_obsah-a-zkusenost-ucastnika/08_nastaveni-workshopu-a-registrace-na-sessions.md)
-- [Jak funguje check-in a skenování QR kódů](../05_den-akce-a-provoz/01_jak-funguje-check-in-a-skenovani-qr-kodu.md)
+- Nastavení rezervací v programu — auta, workshopy, doprovodný program
+- Jak fungují časové sloty
+- Sestavení programu události — architektura
+- Nastavení workshopů a registrace na sessions
+- Jak funguje check-in a skenování QR kódů

@@ -116,16 +116,16 @@ Přihlášení, cílový odkaz, oprávnění, rezervaci i komunikaci zkoušejte 
 
 ## Související články
 
-- [Microsite vs účastnická aplikace: jak přemýšlet nad flow účastníka](05_microsite-vs-ucastnicka-aplikace-jak-premyslet-nad-flow-ucastnika.md)
-- [Minimální doporučený setup pro malý, střední a větší event](07_minimalni-doporuceny-setup-pro-maly-stredni-a-vetsi-event.md)
-- [Doporučené pořadí setupu eventu krok za krokem](08_doporucene-poradi-setupu-eventu-krok-za-krokem.md)
-- [Co nastavit jako první po vytvoření eventu](03_co-nastavit-jako-prvni-po-vytvoreni-eventu.md)
-- [Doporučený setup pro interní firemní event](../07_event-sherpa/01_doporuceny-setup-pro-interni-firemni-event.md)
-- [Doporučený setup pro externí klientský event](../07_event-sherpa/02_doporuceny-setup-pro-externi-klientsky-event.md)
-- [Doporučený setup pro konferenci](../07_event-sherpa/03_doporuceny-setup-pro-konferenci.md)
-- [Doporučený setup pro expo / veletrh](../07_event-sherpa/04_doporuceny-setup-pro-expo-veletrh.md)
-- [Jak funguje Leaderboard](../03_obsah-a-zkusenost-ucastnika/17_jak-funguje-leaderboard.md)
-- [Použití Online modulu](../03_obsah-a-zkusenost-ucastnika/18_pouziti-online-modulu.md)
-- [Doporučený setup pro incentive / itinerář](../07_event-sherpa/05_doporuceny-setup-pro-incentive-itinerar.md)
-- [Doporučený setup pro hybridní event](../07_event-sherpa/06_doporuceny-setup-pro-hybridni-event.md)
-- [Plánování události a kde pomůže Happenee](../07_event-sherpa/10_planovani-udalosti-a-kde-pomuze-happenee.md)
+- Microsite vs účastnická aplikace: jak přemýšlet nad flow účastníka
+- Minimální doporučený setup pro malý, střední a větší event
+- Doporučené pořadí setupu eventu krok za krokem
+- Co nastavit jako první po vytvoření eventu
+- Doporučený setup pro interní firemní event
+- Doporučený setup pro externí klientský event
+- Doporučený setup pro konferenci
+- Doporučený setup pro expo / veletrh
+- Jak funguje Leaderboard
+- Použití Online modulu
+- Doporučený setup pro incentive / itinerář
+- Doporučený setup pro hybridní event
+- Plánování události a kde pomůže Happenee

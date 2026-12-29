@@ -95,7 +95,7 @@ Skrytá místa se jako filtr nezobrazují.
 
 Na podstránce s celým programem stojí filtry na širokém displeji v pravém sloupci vedle výpisu sessions. Na mobilu se schovají za tlačítko **Filtry** vedle vyhledávacího pole a otevřou se v draweru, aby výpis začínal hned pod vyhledáváním a první bod programu nebyl až pod celým filtračním panelem.
 
-Přepínač **Zobrazit filtr** neřídí jen filtrační panel v programu. Rozhoduje také o **quick filtrech na hlavní stránce microsite** — o řadě tlačítek, kterou u programu zapínáte v *Microsite události* dialogem *Zobrazení programu*. Nabídka v tom dialogu vychází přímo z téhle tabulky — jsou v ní jen filtry se zapnutým *Zobrazit filtr*, pod názvy, které jim tady dáte, a ve stejném pořadí. Když filtr vypnete, zmizí z nabídky a uložená volba quick filtrů se zároveň vrátí na *Nezobrazovat*. Když tedy quick filtry nastavíte podle *Místa*, nechte filtr *Místo* tady zapnutý. Detail v článku [Jak funguje microsite události](01_jak-funguje-microsite-udalosti.md).
+Přepínač **Zobrazit filtr** neřídí jen filtrační panel v programu. Rozhoduje také o **quick filtrech na hlavní stránce microsite** — o řadě tlačítek, kterou u programu zapínáte v *Microsite události* dialogem *Zobrazení programu*. Nabídka v tom dialogu vychází přímo z téhle tabulky — jsou v ní jen filtry se zapnutým *Zobrazit filtr*, pod názvy, které jim tady dáte, a ve stejném pořadí. Když filtr vypnete, zmizí z nabídky a uložená volba quick filtrů se zároveň vrátí na *Nezobrazovat*. Když tedy quick filtry nastavíte podle *Místa*, nechte filtr *Místo* tady zapnutý. Detail v článku Jak funguje microsite události.
 
 **Pořadí hodnot uvnitř filtru** se řídí jinde — ručním řazením v příslušné tabulce programu. Přetažením řádků (za úchyt vlevo) v záložce **Místa** určíte pořadí míst ve filtru Místo, v záložce **Štítky** pořadí štítků a v záložce **Typy** pořadí typů. Toto pořadí se promítne shodně do microsite i do mobilní a webové účastnické aplikace.
 
@@ -107,7 +107,7 @@ Přepínač **Zobrazit filtr** neřídí jen filtrační panel v programu. Rozho
 
 ### Pořadí sessions
 
-Pořadí sessions v programu je řízeno především **časem**. Když dvě sessions začínají ve stejný čas, seřadí se podle **pořadí typů** — typ výš v záložce **Typy** se v programu zobrazí dřív (viz [Jak fungují typy sessions](07_jak-funguji-typy-sessions.md)). Místa a štítky ovlivňují jen filtrování, ne řazení sessions.
+Pořadí sessions v programu je řízeno především **časem**. Když dvě sessions začínají ve stejný čas, seřadí se podle **pořadí typů** — typ výš v záložce **Typy** se v programu zobrazí dřív (viz Jak fungují typy sessions). Místa a štítky ovlivňují jen filtrování, ne řazení sessions.
 
 ## Na co si dát pozor
 

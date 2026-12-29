@@ -41,8 +41,8 @@ speaking order. Only the block holds the links.
   null ref and an `open_items` entry of kind `speaker` naming the person in
   `refs`.
 - Fit the program-v1 limits: name and surname 50 characters, company 150,
-  position 255, bio 8000, no emoji. If a verbatim text would not fit, say so
-  outside the JSON; never shorten it.
+  position 255, bio 8000. Preserve supplied emoji exactly. If a verbatim
+  text would not fit, say so outside the JSON and never shorten it.
 - A person is ready to write when they are `confirmed`, their name or
   surname has text and no story change they depend on is waiting. Everyone
   else is in `open_items` (by `refs`), and in `blocked_operations` together
@@ -80,8 +80,17 @@ Exhibitors, never modules).
   only for a kind of partner you recommend yourself, with a `reason` that
   cites the article. A `missing` or `recommended` partner has `name_ref:
   null` and an `open_items` entry.
-- No tool writes partners yet. Every partner is in `blocked_operations` with
-  the manual step in the admin: create it under Sponsors or Exhibitors with
-  its category and logo, then link it on the session's Partners tab. Do not
-  promise an automatic import of partners or speakers from another system;
-  it is not available.
+- Partners are not part of program-v1. The connection writes them with
+  their own preview: `get_event_partners` reads the Sponsors and Exhibitors
+  profiles, categories and session links, and `preview_event_partners`
+  proposes profiles, categories and sponsor links to sessions the event
+  already has, for approval on the Happenee card. New ones start hidden and
+  logos stay as they are. A partner is ready for that preview when it is
+  `confirmed`, has a name, a sponsor also has its category, and no story
+  change it depends on is waiting; a partner that is not ready stays in
+  `open_items` or `blocked_operations`. A link to a block waits until the
+  block exists as a session. What waits, and
+  the logo, is in `blocked_operations` with the manual step in the admin
+  (Sponsors or Exhibitors, the session's Partners tab). Do not promise an
+  automatic import of partners or speakers from another system; it is not
+  available.

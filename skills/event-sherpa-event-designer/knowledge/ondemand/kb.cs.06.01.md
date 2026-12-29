@@ -47,10 +47,10 @@ Přehled používejte jako denní výchozí bod, ne jako místo pro hluboký rep
 
 Obsahuje čtyři oblasti:
 
-1. **Statistiky s účastníky** — stavy, kdo si zobrazil event, kdo má aplikaci. Detailně viz [Interpretace statistik účastníků](02_interpretace-statistik-ucastniku.md).
-2. **Statistiky vstupenek** — pouze u placených událostí. Detailně pokryto v článku [Nastavení placených vstupenek](../02_nastaveni-eventu-a-registrace/10_nastaveni-placenych-vstupenek.md) (sekce statistiky).
+1. **Statistiky s účastníky** — stavy, kdo si zobrazil event, kdo má aplikaci. Detailně viz Interpretace statistik účastníků.
+2. **Statistiky vstupenek** — pouze u placených událostí. Detailně pokryto v článku Nastavení placených vstupenek (sekce statistiky).
 3. **Grafy** — registrace zvacího e-mailu, účasti, průběh registrace v čase. Autor produktu avizuje, že další grafy a statistiky budou postupně přibývat — pokud tam něco postrádáte, pravděpodobně to v budoucnu přibude.
-4. **Exporty** — do Excelu/CSV, včetně skenování, odpovědí formuláře, seznamu uživatelů aplikace. Všechny exporty popsány v článku [Práce s objednávkami a exporty](03_prace-s-objednavkami-a-exporty.md).
+4. **Exporty** — do Excelu/CSV, včetně skenování, odpovědí formuláře, seznamu uživatelů aplikace. Všechny exporty popsány v článku Práce s objednávkami a exporty.
 
 ### Jak dostat čísla ven z administrace
 
@@ -58,7 +58,7 @@ Statistiky jsou součástí administrace — kdo do ní nemá přístup, ten se 
 
 Když management, obchodníci nebo kolegové mimo Happenee potřebují čísla, máte dvě cesty:
 
-- **Export do Excelu nebo CSV** — v sekci **Statistiky → Exporty**. Pošlete soubor a příjemce si s ním pracuje sám. Detail všech exportů v článku [Práce s objednávkami a exporty](03_prace-s-objednavkami-a-exporty.md).
+- **Export do Excelu nebo CSV** — v sekci **Statistiky → Exporty**. Pošlete soubor a příjemce si s ním pracuje sám. Detail všech exportů v článku Práce s objednávkami a exporty.
 - **Vlastní shrnutí** — u pravidelného reportingu (týdenní stav registrací pro management) se vyplatí posílat krátký přehled čísel, ne surový export. Export obsahuje osobní údaje účastníků, které příjemce většinou nepotřebuje.
 
 Počítejte s tím, že export je **snapshot k okamžiku stažení**. Kdo potřebuje čísla průběžně, musí si o nový export říct — nebo mu je posílejte v pravidelném rytmu.
@@ -69,7 +69,7 @@ Statistiky se nepočítají ručně — jsou přímým odrazem:
 
 - **Zvacích e-mailů** — odeslán, doručen, otevřen, reagováno
 - **Registračního formuláře** — dokončené registrace
-- **Kampaní** — statistiky rozesílky v detailu kampaně, viz [Vytvoření a odeslání e-mailové kampaně](../04_komunikace-a-pozvanky/03_vytvoreni-a-odeslani-e-mailove-kampane.md)
+- **Kampaní** — statistiky rozesílky v detailu kampaně, viz Vytvoření a odeslání e-mailové kampaně
 - **Servisní aplikace / Prezence** — kdo a kdy přišel (check-in)
 - **Účastnické aplikace** — kdo má aplikaci staženou a přihlášenou
 

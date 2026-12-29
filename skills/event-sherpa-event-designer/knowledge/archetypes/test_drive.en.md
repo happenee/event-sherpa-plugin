@@ -102,8 +102,8 @@ The responsible person verifies driving eligibility, documents, vehicle conditio
 
 ## Related articles
 
-- [Setting up reservations in the Agenda — buses, workshops, social program](../03_content-and-attendee-experience/10_setting-up-reservations-in-the-agenda-buses-workshops-social-program.md)
-- [How time slots work](../03_content-and-attendee-experience/09_how-time-slots-work.md)
-- [Building the event Agenda — architecture](../03_content-and-attendee-experience/06_building-the-event-agenda-architecture.md)
-- [Setting up workshops and session registration](../03_content-and-attendee-experience/08_setting-up-workshops-and-session-registration.md)
-- [How check-in and QR-code scanning work](../05_event-day-and-on-site/01_how-check-in-and-qr-code-scanning-work.md)
+- Setting up reservations in the Agenda — buses, workshops, social program
+- How time slots work
+- Building the event Agenda — architecture
+- Setting up workshops and session registration
+- How check-in and QR-code scanning work
