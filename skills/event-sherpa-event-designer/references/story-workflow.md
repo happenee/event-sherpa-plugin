@@ -4,7 +4,8 @@ Read this once the person has asked for an Event Story or picked it as the
 next step. Step 1 (reading the core) is in SKILL.md. Every path below is
 relative to the skill's folder, the one that holds SKILL.md.
 
-2. Lead the conversation from those instructions. Declare `mode: text` and
+2. Use [Event lifecycle](event-lifecycle.md) for setup decisions in the Story.
+   Lead the conversation from those instructions. Declare `mode: text` and
    `artifact: markdown` to yourself the way the run header describes, follow
    the state machine of S4 without writing its `STATE:`, `ARCHETYPE:` and
    `MODULES:` lines at all, the way S4 prescribes for this shape: here a

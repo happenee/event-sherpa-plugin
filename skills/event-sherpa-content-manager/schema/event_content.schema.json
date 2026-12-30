@@ -372,6 +372,13 @@
             },
             "description": "Speakers of the block in order of speaking. The block alone holds the links; a person appears at most once per block."
           },
+          "place": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Where the block runs (a stage, room or track) in the input's words, null when the input names none. Optional; later roles count stages and parallel tracks from it."
+          },
           "uses_registration": {
             "type": "array",
             "items": {
@@ -780,6 +787,13 @@
               "type": "string"
             },
             "description": "person_ids and partner_ids the entry concerns; [] when none."
+          },
+          "manual_step": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "step_id in manual_steps that does it by hand."
           }
         },
         "required": [
@@ -859,6 +873,55 @@
           "reason",
           "knowledge_ids",
           "refs"
+        ]
+      }
+    },
+    "manual_steps": {
+      "type": "array",
+      "description": "Steps a person does by hand in the admin, one per screen and action (references/settings-from-facts.md#manual-steps).",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "step_id": {
+            "type": "string"
+          },
+          "screen": {
+            "type": "string",
+            "description": "Admin screen as the knowledge base names it."
+          },
+          "action": {
+            "type": "string"
+          },
+          "refs": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "kb_ref": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Knowledge base article that describes the screen, e.g. kb.cs.02.04; null only when no article describes it."
+          },
+          "done_by": {
+            "type": "string",
+            "enum": [
+              "organizer",
+              "support",
+              "customer_success"
+            ],
+            "description": "Who does the step: the organizer, or Happenee support or customer success where the knowledge base says only they can."
+          }
+        },
+        "required": [
+          "step_id",
+          "screen",
+          "action",
+          "refs",
+          "kb_ref"
         ]
       }
     }

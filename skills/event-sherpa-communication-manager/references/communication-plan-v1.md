@@ -22,7 +22,8 @@ emit a plan.
 | `decisions[]` | `id`, `scope`, `reason`, `as_of_and_source`, `revisit_trigger`, `supersedes[]` (same shape as in the Event Story and in Compose) |
 | `deferred[]` | `item`, `decided_in`, `reason`; postponed by a person, never raised again |
 | `open_items[]` | `item`, `kind` (`copy`, `timing`, `audience`, `sender`, `ops`, `content`), `refs` (message ids it holds up, or `null`) |
-| `blocked_operations[]` | what the admin's MCP cannot write: `operation`, `refs` (message ids), `blocked_by`, and the `manual_step` a person does in the administration instead |
+| `blocked_operations[]` | what the admin's MCP cannot write: `operation`, `refs` (message ids), `blocked_by`, and `manual_step`. Use a `step_id` for a supported manual action. Use `null` for missing permission, pending approval or an uncertain write. Explain the blocker in `blocked_by` |
+| `manual_steps[]` | optional; link each step to a message through its refs, its content or a blocked operation. These are steps a person does by hand in the admin, the same shape in every planning role ([manual steps](settings-from-facts.md#manual-steps)): `step_id`, `screen` (the admin screen as the knowledge base names it), `action`, `refs`, `kb_ref` (the article that describes the screen, `null` only when none does) and `done_by` (`organizer`, `support`, `customer_success`) |
 | `story_changes[]` | proposed changes to the approved Event Story, the same shape in every skill: `id`, `change` (`add`, `drop`, `change`), `module` (the key of the module it adds, drops or changes, `null` for a feature or setting), `subject` (the module, feature or setting in product terms), `reason`, `knowledge_ids` (at least one article the skill carries, for example `kb.cs.04.08`) and `refs` (message ids that depend on the change, or `null`) |
 
 ## Message

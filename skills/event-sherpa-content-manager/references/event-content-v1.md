@@ -23,7 +23,8 @@ emit a plan.
 | `decisions[]` | `id`, `scope`, `reason`, `as_of_and_source`, `revisit_trigger`, `supersedes[]` (same shape as in the Event Story) |
 | `deferred[]` | `item`, `decided_in` (decision id or brief source), `reason`; postponed by a person, never raised again |
 | `open_items[]` | `item`, `kind` (`copy`, `capacity`, `speaker`, `partner`, `ops`, `content`), `blocks` (block ids it holds up, `null` or `[]` when none), `refs` (person and partner ids it concerns, `[]` when none) |
-| `blocked_operations[]` | `operation` that cannot go into program-v1 yet, `blocked_by`, and the `blocks` and `refs` it concerns (`[]` when none); a person listed in `refs` is not written |
+| `blocked_operations[]` | `operation` that cannot go into program-v1 yet, `blocked_by`, and the `blocks` and `refs` it concerns (`[]` when none); a person listed in `refs` is not written; optional `manual_step`, the `step_id` in `manual_steps` a person does instead |
+| `manual_steps[]` | optional; steps a person does by hand in the admin, the same shape in every planning role ([manual steps](settings-from-facts.md#manual-steps)): `step_id`, `screen` (the admin screen as the knowledge base names it), `action`, `refs`, `kb_ref` (the article that describes the screen, `null` only when none does) and `done_by` (`organizer`, `support`, `customer_success`) |
 | `story_changes[]` | proposed changes to the approved story for a person to approve, the same shape in every Event Sherpa skill: `id`, `change` (`add`, `drop`, `change`), `module` (the key of the module it adds, drops or changes, `null` for a feature or setting), `subject` (the module, feature or setting in product terms), `reason`, `knowledge_ids[]` (at least one, only articles the skill carries), `refs` (person, partner or block ids that depend on it, `null` or `[]` when none; they stay in `blocked_operations` while the change waits) |
 
 ## Agenda block
@@ -37,6 +38,7 @@ emit a plan.
 | `duration_min` | integer minutes, or `null` when `start` and `end` are given; a working duration the input does not fix is recorded in `decisions` as an assumption |
 | `purpose` | what the attendee gets from the block (internal, not public copy) |
 | `title_ref`, `description_ref` | `content_id`s of the block's texts; `description_ref` may be `null`. A block whose `base_kind` is `break` carries a description only as approved `verbatim` text, because a break shows attendees no detail and a person decides its type |
+| `place` | optional: where the block runs (a stage, room or track) in the input's words, else `null`; never invented. Later roles count stages from it |
 | `speakers[]` | `person_id` (from `people[]`), `role` (the person's role, never a name) and `assignment` (`s` speaker, `m` moderator) in speaking order; a person at most once per block; empty for unassigned blocks |
 | `uses_registration[]` | which registration answers shape the block, empty when none; only when the story selects the Registration form or a story change adds it |
 | `source` | where the block comes from: brief, answer, decision id or `proposal` |

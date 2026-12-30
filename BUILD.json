@@ -3,8 +3,8 @@
   "pack_version": "0.8.1",
   "plugin": "happenee-mcp",
   "prompt_version": "describe-v0.2.51",
-  "public_version": "1.0.7",
-  "qa_plugin_version": "0.55.3",
+  "public_version": "1.0.8",
+  "qa_plugin_version": "0.55.5",
   "skills": [
     "event-sherpa",
     "event-sherpa-app-designer",
@@ -16,6 +16,6 @@
     "event-sherpa-product-specialist",
     "event-sherpa-registration-manager"
   ],
-  "source_commit": "4956d98715e4e8ef030c18e7cbeaec482924c890",
+  "source_commit": "cb6e45246bca044eba70aa81e6ba07f1971daa65",
   "tier": "A"
 }

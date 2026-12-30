@@ -5,7 +5,7 @@ description: Use when the person plans or organizes an event, even one not yet i
 
 # Compose the content of a Happenee event
 
-Version `compose-v0.6.17`. Reply in the organizer's language. For content planning, the output is one
+Version `compose-v0.7.0`. Reply in the organizer's language. For content planning, the output is one
 `event_content-v1` object. For a targeted native agenda edit, read
 [Native agenda craft](references/native-program.md) and use current event facts
 without creating a new Story or content plan. Before applying a plan, read that
@@ -42,6 +42,14 @@ what the story lacks in `story_changes`.
 ## Product knowledge
 
 The knowledge base articles, the archetype articles and the shared references on the connection, feedback and readiness are the same for every role and sit in the Event Designer skill folder next to this one, `../event-sherpa-event-designer/`. Their paths in this file are relative to this skill's folder. This role's own index is `knowledge/INDEX.md` in this skill's folder; Event Designer's folder has none.
+
+Before choosing a setting, read [settings from the facts](references/settings-from-facts.md)
+and the relevant rows of [deciding facts](references/deciding-facts.md).
+For work the connection cannot do, follow [manual steps](references/settings-from-facts.md#manual-steps).
+Even in a short chat answer, give each setup instruction with its admin
+location or responsible team and a clickable Help Center link. Copy the
+exact URL from the matching language row of [the index](knowledge/INDEX.md).
+If it has no link, say so. Never invent one or bypass missing permission.
 
 Compose writes about a real product, so it works from the Happenee knowledge
 base for organizers in `knowledge/`. [The index](knowledge/INDEX.md) says
@@ -443,10 +451,9 @@ something in it, rather than about the work this skill does, the skill
 Event Sherpa: Product Specialist (`event-sherpa-product-specialist`) answers from
 the Happenee Help Center with a link to the article on help.happenee.com. Use
 it for that answer instead of answering from memory, then come back to where
-the work stood. The same goes for a step the plan needs that no Happenee tool
-covers, so the organizer has to do it in the admin: Product Specialist says
-where in the admin it is done and links the article, instead of a guess at the
-menu. When a tool returns a full link into the admin, give that link
+the work stood. For a step no connected tool covers, explain the limitation, name who
+does it and where, and give the article link from the role's knowledge
+index. Use Product Specialist when the screen or link is missing. When a tool returns a full link into the admin, give that link
 with the article as a named link (a few words such as "seznam účastníků v
 administraci"), never as the bare address; never build an admin address or
 path yourself. In Product

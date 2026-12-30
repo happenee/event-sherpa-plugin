@@ -27,7 +27,8 @@ emit a plan.
 | `story_changes[]` | proposed changes to the approved story for a person to approve: `id`, `change` (`add`, `drop`, `change`), `module` (the key of the module it adds, drops or changes, `null` for a feature or setting), `subject` (the module, feature or setting), `reason`, `knowledge_ids[]` (supporting source ids, at least one), `refs` (settings, access settings, journey entries or question refs that depend on it, `null` or `[]` when none) |
 | `deferred[]` | `item`, `decided_in`, `reason`; postponed by a person, never raised again |
 | `open_items[]` | `item`, `kind` (`settings`, `question`, `copy`, `journey`, `ops`), `refs` (setting names, access setting names, `admin_archetype`, journey entries or question refs it holds up, and for kind `copy` also `content_id`s of this plan's texts; `null` or `[]` when none) |
-| `blocked_operations[]` | `operation` the write cannot carry, `area` (`settings`, `access_settings`, `contact_fields`, `form`, `info_text`, `consent`, `confirmation`, `groups`, `journey`, `other`), `blocked_by`, `manual_step` (where a person does it in the admin, or `null`) |
+| `blocked_operations[]` | `operation` the write cannot carry, `area` (`settings`, `access_settings`, `contact_fields`, `form`, `info_text`, `consent`, `confirmation`, `groups`, `journey`, `other`), `blocked_by`, `manual_step` (the `step_id` in `manual_steps` where a person does it, or `null`) |
+| `manual_steps[]` | optional; steps a person does by hand in the admin, the same shape in every planning role ([manual steps](settings-from-facts.md#manual-steps)): `step_id`, `screen` (the admin screen as the knowledge base names it), `action`, `refs`, `kb_ref` (the article that describes the screen, `null` only when none does) and `done_by` (`organizer`, `support`, `customer_success`) |
 
 ## admin_archetype
 
