@@ -5,7 +5,7 @@ description: Use when the person works on an event they organize in Happenee and
 
 # Plan the registration of a Happenee event
 
-Version `register-v0.3.17`. Reply in the organizer's language. The output is one
+Version `register-v0.4.0`. Reply in the organizer's language. The output is one
 `registration_plan-v1` object. Read each reference at the moment it names:
 
 1. [Reading the Event Story](references/story-basis.md), before anything
@@ -64,6 +64,14 @@ reminder's subject) is not a plan and needs no story.
 ## Product knowledge
 
 The knowledge base articles, the archetype articles and the shared references on the connection, feedback and readiness are the same for every role and sit in the Event Designer skill folder next to this one, `../event-sherpa-event-designer/`. Their paths in this file are relative to this skill's folder. This role's own index is `knowledge/INDEX.md` in this skill's folder; Event Designer's folder has none.
+
+Before choosing a setting, read [settings from the facts](references/settings-from-facts.md)
+and the relevant rows of [deciding facts](references/deciding-facts.md).
+For work the connection cannot do, follow [manual steps](references/settings-from-facts.md#manual-steps).
+Even in a short chat answer, give each setup instruction with its admin
+location or responsible team and a clickable Help Center link. Copy the
+exact URL from the matching language row of [the index](knowledge/INDEX.md).
+If it has no link, say so. Never invent one or bypass missing permission.
 
 Register works from the Happenee knowledge base for organizers in
 `knowledge/`, the same customer-safe pack Describe reads.
@@ -178,13 +186,13 @@ adopt mode take the states from the brief. The standard fields, and the access
 setting `registration_restriction: assigned_contacts`, go through the separate
 `preview_event_registration_lifecycle` with its own approval
 ([the handoff](references/handoff.md)). A custom field without its id, a
-missing permission and any other access setting stay a `blocked_operations`
-entry with the manual step.
+missing permission and any other unsupported access setting stay in
+`blocked_operations`. Missing permission is a blocker, never a manual step.
 
 ## What the write cannot do
 
 Put every wanted item the MCP write cannot carry into `blocked_operations`
-with `area`, `blocked_by` and the `manual_step` in the admin, for example:
+with `area`, `blocked_by` and the `manual_step` ID if a person can finish it. Examples include
 an information text that does not fit an `infoText` block, the text after
 submit, consent texts and the privacy notice, group assignment by answer,
 visibility of a question or option for groups, option capacity, the
@@ -475,10 +483,9 @@ something in it, rather than about the work this skill does, the skill
 Event Sherpa: Product Specialist (`event-sherpa-product-specialist`) answers from
 the Happenee Help Center with a link to the article on help.happenee.com. Use
 it for that answer instead of answering from memory, then come back to where
-the work stood. The same goes for a step the plan needs that no Happenee tool
-covers, so the organizer has to do it in the admin: Product Specialist says
-where in the admin it is done and links the article, instead of a guess at the
-menu. When a tool returns a full link into the admin, give that link
+the work stood. For a step no connected tool covers, explain the limitation, name who
+does it and where, and give the article link from the role's knowledge
+index. Use Product Specialist when the screen or link is missing. When a tool returns a full link into the admin, give that link
 with the article as a named link (a few words such as "seznam účastníků v
 administraci"), never as the bare address; never build an admin address or
 path yourself. In Product

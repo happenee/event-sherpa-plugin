@@ -120,7 +120,8 @@ Every key is required; use `null` or `[]` where a value does not apply:
 
 Unused keys are `null`. Collections addressed by id are the skill's lists of
 blocks, people, partners, texts (`content_items/<content_id>`), questions,
-messages, feature instances, sections, app entries, `decisions` and
+messages, feature instances, sections, app entries, manual steps
+(`manual_steps/<step_id>`), `decisions` and
 `story_changes` (`decisions/<id>`). A nested list path uses dots
 (`form.questions/q:12`, `microsite.sections/ms03`, `app.features/app02`).
 

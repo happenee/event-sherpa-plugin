@@ -29,7 +29,7 @@ before you emit a plan.
 | `deferred[]` | `item`, `decided_in`, `reason`; postponed by a person, never raised again |
 | `open_items[]` | `item`, `kind` (`copy`, `fact`, `asset`, `config`, `ops`, `verify`), `refs` (section, instance, app entry, content item, manual step or story change ids of this plan it holds up, or the Compose `block_id`, `content_id`, `person_id` or `partner_id` it waits on; `null` or `[]` when none) |
 | `blocked_operations[]` | `operation` no connected tool writes for this event, `area` (`microsite`, `app`, `feature_content`, `engagement`, `visibility`, `other`), `blocked_by`, `manual_step` (a `step_id` or `null`) |
-| `manual_steps[]` | `step_id`, `screen` (the admin screen as the knowledge base names it), `action`, `refs[]`, `kb_ref` (a knowledge id the skill carries, or `null`) |
+| `manual_steps[]` | `step_id`, `screen` (the admin screen as the knowledge base names it), `action`, `refs[]`, `kb_ref` (a knowledge id the skill carries, or `null`), optional `done_by` ([manual steps](settings-from-facts.md#manual-steps)) |
 | `handoffs[]` | `target` (`preview_event_creation`), `arguments` (only `module_types`), `covers[]` (instance ids), `note` |
 
 ## Feature instance

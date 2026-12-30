@@ -32,10 +32,16 @@ stays `verbatim`.
    organizer asks for a product block. If registration
    answers should shape the agenda, say in `uses_registration` which answers
    feed which block; do not add a separate questionnaire after registration.
+   When the input names where a block runs (a stage, a room, a track), put it
+   in `place` in the input's words, on every block of a programme with
+   parallel blocks; Web Designer and App Designer derive the agenda display
+   from it. Never invent a place.
 4. **Texts.** Titles and descriptions of blocks (a title only for a break,
    arrival or networking block) go into `content_items` as `proposal`, written
    per the Happenee voice (short, concrete, no hype, no dash as a mid-sentence
-   pause). Copy for the registration form, the e-mails, the microsite and the
+   pause). Put what matters in the first two sentences of a description: the
+   microsite home page shows 400 characters of it unless the full description
+   is switched on (KB 03.21). Copy for the registration form, the e-mails, the microsite and the
    attendee app belongs to the skills of those modules; write it here only
    when the organizer asks for it in this step.
 5. **Unknowns.** Capacity, venue, date, names, bios and numbers that the input

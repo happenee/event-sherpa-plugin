@@ -1128,6 +1128,15 @@
               "string",
               "null"
             ]
+          },
+          "done_by": {
+            "type": "string",
+            "enum": [
+              "organizer",
+              "support",
+              "customer_success"
+            ],
+            "description": "Who does the step: the organizer, or Happenee support or customer success where the knowledge base says only they can."
           }
         },
         "required": [

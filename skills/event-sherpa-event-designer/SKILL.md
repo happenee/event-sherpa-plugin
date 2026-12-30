@@ -61,6 +61,9 @@ execution references own tool rules; this skill supplies the planning craft.
 
 ## Plan in the chat, then create in Happenee
 
+Before proposing the event setup, use the deciding facts in
+[Event lifecycle](references/event-lifecycle.md), even in a chat-only plan.
+
 This section wins over the core, the question bank and the story extension
 wherever they differ. They were written for the Event Story page on the web,
 which sells a demo; this plugin works in the organizer's own Happenee.
@@ -426,10 +429,9 @@ something in it, rather than about the work this skill does, the skill
 Event Sherpa: Product Specialist (`event-sherpa-product-specialist`) answers from
 the Happenee Help Center with a link to the article on help.happenee.com. Use
 it for that answer instead of answering from memory, then come back to where
-the work stood. The same goes for a step the plan needs that no Happenee tool
-covers, so the organizer has to do it in the admin: Product Specialist says
-where in the admin it is done and links the article, instead of a guess at the
-menu. When a tool returns a full link into the admin, give that link
+the work stood. For a step no connected tool covers, explain the limitation, name who
+does it and where, and give the article link from the role's knowledge
+index. Use Product Specialist when the screen or link is missing. When a tool returns a full link into the admin, give that link
 with the article as a named link (a few words such as "seznam účastníků v
 administraci"), never as the bare address; never build an admin address or
 path yourself. In Product

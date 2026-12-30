@@ -737,7 +737,11 @@
             "type": "string"
           },
           "manual_step": {
-            "type": "string"
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Use null when no manual action is allowed. Otherwise use a step_id in manual_steps or a sentence in legacy plans without manual_steps."
           }
         },
         "required": [
@@ -817,6 +821,55 @@
           "reason",
           "knowledge_ids",
           "refs"
+        ]
+      }
+    },
+    "manual_steps": {
+      "type": "array",
+      "description": "Steps a person does by hand in the admin, one per screen and action (references/settings-from-facts.md#manual-steps).",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "step_id": {
+            "type": "string"
+          },
+          "screen": {
+            "type": "string",
+            "description": "Admin screen as the knowledge base names it."
+          },
+          "action": {
+            "type": "string"
+          },
+          "refs": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "kb_ref": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Knowledge base article that describes the screen, e.g. kb.cs.02.04; null only when no article describes it."
+          },
+          "done_by": {
+            "type": "string",
+            "enum": [
+              "organizer",
+              "support",
+              "customer_success"
+            ],
+            "description": "Who does the step: the organizer, or Happenee support or customer success where the knowledge base says only they can."
+          }
+        },
+        "required": [
+          "step_id",
+          "screen",
+          "action",
+          "refs",
+          "kb_ref"
         ]
       }
     }
